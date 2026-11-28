@@ -2723,7 +2723,7 @@
       }
     },
     "Montana": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Montana Legislature — MCA 2-6-1002 definitions",
@@ -2750,10 +2750,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_checked",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+          ],
+          "finding": "Any person may request public information; agencies must make request channels accessible.",
+          "question": "Check special record eligibility restrictions."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -2762,16 +2765,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_checked",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+          ],
+          "finding": "Nonlocal agencies have five business days from designated contact receipt; local governments instead must respond timely.",
+          "question": "Check exceptions and effective dates."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_checked",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+          ],
+          "finding": "Nonlocal agencies must supply qualifying single readily available records within five working days after acknowledgment; person/property-only requests excluded. Local governments have a timely response or estimate standard.",
+          "question": "Verify complex request limits, tolling and extensions."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -2816,10 +2825,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_checked",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html",
+            "https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0479.pdf"
+          ],
+          "finding": "2025 HB 100 changes the distinction from executive/nonexecutive to local/nonlocal agencies in the 2025 codification.",
+          "question": "Check effective and termination dates and subsequent session laws."
         }
       }
     },
@@ -2939,7 +2952,7 @@
       }
     },
     "Nevada": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Nevada Legislature — NRS Chapter 239 (2025 text, revised April 2026)",
@@ -2968,22 +2981,31 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_checked",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/NRS-239.html"
+          ],
+          "finding": "NRS 239.0107 accepts oral or written requests to the custodian.",
+          "question": "Check special record request requirements and enacted 2025 amendments."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_checked",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/NRS-239.html"
+          ],
+          "finding": "NRS 239.0107 requires action by end of fifth business day after custodian receives request.",
+          "question": "Check statutory exceptions."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_checked",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/NRS-239.html"
+          ],
+          "finding": "Five business days is not an unconditional production deadline: written notice of earliest reasonably expected availability is permitted, with further written explanation and revised date if missed.",
+          "question": "Check exceptions and enforcement."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
