@@ -3762,7 +3762,7 @@
       }
     },
     "Ohio": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Ohio Revised Code §149.43 — current (effective 2026-09-07)",
@@ -3795,10 +3795,13 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+          ],
+          "finding": "Writing and identity generally optional under B(4)-(5).",
+          "question": "Check special statutory exceptions."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -3837,16 +3840,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+          ],
+          "finding": "B(3) requires explanation with legal authority; written request requires written explanation.",
+          "question": "Check special record-specific denial rules."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-2743.75/4-9-2025"
+          ],
+          "finding": "2025 section 2743.75 provides Court of Claims route after three-day cure period, apart from mandamus.",
+          "question": "Reconcile current 149.43(C) notice requirements and later amendments."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
