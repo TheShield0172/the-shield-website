@@ -3058,7 +3058,7 @@
       }
     },
     "New Hampshire": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "NH General Court — RSA 91-A:4 access, deadlines, charges and waivers",
@@ -3101,22 +3101,31 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "primary_reviewed",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+          ],
+          "finding": "Five business days to produce, deny or provide written delay explanation and reasonable decision estimate.",
+          "question": "Check special agency statutes."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "primary_reviewed",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+          ],
+          "finding": "Immediately available releasable records must be provided immediately; five days is not a universal production deadline.",
+          "question": "Check judicial standards for reasonable delay."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "primary_reviewed",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+          ],
+          "finding": "Actual copying costs; electronic communication charges up to $1 above first 250, with statutory waiver provisions.",
+          "question": "Reconcile media exception and effective dates."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -3137,16 +3146,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "primary_reviewed",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+          ],
+          "finding": "Written denial must identify specific exemption and explain its application.",
+          "question": "Check special-record denial rules."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "primary_reviewed",
+          "checked": "2026-11-28",
+          "sources": [
+            "https://gc.nh.gov/rsa/html/VI/91-A/91-A-7-b.htm"
+          ],
+          "finding": "Superior court petition or signed written ombudsman complaint with $25 fee subject to inability-to-pay waiver.",
+          "question": "Verify filing limits and current appeal rules."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
