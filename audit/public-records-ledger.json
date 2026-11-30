@@ -2606,7 +2606,7 @@
       }
     },
     "Missouri": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Missouri Revisor — §610.023 custodian, response and denial",
@@ -2661,16 +2661,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
+          ],
+          "finding": "Section 610.023(3): act on request by end of third business day after custodian receives it.",
+          "question": "Check special law-enforcement timelines."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
+          ],
+          "finding": "Production may exceed three days for reasonable cause; custodian must explain delay in detail and give place and earliest availability date and time.",
+          "question": "Check special records and fee-related delays."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -2697,10 +2703,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
+          ],
+          "finding": "On request, written denial grounds citing specific law due by end of third business day after receipt of request for statement.",
+          "question": "Check special denial procedures."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -3884,7 +3893,7 @@
       }
     },
     "Oklahoma": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Oklahoma Attorney General — Open Records Act summary (updated July 2025)",
@@ -3915,10 +3924,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/027.html"
+          ],
+          "finding": "2026 PAC advisement applies 24A.5 access for any person, subject to exemptions.",
+          "question": "Check requester-specific statutory restrictions."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -3933,16 +3945,22 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/027.html"
+          ],
+          "finding": "2026 PAC advisement applies prompt reasonable access; delays limited to preparation and avoiding excessive disruption of essential functions.",
+          "question": "Reconcile current statutory text and special deadlines."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/027.html"
+          ],
+          "finding": "2026 PAC advisement confirms direct copying costs, search costs for excessive disruption, qualifying news-media search fee exception, and advance payment for estimated allowable fees exceeding $75.",
+          "question": "Check full public-interest exception, commercial fees, redaction fees and 2026 amendments."
         },
         "personnel": {
           "status": "pending_reconciliation",
