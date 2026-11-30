@@ -3178,7 +3178,7 @@
       }
     },
     "New Jersey": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "NJ Legislature — OPRA definitions and exemptions (2024 enactment)",
@@ -3217,16 +3217,24 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/index.html",
+            "https://www.nj.gov/grc/public/faqs/"
+          ],
+          "finding": "N.J.S.A. 47:1A-5(i): ordinary response within seven business days; commercial and Daniel's Law review requests may take 14 business days with notice within seven. Small fire districts receive seven additional business days.",
+          "question": "Reconcile emergency and immediate-access exceptions."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/index.html",
+            "https://www.nj.gov/grc/public/faqs/"
+          ],
+          "finding": "Section 5(i) permits reasonable extensions with timely notice; archived records generally due within 21 business days of notice.",
+          "question": "Check interactions with special criminal records and emergency exceptions."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -3253,10 +3261,14 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-29",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/index.html",
+            "https://www.nj.gov/grc/public/faqs/"
+          ],
+          "finding": "Section 5(i) treats missed applicable deadlines as denial, subject to exceptions for inaccurate or absent requester identification/contact details.",
+          "question": "Reconcile written reasons and special denial rules."
         },
         "appeals": {
           "status": "pending_reconciliation",
