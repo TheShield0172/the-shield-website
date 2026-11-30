@@ -3300,7 +3300,7 @@
       }
     },
     "New Mexico": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "New Mexico DOJ — IPRA statutory procedures and enforcement",
@@ -3331,28 +3331,44 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+          ],
+          "finding": "Every person may inspect nonexempt public records.",
+          "question": "Check current statutory exceptions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+          ],
+          "finding": "Oral or written requests accepted; statutory procedures and penalties apply to written requests. Include name, address, telephone and sufficient record detail.",
+          "question": "Reconcile current section 14-2-8 and electronic submission rules."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+          ],
+          "finding": "Written explanation required if inspection not allowed within three business days.",
+          "question": "Check special record timelines."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+          ],
+          "finding": "Inspection promptly, ordinarily within 15 calendar days; broad or excessively burdensome requests may require additional time.",
+          "question": "Reconcile section 14-2-10 extension notice and special exemptions."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -3379,16 +3395,24 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+          ],
+          "finding": "Written reasons for denial ordinarily due within 15 calendar days.",
+          "question": "Verify required signatories and special denial rules."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+          ],
+          "finding": "Requester, attorney general or district attorney may sue in district court; DOJ also accepts complaints.",
+          "question": "Check filing limitations and remedies."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -3400,7 +3424,7 @@
           "status": "pending_reconciliation",
           "checked": null,
           "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "question": "Reconcile current enacted statutes and Albuquerque Journal v Board of Education A-1-CA-40172 (October 30, 2024); DOJ warns guide does not reflect opinion: https://www.nmag.gov/publications/compliance-guides/"
         }
       }
     },
