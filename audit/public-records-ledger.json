@@ -384,7 +384,7 @@
       }
     },
     "California": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "California DOJ public records guidance",
@@ -419,22 +419,31 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Official legislative section 7922.530/7922.535 returned HTTP 403 on 2026-11-27; obtain official agency guidance and statutory text before certification."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://oag.ca.gov/system/files/media/pra-guidelines.pdf"
+          ],
+          "finding": "DOJ guidance: disclosure determination within 10 days; qualifying extension up to 14 additional days.",
+          "question": "Reconcile current Government Code 7922.535 and special deadlines."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Official legislative section 7922.530/7922.535 returned HTTP 403 on 2026-11-27; obtain official agency guidance and statutory text before certification."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://oag.ca.gov/system/files/media/pra-guidelines.pdf"
+          ],
+          "finding": "Determination is not production; provide estimated availability and disclose within reasonable time.",
+          "question": "Verify current statutory prompt-production language and critical incident video timelines."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://oag.ca.gov/system/files/media/pra-guidelines.pdf"
+          ],
+          "finding": "DOJ charges direct duplication costs, not ordinary search or redaction; electronic extraction/programming may incur costs.",
+          "question": "Verify statewide statutory exceptions, waiver rules and electronic redaction case law."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -2505,7 +2514,7 @@
       }
     },
     "Mississippi": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Mississippi Ethics Commission — Public Records Act and complaint process",
@@ -2532,28 +2541,40 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "finding": "Section 25-61-5 grants access to any person subject to exemptions.",
+          "question": "Reconcile enacted amendments and record-specific restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "finding": "Follow published reasonable agency procedures; absent adopted procedures, written request triggers one-working-day access rule.",
+          "question": "Check electronic submission and special procedures."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "finding": "Section 25-61-5 requires production or denial within seven working days, or written specific explanation of delay.",
+          "question": "Check enacted amendments and effective dates."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "finding": "Ordinary outer limit 14 working days absent mutual agreement or specified competitive proposal exception.",
+          "question": "Reconcile procurement exceptions and enacted amendments."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -2580,16 +2601,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "finding": "Written denial must identify specific exemption; denial files retained at least three years.",
+          "question": "Check special denial provisions and amendments."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "finding": "Section 25-61-13 permits Ethics Commission complaint or chancery court action with notice to Commission.",
+          "question": "Verify filing limits, judicial review and remedies."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
