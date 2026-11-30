@@ -2209,7 +2209,7 @@
       }
     },
     "Michigan": {
-      "status": "preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Michigan DTMB — GS11 approved November 17, 2026",
@@ -2318,22 +2318,31 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-15-235.pdf"
+          ],
+          "finding": "Written request to FOIA coordinator; electronic receipt generally one business day after transmission, with special junk-mail rule.",
+          "question": "Check section 3 exceptions and subsection 10."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-15-235.pdf"
+          ],
+          "finding": "Substantive response generally within five business days of receipt; one extension up to ten business days.",
+          "question": "Check subsection 10 and special records."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-15-235.pdf"
+          ],
+          "finding": "Section 5 response deadline is not a fixed production deadline.",
+          "question": "Reconcile Cramer and current production remedies."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -2366,16 +2375,22 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-240"
+          ],
+          "finding": "Optional written appeal to public body head or civil action; appeal response generally ten business days with one unusual-circumstances extension up to ten business days.",
+          "question": "Check fee appeals separately."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-11-30",
+          "sources": [
+            "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-15-240"
+          ],
+          "finding": "Disclosure action within 180 days of final denial; circuit court or Court of Claims for state body.",
+          "question": "Verify accrual after administrative appeal and separate fee deadlines."
         },
         "amendments": {
           "status": "pending_reconciliation",
