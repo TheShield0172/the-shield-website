@@ -194,7 +194,7 @@
       }
     },
     "Arizona": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Arizona Legislature — Title 39",
@@ -271,10 +271,13 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00121-02.htm"
+          ],
+          "finding": "Superior court special action available; criminal-case victims may seek special action within that case; substantially prevailing requesters may recover reasonable fees and costs; wrongful denial may support damages.",
+          "question": "Reconcile special-action rules, limitations and notice-of-claim requirements."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -1120,7 +1123,7 @@
       }
     },
     "Idaho": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Idaho Attorney General — public records",
@@ -1145,22 +1148,31 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
+          ],
+          "finding": "Direct an explicitly identified public-records request to the designated custodian; noncompliant requests need not receive a response.",
+          "question": "Reconcile additional identity and residency requirements under §74-102."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
+          ],
+          "finding": "Grant or deny within 3 working days for residents; 21 days for nonresidents not employed by a resident.",
+          "question": "Clarify treatment of nonresidents employed by residents."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
+          ],
+          "finding": "Written retrieval extension: 10 working days for residents or 35 days for nonresidents; electronic conversion may use mutually agreed delivery time.",
+          "question": "Reconcile AG July 2026 manual describing 35 working days with statutory wording of 35 days."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1187,10 +1199,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
+          ],
+          "finding": "Failure to respond within applicable period constitutes denial under subsection (3).",
+          "question": "Verify written denial requirements and filing trigger under §74-115."
         },
         "appeals": {
           "status": "pending_reconciliation",
