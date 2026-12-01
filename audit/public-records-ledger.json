@@ -642,7 +642,7 @@
       }
     },
     "Connecticut": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Connecticut General Assembly Chapter 14",
@@ -669,10 +669,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.cga.ct.gov/2026/sup/chap_014.htm"
+          ],
+          "finding": "§1-210(a): access generally extends to every person, subject to statutory exceptions.",
+          "question": "Check special requester restrictions and 2026 session acts."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -687,10 +690,13 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.cga.ct.gov/2026/sup/chap_014.htm"
+          ],
+          "finding": "§1-210(a): prompt inspection during business hours; do not describe four business days as an unconditional production deadline.",
+          "question": "Check commission promptness decisions and copying rules."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -699,16 +705,22 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.cga.ct.gov/2026/sup/chap_014.htm"
+          ],
+          "finding": "§1-210(b)(2): privacy-based exemption for personnel, medical and similar files, not a categorical personnel exemption.",
+          "question": "Reconcile §1-214 notice and objection procedures and controlling privacy decisions."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.cga.ct.gov/2026/sup/chap_014.htm"
+          ],
+          "finding": "§1-210(b)(3): criminal investigative records may be withheld on specified public-interest grounds, not merely because an investigation exists.",
+          "question": "Reconcile arrest disclosure under §1-215 and specialized statutes."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -735,15 +747,18 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.cga.ct.gov/current/PUB/chap_014.htm"
+          ],
+          "finding": "2025 compilation directs readers to January 2026 supplement; §1-210 is included in that supplement.",
+          "question": "Check enacted 2026 session laws and effective dates."
         }
       }
     },
     "Delaware": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Delaware Code — current FOIA chapter",
@@ -778,16 +793,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/"
+          ],
+          "finding": "§10003(h): substantive response as soon as possible and within 15 business days; access, denial or qualifying extension.",
+          "question": "Check special request categories and any separate receipt acknowledgment rules."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/"
+          ],
+          "finding": "§10003(h): extension for volume, legal advice or stored/archived records requires reason and good-faith time estimate; 15 business days is not unconditional production.",
+          "question": "Check special email provisions and enforcement of estimates."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -814,10 +835,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/"
+          ],
+          "finding": "§10003(h)(2): whole or partial denial must state reasons; itemized withheld-record index not required.",
+          "question": "Reconcile petition procedure and judicial remedies."
         },
         "appeals": {
           "status": "pending_reconciliation",
