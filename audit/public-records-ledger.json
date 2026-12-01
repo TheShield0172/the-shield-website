@@ -4,7 +4,7 @@
   "policy": "Imported profile links are leads, not newly verified sources. Complete only when every topic has dated primary evidence and unresolved issues are resolved or explicitly scoped.",
   "states": {
     "Alabama": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Official statute § 36-12-40",
@@ -27,16 +27,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.sos.alabama.gov/public-records-request"
+          ],
+          "finding": "Secretary of State applies §36-12-40 to Alabama citizens; online published records are available to anyone.",
+          "question": "Verify current statutory text and exceptions to citizenship restriction."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.sos.alabama.gov/public-records-request"
+          ],
+          "finding": "Secretary of State requires its completed request form for copies; inspection can be arranged separately.",
+          "question": "Reconcile §36-12-44 and local agency procedures; do not generalize this office policy."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -51,10 +57,13 @@
           "question": "Verify current production rules and exceptions against primary authority."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.sos.alabama.gov/public-records-request"
+          ],
+          "finding": "Secretary of State lists $1 per page plus outside costs and advance payment after estimate; this is office-specific.",
+          "question": "Verify statewide fee limits, waivers and applicability of newer statutory procedures."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -101,7 +110,7 @@
       }
     },
     "Alaska": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Alaska Department of Law — APRA guide",
@@ -126,22 +135,31 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.law.alaska.gov/doclibrary/APRA.html"
+          ],
+          "finding": "Executive agencies accept written paper or electronic requests; identify the agency holding the records.",
+          "question": "Verify municipal rules and current 2 AAC 96 text."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.law.alaska.gov/doclibrary/APRA.html"
+          ],
+          "finding": "Initial substantive response generally due in ten working days; separate receipt acknowledgment is not always sent.",
+          "question": "Verify current regulation and exceptions outside executive agencies."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.law.alaska.gov/doclibrary/APRA.html"
+          ],
+          "finding": "Initial response may be an estimate, clarification or extension rather than production; ordinary extension is ten working days, further extensions possible; AS 40.25.115 electronic services have distinct timing.",
+          "question": "Reconcile current AS 40.25.110/.115 and 2 AAC 96.325."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -174,16 +192,22 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.law.alaska.gov/doclibrary/APRA.html"
+          ],
+          "finding": "Administrative denial appeal to agency head by mail or hand delivery within 60 working days; untimely response can be appealed.",
+          "question": "Verify judicial review route and current regulatory text."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.law.alaska.gov/doclibrary/APRA.html"
+          ],
+          "finding": "Executive agency administrative appeal period is 60 working days from denial.",
+          "question": "Verify judicial filing deadline and exhaustion exceptions."
         },
         "amendments": {
           "status": "pending_reconciliation",
