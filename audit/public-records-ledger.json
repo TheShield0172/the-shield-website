@@ -318,7 +318,7 @@
       }
     },
     "Arkansas": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Arkansas Attorney General FOIA overview",
@@ -355,22 +355,33 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf#page=504",
+            "https://arkansasag.gov/divisions/opinions-foia/arkansas-freedom-of-information-act/"
+          ],
+          "finding": "Under §25-19-105(e), records in active use or storage require written certification and an inspection appointment within three working days; do not treat this as a universal grace period.",
+          "question": "Check 2026 amendments and exceptions."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf#page=504",
+            "https://arkansasag.gov/divisions/opinions-foia/arkansas-freedom-of-information-act/"
+          ],
+          "finding": "Ordinary reproduction and transmission costs apply; existing staff time generally excluded, subject to §25-19-109 and other laws; discretionary public-interest waiver for primarily noncommercial requests; advance payment may be required above $25.",
+          "question": "Reconcile special electronic services and 2026 amendments."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf#page=504"
+          ],
+          "finding": "Personnel/evaluation requests generally trigger a 24-hour disclosure determination and notice efforts; subjects or designated representatives may access their own otherwise exempt records.",
+          "question": "Verify substantive disclosure tests and subsection (c)(4) exceptions."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -385,10 +396,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf#page=504"
+          ],
+          "finding": "Reasonably segregable nonexempt portions must be released; commingling alone is not a basis for denial.",
+          "question": "Verify judicial remedies and special denial rules."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -517,7 +531,7 @@
       }
     },
     "Colorado": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Colorado Department of Revenue CORA guidance",
@@ -540,10 +554,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://cdor.colorado.gov/cora"
+          ],
+          "finding": "CORA generally permits inspection by any person, subject to statutory restrictions.",
+          "question": "Reconcile current statute and CCJRA distinctions."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -558,16 +575,24 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://cdor.colorado.gov/cora",
+            "https://coag.gov/media-center/colorado-open-records-act-cora/"
+          ],
+          "finding": "Ordinary CORA availability period is three working days, with up to seven additional working days for qualifying circumstances; agency-specific receipt and payment policies differ.",
+          "question": "Verify 2026 amendments and separate CCJRA deadlines."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://cdor.colorado.gov/cora",
+            "https://coag.gov/media-center/colorado-open-records-act-cora/"
+          ],
+          "finding": "DOR and Attorney General publish $41.37 hourly staff rate; DOR identifies first hour free. Do not apply CORA rate automatically to criminal justice records.",
+          "question": "Verify current statutory cap, waiver rules and CCJRA fees."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -576,10 +601,13 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://coag.gov/media-center/colorado-open-records-act-cora/"
+          ],
+          "finding": "CCJRA distinguishes mandatory access to records of official action from discretionary access to other criminal justice records.",
+          "question": "Verify statutory exceptions, balancing standards and body-camera disclosure overrides."
         },
         "body_camera": {
           "status": "pending_reconciliation",
