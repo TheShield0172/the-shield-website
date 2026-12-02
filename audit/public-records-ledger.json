@@ -4490,7 +4490,7 @@
       }
     },
     "Rhode Island": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "RI Legislature §38-2-2 definitions/exemptions",
@@ -4529,16 +4529,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm"
+          ],
+          "finding": "Persons and entities generally have inspection and copying rights under §38-2-3(a).",
+          "question": "Reconcile specialized exclusions and 2026 enacted changes."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm"
+          ],
+          "finding": "Identifiable written requests need not use agency forms; readily available public documents need no written request.",
+          "question": "Check agency electronic submission procedures and special records."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -4547,10 +4553,13 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-3.htm"
+          ],
+          "finding": "Ordinary access deadline is 10 business days; a particularized written justification can support up to 20 additional business days.",
+          "question": "Reconcile special record deadlines and 2026 bills."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -4577,10 +4586,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://webserver.rilegislature.gov/statutes/title38/38-2/38-2-7.HTM"
+          ],
+          "finding": "Written specific grounds and appeal instructions due within 10 business days; silence generally constitutes denial, subject to valid extension.",
+          "question": "Verify appeal routes and payment-related fee waiver exceptions."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -4603,7 +4615,7 @@
       }
     },
     "South Carolina": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "South Carolina Legislature — FOIA definitions, deadlines, fees, exemptions, appeals (§§30-4-20–100)",
@@ -4620,16 +4632,22 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-40(a)(2) requires redaction of dying victim final statements in 911 audio unless next of kin waives privacy.",
+          "question": "Check other 911 confidentiality statutes and dispatch records."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-30(A) grants access to persons, excluding individuals serving imprisonment sentences, subject to constitutional rights.",
+          "question": "Check specialized access and use restrictions."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -4638,22 +4656,31 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-30(C) requires availability determination with reasons within 10 days excluding weekends and legal holidays, or 20 such days for records older than 24 months.",
+          "question": "Check special record procedures and 2026 session laws."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "Granted records due 30 calendar days after determination or required deposit receipt; 35 for records older than 24 months; written mutual extensions possible.",
+          "question": "Check special recording procedures."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-30(B) caps search, retrieval and redaction at actual cost and qualified lowest-paid staff rate; no disclosure-review fee or electronic copy charge; deposit up to 25%; discretionary public-interest reduction.",
+          "question": "Check special statutory fee schedules."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -4662,10 +4689,13 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-40(a)(3) provides specified harm-based law enforcement exemptions; subsection (b) requires segregation.",
+          "question": "Check separate body-camera statute and disciplinary records."
         },
         "body_camera": {
           "status": "pending_reconciliation",
