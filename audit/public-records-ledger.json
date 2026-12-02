@@ -1325,7 +1325,7 @@
       }
     },
     "Illinois": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Illinois Legislature section 3 request and response",
@@ -1360,16 +1360,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
+          ],
+          "finding": "Any person may inspect or copy subject to sections 7 and 8.5.",
+          "question": "Reconcile specialized requester restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
+          ],
+          "finding": "Written requests directed to public body; electronic request must be in message body, not attachment or link. Standard form cannot be required; oral requests may be honored.",
+          "question": "Check effective dates and specialized request procedures."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -1378,10 +1384,13 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
+          ],
+          "finding": "Ordinary requests require compliance or denial within five business days; statutory extension up to five additional business days, or written agreed extension. Commercial, recurrent and voluminous requests have separate rules.",
+          "question": "Verify special timelines and human-verification tolling."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1408,10 +1417,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
+          ],
+          "finding": "Missed ordinary response or extension deadline constitutes denial; late copies cannot be charged under section 3.",
+          "question": "Verify section 9 written denial requirements."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -1434,7 +1446,7 @@
       }
     },
     "Indiana": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Indiana Public Access Counselor complaints",
@@ -1477,16 +1489,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://secure.in.gov/dor/legal-records-requests/"
+          ],
+          "finding": "DOR guidance distinguishes 24-hour in-person/telephone acknowledgment from seven calendar days for mail, email or fax.",
+          "question": "Reconcile current IC 5-14-3-9 and HEA 1360."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://secure.in.gov/dor/legal-records-requests/"
+          ],
+          "finding": "IC 5-14-3-3(b), as described by DOR, requires production within a reasonable time, not within acknowledgment periods.",
+          "question": "Verify current statutory text and recording-specific deadlines."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1531,10 +1549,13 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.in.gov/pac/"
+          ],
+          "finding": "PAC identifies APRA changes under HEA 1360 including suspicion-related notices and reporting.",
+          "question": "Read enacted HEA 1360 and effective dates before updating eligibility or denial guidance."
         }
       }
     },
