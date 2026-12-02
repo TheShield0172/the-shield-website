@@ -4730,7 +4730,7 @@
       }
     },
     "South Dakota": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "South Dakota Legislature — current chapter 1-27",
@@ -4777,34 +4777,49 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "§1-27-1 includes state citizens and other interested persons.",
+          "question": "Check special access restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "§§1-27-35,37: informal request to custodian; after denial, written request to public record officer.",
+          "question": "Check electronic submission and special agency procedures."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "§1-27-37: formal written request after informal denial requires response within ten business days.",
+          "question": "Reconcile special agency deadlines."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "Response may give a reasonable time estimate instead of producing records; no universal ten-day production deadline.",
+          "question": "Check special record deadlines."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "§§1-27-35,36: actual costs; staff time may be charged for requests exceeding one hour; estimates above $50 require written acceptance; discretionary public-interest waiver.",
+          "question": "Verify current administrative rate rules."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -4825,22 +4840,31 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "§1-27-37 requires written reasons; missed deadline or missed estimate without revision is deemed denial.",
+          "question": "Check special agency exceptions."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "§1-27-38 permits civil action or Office of Hearing Examiners review by registered or certified mail.",
+          "question": "Check subsequent judicial review under chapter 1-26."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.sdlegislature.gov/Statutes/1-27"
+          ],
+          "finding": "§1-27-38 provides 90 days from denial for initial civil action or administrative review.",
+          "question": "Verify subsequent judicial deadline and estimate disputes."
         },
         "amendments": {
           "status": "pending_reconciliation",
@@ -4851,7 +4875,7 @@
       }
     },
     "Tennessee": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Tennessee Comptroller — TPRA FAQ",
@@ -4902,10 +4926,13 @@
           "question": "Verify current production rules and exceptions against primary authority."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
+          ],
+          "finding": "Official OORC guidance lists presumptively reasonable standard copy charges of $0.15 monochrome and $0.50 color, with labor generally chargeable after the first hour; higher actual copy costs may apply.",
+          "question": "Verify current schedule, statutory exceptions, waiver rules and aggregation."
         },
         "personnel": {
           "status": "pending_reconciliation",
