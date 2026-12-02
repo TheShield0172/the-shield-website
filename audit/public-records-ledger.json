@@ -864,7 +864,7 @@
       }
     },
     "Florida": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Florida Legislature — 2026 Chapter 119",
@@ -887,10 +887,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0100-0199%2F0119%2FSections%2F0119.07.html"
+          ],
+          "finding": "Section 119.07(1)(a) generally permits inspection and copying by any person under reasonable conditions.",
+          "question": "Check specialized eligibility restrictions for exempt records."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -899,10 +902,13 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0100-0199%2F0119%2FSections%2F0119.07.html"
+          ],
+          "finding": "Section 119.07(1)(c) requires prompt acknowledgment and good-faith response, not a fixed number of days.",
+          "question": "Check special statutory deadlines for particular records."
         },
         "production": {
           "status": "pending_reconciliation",
@@ -911,10 +917,13 @@
           "question": "Verify current production rules and exceptions against primary authority."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://www.leg.state.fl.us/statUTES/index.cfm?App_mode=Display_Statute&URL=0100-0199%2F0119%2F0119.html"
+          ],
+          "finding": "Section 119.07(4) permits up to 15 cents for ordinary qualifying single-sided copies, 5 cents additional for double-sided copies, and reasonable special charges for extensive resources or assistance.",
+          "question": "Verify waiver authority and special fee statutes."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -935,10 +944,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0100-0199%2F0119%2FSections%2F0119.07.html"
+          ],
+          "finding": "Section 119.07(1)(d)-(f) requires segregation, statutory basis for exemption and detailed written reasons upon request.",
+          "question": "Verify enforcement and exceptions to segregation."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -1106,7 +1118,7 @@
       }
     },
     "Hawaii": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Hawaii Office of Information Practices — UIPA",
@@ -1125,10 +1137,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0011.htm"
+          ],
+          "finding": "Section 92F-11 generally grants access to any person, subject to statutory exceptions.",
+          "question": "Check specialized restrictions and agency coverage."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -1179,16 +1194,22 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0015_0005.htm"
+          ],
+          "finding": "Section 92F-15.5 permits optional appeal to Office of Information Practices without forfeiting subsequent circuit court review.",
+          "question": "Verify administrative appeal deadline and procedural rules."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-01",
+          "sources": [
+            "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0015.htm"
+          ],
+          "finding": "Section 92F-15(a) provides two years from agency denial to bring an action compelling disclosure.",
+          "question": "Verify tolling and separate personal-record or administrative appeal deadlines."
         },
         "amendments": {
           "status": "pending_reconciliation",
