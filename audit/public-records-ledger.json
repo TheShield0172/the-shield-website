@@ -1560,7 +1560,7 @@
       }
     },
     "Iowa": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Iowa Legislature 2026 Chapter 22",
@@ -1601,10 +1601,13 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.legis.iowa.gov/docs/publications/FTNO/1543201.pdf"
+          ],
+          "finding": "Legislative staff summary recognizes in-person and written requests to the lawful custodian.",
+          "question": "Verify section 22.3 text and electronic request procedures."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -1613,16 +1616,22 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.legis.iowa.gov/docs/code/2026/22.8.pdf"
+          ],
+          "finding": "Section 22.8(4) permits reasonable good-faith delay for specified injunction or confidentiality determinations; the 20-calendar-day ceiling and ordinary ten-business-day benchmark apply to paragraph d, not all requests.",
+          "question": "Check current case law on unreasonable delay and 2026 session laws."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.legis.iowa.gov/docs/publications/FTNO/1543201.pdf"
+          ],
+          "finding": "Legislative staff summary describes reasonable fees capped at actual service cost.",
+          "question": "Verify statutory fee calculation, free inspection and waiver rules."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -1669,7 +1678,7 @@
       }
     },
     "Kansas": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Kansas Legislature 2026 section 45-218",
@@ -1704,10 +1713,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf"
+          ],
+          "finding": "Section 45-218 permits inspection by any person subject to statutory exceptions.",
+          "question": "Reconcile 2026 amendments and use restrictions."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -1716,16 +1728,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf"
+          ],
+          "finding": "Agency must act on request by end of third business day after receipt.",
+          "question": "Check 2026 text and special statutory exceptions."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf"
+          ],
+          "finding": "If access is delayed, custodian must explain why and identify earliest available inspection time and place; three days is not unconditional production deadline.",
+          "question": "Check 2026 text and special record categories."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1752,10 +1770,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf"
+          ],
+          "finding": "On request, written denial grounds with specific legal authority are due by end of third business day after receipt of that request.",
+          "question": "Check 2026 text and appeal routes."
         },
         "appeals": {
           "status": "pending_reconciliation",
