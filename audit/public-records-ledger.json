@@ -4254,7 +4254,7 @@
       }
     },
     "Oregon": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Oregon Legislature — 2025 ORS Chapter 192",
@@ -4287,16 +4287,24 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0030.pdf"
+          ],
+          "finding": "Written requests to designated custodian trigger statutory procedure.",
+          "question": "Check electronic submission and agency-specific rules."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0030.pdf"
+          ],
+          "finding": "ORS 192.324 requires acknowledgment or completed response within five business days of receipt by designated individual.",
+          "question": "Reconcile ORS 192.329 exceptions and tolling."
         },
         "production": {
           "status": "pending_reconciliation",
@@ -4305,10 +4313,14 @@
           "question": "Verify current production rules and exceptions against primary authority."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0030.pdf"
+          ],
+          "finding": "Estimate and requester confirmation required above $25; public-interest reduction discretionary; attorney exemption-determination time excluded; county clerk fees separately governed.",
+          "question": "Check 2026 amendments and special fee schedules."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -4355,7 +4367,7 @@
       }
     },
     "Pennsylvania": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "OOR official statutory text",
@@ -4402,16 +4414,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.openrecords.pa.gov/RTKL/CitizensGuide.cfm"
+          ],
+          "finding": "Written grant, denial or qualifying extension within five business days; silence is deemed denial.",
+          "question": "Reconcile statutory sections 901–902 and special records."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.openrecords.pa.gov/RTKL/CitizensGuide.cfm"
+          ],
+          "finding": "Qualifying extension of 30 calendar days; initial response is not unconditional production deadline.",
+          "question": "Check statutory extension notice and consent rules."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -4444,16 +4462,24 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.openrecords.pa.gov/Appeals/HowToFile.cfm",
+            "https://www.openrecords.pa.gov/RTKL/CitizensGuide.cfm"
+          ],
+          "finding": "Ordinary state/local agency denial appeal to OOR is free; written grounds and request/response required.",
+          "question": "Check criminal investigative records and Act 22 separate jurisdiction."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.openrecords.pa.gov/Appeals/HowToFile.cfm",
+            "https://www.openrecords.pa.gov/RTKL/CitizensGuide.cfm"
+          ],
+          "finding": "Ordinary OOR appeal within 15 business days of mailed denial or deemed denial; judicial appeal generally 30 calendar days from mailing final determination.",
+          "question": "Verify statutory sections 1101, 1301–1302 and special recording deadlines."
         },
         "amendments": {
           "status": "pending_reconciliation",
