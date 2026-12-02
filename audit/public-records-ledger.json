@@ -1799,7 +1799,7 @@
       }
     },
     "Kentucky": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Kentucky AG — 2026 decision on residency, forms and appeals",
@@ -1842,10 +1842,13 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/acts/21rs/documents/0160.pdf"
+          ],
+          "finding": "2021 enacted amendment to KRS 61.880 requires written compliance decision within five days excluding weekends and legal holidays.",
+          "question": "Confirm current codified text and 2026 amendments; distinguish delayed production under 61.872."
         },
         "production": {
           "status": "pending_reconciliation",
@@ -1878,22 +1881,33 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/acts/21rs/documents/0160.pdf"
+          ],
+          "finding": "Partial or full refusal must identify the applicable exception and explain its application.",
+          "question": "Check current codification and special agency exceptions."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/kar/titles/040/001/030/",
+            "https://apps.legislature.ky.gov/law/acts/21rs/documents/0160.pdf"
+          ],
+          "finding": "AG review requires written request and written denial if provided; AG does not reconsider decisions; circuit court review available.",
+          "question": "Confirm direct judicial route and special legislative records procedure."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/acts/21rs/documents/0160.pdf",
+            "https://apps.legislature.ky.gov/law/kar/titles/040/001/030/"
+          ],
+          "finding": "2021 enacted text provides 30 days from AG decision for judicial appeal.",
+          "question": "Confirm current KRS 61.880 and limitations for direct court action."
         },
         "amendments": {
           "status": "pending_reconciliation",
@@ -1904,7 +1918,7 @@
       }
     },
     "Louisiana": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Louisiana Legislative Auditor — Public Records Law FAQ revised August 2026",
@@ -1931,16 +1945,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.legis.la.gov/legis/LawPrint.aspx?d=99691"
+          ],
+          "finding": "R.S. 44:32 generally permits adults to inspect records; custodian may inquire about age and identity.",
+          "question": "Reconcile R.S. 44:31.1 incarceration and other eligibility exceptions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://legis.la.gov/Legis/Law.aspx?d=99703"
+          ],
+          "finding": "R.S. 44:35 recognizes in-person, written and electronic requests.",
+          "question": "Verify custodian-specific procedures and special record categories."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -1949,10 +1969,14 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://legis.la.gov/legis/LawPrint.aspx?d=99701",
+            "https://legis.la.gov/Legis/Law.aspx?d=99703"
+          ],
+          "finding": "Immediately available records must be presented immediately; active-use records require written certification and appointment within three days excluding weekends and legal public holidays. Five-day enforcement trigger is distinct from production.",
+          "question": "Reconcile estimates and exceptions under 44:32 and 2026 amendments."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1985,10 +2009,13 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://legis.la.gov/Legis/Law.aspx?d=99703"
+          ],
+          "finding": "District court in custodian's parish may hear mandamus, injunction or declaratory relief after denial or five qualifying days without written determination or reasonable time estimate.",
+          "question": "Verify filing limitations and special remedies."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
