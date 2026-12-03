@@ -37,24 +37,30 @@
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-03",
           "sources": [
-            "https://www.sos.alabama.gov/public-records-request"
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
           ],
-          "finding": "Secretary of State requires its completed request form for copies; inspection can be arranged separately.",
-          "question": "Reconcile §36-12-44 and local agency procedures; do not generalize this office policy."
+          "finding": "Reasonable specificity required; standard forms or written procedures may be required, and are required for time-intensive requests. Clarification restarts statutory clocks.",
+          "question": "Verify scope exclusions and definition of proper request."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
+          ],
+          "finding": "Current codified §36-12-44 requires acknowledgment within 10 business days for proper standard and time-intensive requests.",
+          "question": "Verify applicability exclusions under §36-12-43 and special statutes."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
+          ],
+          "finding": "Standard substantive response due 15 business days after acknowledgment, extendible in 15-business-day increments by written notice. Time-intensive classification notice due within 15 business days after acknowledgment; substantive response generally due 45 business days after election to proceed.",
+          "question": "Verify time-intensive extensions and payment-related deadlines in full statutory context."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -84,10 +90,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
+          ],
+          "finding": "Standard request rebuttable denial presumption at earlier of 30 business or 60 calendar days after acknowledgment without substantive response, or after estimated fee payment without production; statutory exceptions apply including partial response and ongoing negotiations.",
+          "question": "Verify time-intensive denial thresholds and judicial remedies."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -973,7 +982,7 @@
       }
     },
     "Georgia": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Georgia Attorney General — open government FAQ",
@@ -1050,10 +1059,14 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.georgia.gov/document/publication/citizens-guide-open-government/download",
+            "https://law.justia.com/codes/georgia/title-50/chapter-18/article-4/section-50-18-71/"
+          ],
+          "finding": "Submit to custodian or designated officer; written request needed to invoke statutory enforcement; email or fax accepted where normally used.",
+          "question": "Reconcile current special submission rules."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -1062,16 +1075,24 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.georgia.gov/key-issues/open-government/faq-open-government",
+            "https://law.justia.com/codes/georgia/title-50/chapter-18/article-4/section-50-18-71/"
+          ],
+          "finding": "Produce available responsive records within three business days; for unavailable existing records provide a schedule and produce as soon as practicable.",
+          "question": "Reconcile current enacted amendments and special record categories."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.georgia.gov/key-issues/open-government/faq-open-government",
+            "https://gov.georgia.gov/contact-us/open-records-request"
+          ],
+          "finding": "Ordinary copies capped at ten cents per page; first 15 minutes of labor free; advance estimate for costs over $25 and prepayment may be required over $500.",
+          "question": "Verify special statutory fees and discretionary waiver scope."
         },
         "personnel": {
           "status": "pending_reconciliation",
