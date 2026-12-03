@@ -5731,7 +5731,7 @@
       }
     },
     "Wisconsin": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Wisconsin DOJ — official public-records FAQ and fees",
@@ -5778,16 +5778,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.wisdoj.gov/Open%20Government/PRL_guide.pdf#page=94"
+          ],
+          "finding": "Section 19.35(4)(a) requires prompt fulfillment or denial without a fixed general numerical deadline.",
+          "question": "Check 2025–26 amendments and any record-specific deadlines."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.wisdoj.gov/Open%20Government/PRL_guide.pdf#page=94"
+          ],
+          "finding": "Timing is contextual; no universal ten-day production deadline.",
+          "question": "Check current codification and special audiovisual procedures."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -5814,16 +5820,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.wisdoj.gov/Open%20Government/PRL_guide.pdf#page=94"
+          ],
+          "finding": "Written requests require written denial reasons and review notice; following oral denial, demand written reasons within five business days.",
+          "question": "Verify current text and case-law specificity requirements."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.wisdoj.gov/Open%20Government/PRL_guide.pdf#page=94"
+          ],
+          "finding": "Written requests may be enforced by mandamus or application to attorney general or district attorney.",
+          "question": "Verify section 19.37 current text and filing limits."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -5840,7 +5852,7 @@
       }
     },
     "Wyoming": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Wyoming Legislature — Public Records Act statutory text",
@@ -5871,22 +5883,31 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf#page=68"
+          ],
+          "finding": "Section 16-4-202(a) generally permits inspection by any person subject to exceptions.",
+          "question": "Check special requester restrictions and 2026 enactments."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf#page=68"
+          ],
+          "finding": "Applications go to designated public records person.",
+          "question": "Verify permitted submission channels and special agency rules."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf#page=68"
+          ],
+          "finding": "Seven business days from acknowledged receipt for notice when records are outside agency custody; this is not a general acknowledgment deadline.",
+          "question": "Reconcile 2026 proposed three-day acknowledgment amendment with enacted session laws."
         },
         "production": {
           "status": "pending_reconciliation",
