@@ -4979,7 +4979,7 @@
       }
     },
     "Texas": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Texas Legislature — current Government Code Chapter 552",
@@ -5020,10 +5020,13 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://www.texasattorneygeneral.gov/open-government/members-public/how-request-public-information"
+          ],
+          "finding": "Written request to designated officer or designee by mail, email, hand delivery or another approved method; existing records only.",
+          "question": "Reconcile current §552.234 and 2025 amendments."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -5088,7 +5091,7 @@
       }
     },
     "Utah": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Utah Legislature — GRAMA full chapter (current compilation)",
@@ -5121,16 +5124,22 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://archives.utah.gov/transparency-services/government-records-access/faq/"
+          ],
+          "finding": "Written request to holding entity with name, address, telephone if available and specific description; portal, email, fax, mail or in person.",
+          "question": "Reconcile current §63G-2-204."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://archives.utah.gov/transparency-services/government-records-access/faq/"
+          ],
+          "finding": "Official guidance states ordinary substantive response within ten business days; not a separate receipt acknowledgment.",
+          "question": "Verify expedited response and extraordinary circumstances in current statute."
         },
         "production": {
           "status": "pending_reconciliation",
@@ -5139,10 +5148,13 @@
           "question": "Verify current production rules and exceptions against primary authority."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://archives.utah.gov/transparency-services/government-records-access/faq/"
+          ],
+          "finding": "Filing is free; actual costs of providing records may be charged; waiver denial is appealable.",
+          "question": "Verify statutory fee calculation and waiver criteria."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -5163,22 +5175,31 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://archives.utah.gov/transparency-services/government-records-access/faq/"
+          ],
+          "finding": "Failure to respond is deemed denial; notice should identify chief administrative officer and appeal right.",
+          "question": "Verify all mandatory notice elements under §63G-2-205."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://archives.utah.gov/transparency-services/government-records-access/faq/"
+          ],
+          "finding": "Initial appeal to chief administrative officer; subsequent review by Government Records Office director; district court review available.",
+          "question": "Reconcile current §§401–404, direct judicial routes and local appeal variants; FAQ retains legacy committee references."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-02",
+          "sources": [
+            "https://archives.utah.gov/transparency-services/government-records-access/faq/"
+          ],
+          "finding": "Official guidance identifies 30-day periods for initial appeal, director appeal and judicial review of director order.",
+          "question": "Verify triggering events, mediation tolling and exceptions in current statutes."
         },
         "amendments": {
           "status": "pending_reconciliation",
