@@ -5463,7 +5463,7 @@
       }
     },
     "Washington": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Washington Legislature — RCW 42.56.080",
@@ -5526,16 +5526,22 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?Cite=42.56.520"
+          ],
+          "finding": "RCW 42.56.520 requires an initial response within five business days.",
+          "question": "Check special statutory procedures and exceptions."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?Cite=42.56.520"
+          ],
+          "finding": "Initial response may provide records, a link, or a reasonable completion estimate; five days is not a universal production deadline.",
+          "question": "Verify installment and estimate challenge rules under RCW 42.56.080 and .550."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -5562,10 +5568,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?Cite=42.56.520"
+          ],
+          "finding": "Written specific reasons required; agency review deemed complete at end of second business day after denial of inspection.",
+          "question": "Verify exemption explanation requirements under .210 and judicial remedies."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -5588,7 +5597,7 @@
       }
     },
     "West Virginia": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "WV Legislature — § 29B-1-1 policy",
@@ -5627,34 +5636,49 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://code.wvlegislature.gov/pdf/29b-1-3/"
+          ],
+          "finding": "Every person may inspect or copy subject to statutory exemptions.",
+          "question": "Verify special record-specific access restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://code.wvlegislature.gov/pdf/29b-1-3/"
+          ],
+          "finding": "Direct request to custodian with reasonable specificity; electronic copies available on request when records exist electronically.",
+          "question": "Verify agency-specific submission channels and whether oral requests trigger deadlines."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://code.wvlegislature.gov/pdf/29b-1-3/"
+          ],
+          "finding": "Substantive response due as soon as practicable, at most five days excluding weekends and legal holidays.",
+          "question": "Verify special statutes and treatment of incomplete requests."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://code.wvlegislature.gov/pdf/29b-1-3/"
+          ],
+          "finding": "Within response period custodian may provide copies or specify inspection time and place, or deny; not unconditional delivery of copies.",
+          "question": "Verify case law on scheduling and delays."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://code.wvlegislature.gov/pdf/29b-1-3/"
+          ],
+          "finding": "Reproduction fees limited to actual reproduction cost; search, retrieval and hourly reimbursement prohibited.",
+          "question": "Verify waiver provisions and special fee statutes."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -5675,16 +5699,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://code.wvlegislature.gov/pdf/29b-1-3/"
+          ],
+          "finding": "Written denial reasons and finality notice with circuit court remedy required.",
+          "question": "Verify partial denial and segregability requirements."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://code.wvlegislature.gov/29B-1-5/"
+          ],
+          "finding": "Denied requester may seek injunction or declaration in circuit court where record is kept; de novo review, burden on public body.",
+          "question": "Verify filing limitations, costs and any alternative review routes."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
