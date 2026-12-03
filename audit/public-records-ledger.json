@@ -5210,7 +5210,7 @@
       }
     },
     "Vermont": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Vermont Legislature — § 316 access and fees",
@@ -5249,10 +5249,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/01/005/00316"
+          ],
+          "finding": "Any person may inspect or copy agency public records under §316(a).",
+          "question": "Check special statutory access restrictions."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -5267,10 +5270,13 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/01/005/00318"
+          ],
+          "finding": "Ordinarily produce within three business days; active-use/storage certification sets availability within one calendar week; unusual circumstances allow written extension to at most ten business days from receipt.",
+          "question": "Check special record-specific deadlines and negotiated arrangements."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -5297,16 +5303,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/01/005/00318"
+          ],
+          "finding": "Written certification identifies withheld records, statutory grounds, supporting facts, responsible officials and agency-head appeal rights; missed deadlines constitute denial.",
+          "question": "Check special exemptions and segregation requirements."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/01/005/00318"
+          ],
+          "finding": "Agency-head appeal determination due within five business days; upheld denial must explain judicial review under §319.",
+          "question": "Verify §319 and judicial filing limits."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -5323,7 +5335,7 @@
       }
     },
     "Virginia": {
-      "status": "expanded_preliminary",
+      "status": "partial_primary_review",
       "prior_profile_sources": [
         [
           "Virginia Legislature — § 2.2-3704 requests, deadlines and fees",
@@ -5362,10 +5374,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+          ],
+          "finding": "§2.2-3704(A) grants access to Commonwealth citizens and qualifying media representatives; custodian may require name and legal address.",
+          "question": "Check special access rights for nonresidents and investigative files."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -5374,22 +5389,31 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+          ],
+          "finding": "Within five working days provide records or a statutory written substantive response; receipt acknowledgment alone is insufficient.",
+          "question": "Check special agency and record-specific procedures."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+          ],
+          "finding": "Qualifying written extension permits seven additional working days, or 60 working days for §2.2-3706.1 investigative files; court extensions possible.",
+          "question": "Verify investigative-file eligibility and tolling exceptions."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+          ],
+          "finding": "Reasonable actual costs only; advance written fee notice and offer of estimate; deposit may be required if estimated charges exceed $200, with response clock tolled pending requester response.",
+          "question": "Verify waiver rules and special fee provisions."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -5410,10 +5434,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+          ],
+          "finding": "Full or partial withholding requires subject description and specific statutory authority per category; nonresponse is deemed denial.",
+          "question": "Verify enforcement and segregation provisions elsewhere in chapter."
         },
         "appeals": {
           "status": "pending_reconciliation",
