@@ -250,34 +250,51 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00121.htm"
+          ],
+          "finding": "Any person may inspect during office hours.",
+          "question": "Check specific confidentiality and requester exceptions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00121-01.htm",
+            "https://www.azleg.gov/legtext/57leg/1R/laws/0102.pdf"
+          ],
+          "finding": "Inspection or copies may be requested; mailed copies of records not online may be requested. Commercial-use affirmation or statement required under 2025 chapter 102.",
+          "question": "Check commercial-use exceptions and agency-specific submission rules."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00121-01.htm"
+          ],
+          "finding": "Prompt response required; no numerical general acknowledgment deadline in §39-121.01.",
+          "question": "Check special statutes and controlling case law."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00121-01.htm"
+          ],
+          "finding": "Copies must be furnished promptly; no general numerical production deadline in this section.",
+          "question": "Check judicial interpretation of promptness and special deadlines."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00129.htm",
+            "https://www.azleg.gov/legtext/56leg/1R/laws/0190.htm"
+          ],
+          "finding": "Local law enforcement video copy fee may be capped at $46 per video-hour reviewed under §39-129, subject to §39-127.",
+          "question": "Verify general fee rules, victim exceptions and final disposition of 2026 SB1437."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -298,10 +315,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-03",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00121-01.htm"
+          ],
+          "finding": "Failure to respond promptly or provide a required withholding index constitutes denial; index duty has specified agency exclusions.",
+          "question": "Check scope of index exclusions and other denial notice requirements."
         },
         "appeals": {
           "status": "partial_primary_verified",
