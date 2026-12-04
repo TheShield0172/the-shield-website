@@ -28,12 +28,14 @@
         },
         "eligibility": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-03",
           "sources": [
-            "https://www.sos.alabama.gov/public-records-request"
+            "https://www.sos.alabama.gov/public-records-request",
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-43",
+            "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/SB270-enr.pdf"
           ],
-          "finding": "Secretary of State applies §36-12-40 to Alabama citizens; online published records are available to anyone.",
-          "question": "Verify current statutory text and exceptions to citizenship restriction."
+          "finding": "Act 2024-278 changed the statutory entitlement from citizen to resident; §36-12-43 defines resident by permanent Alabama domicile, intent to remain and reasonable proof.",
+          "question": "Check special access rights for nonresidents and subsequent amendments."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -57,10 +59,11 @@
           "status": "partial_primary_verified",
           "checked": "2026-12-03",
           "sources": [
-            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44"
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-44",
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-43"
           ],
-          "finding": "Standard substantive response due 15 business days after acknowledgment, extendible in 15-business-day increments by written notice. Time-intensive classification notice due within 15 business days after acknowledgment; substantive response generally due 45 business days after election to proceed.",
-          "question": "Verify time-intensive extensions and payment-related deadlines in full statutory context."
+          "finding": "Standard substantive response due 15 business days after acknowledgment, extendible in 15-business-day increments by written notice. Time-intensive classification notice due within 15 business days after acknowledgment; substantive response generally due 45 business days after election to proceed. A substantive response can be an inspection appointment, fee-conditioned offer or reasoned denial; it is not necessarily actual delivery. Business days are normal office operating days.",
+          "question": "Verify time-intensive extensions and payment-related deadlines; resolve exactly eight hours classification."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -291,10 +294,12 @@
           "checked": "2026-12-03",
           "sources": [
             "https://www.azleg.gov/ars/39/00129.htm",
-            "https://www.azleg.gov/legtext/56leg/1R/laws/0190.htm"
+            "https://www.azleg.gov/legtext/56leg/1R/laws/0190.htm",
+            "https://www.azleg.gov/alisPDFs/council/2025_Blends.pdf#page=118",
+            "https://www.azleg.gov/legtext/57leg/1r/laws/0037.htm"
           ],
-          "finding": "Local law enforcement video copy fee may be capped at $46 per video-hour reviewed under §39-129, subject to §39-127.",
-          "question": "Verify general fee rules, victim exceptions and final disposition of 2026 SB1437."
+          "finding": "Local law enforcement video copy fee is optional and capped at $46 per video-hour reviewed under §39-129. Section 39-127 provides qualifying crime victims free copies of reports and recordings, including audio and video, from investigating or charging agencies; 2025 chapters 37 and 65 reconcile those changes.",
+          "question": "Verify general fee rules and final disposition/effective date of 2026 SB1437."
         },
         "personnel": {
           "status": "pending_reconciliation",
