@@ -1009,16 +1009,22 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&SubMenu=1&URL=0100-0199%2F0119%2FSections%2F0119.071.html&mode=View+Statutes"
+          ],
+          "finding": "§119.071(2)(k) protects employee misconduct complaints and investigation material until inactive or written notice of conclusion and disciplinary decision.",
+          "question": "Verify criminal investigative exemptions, §112.533 and 2026 amendments."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&SubMenu=1&URL=0100-0199%2F0119%2FSections%2F0119.071.html&mode=View+Statutes"
+          ],
+          "finding": "§119.071(2)(l) protects recordings in residences, health/social service facilities and reasonably private places; specified recorded persons, representatives, lawful occupants and court orders trigger limited disclosure. Minimum retention 90 days; other exemptions remain applicable.",
+          "question": "Reconcile 2026 session laws and other exemptions affecting release."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -2216,19 +2222,21 @@
           "finding": "Written denial or anticipated denial within five working days; statutory basis required; burdensome-request protection requires court procedure."
         },
         "appeals": {
-          "status": "checked_general_rule",
-          "checked": "2026-11-26",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
           "sources": [
-            "https://legislature.maine.gov/statutes/1/title1sec409.html"
+            "https://web.legislature.maine.gov/legis/statutes/1/title1sec409.html"
           ],
-          "question": null
+          "finding": "§409(1) provides Superior Court review in county of residence or agency principal office; agency position due 14 calendar days after service.",
+          "question": "Check special-record review procedures and court rules."
         },
         "filing_limits": {
-          "status": "partial",
-          "checked": "2026-11-26",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
           "sources": [
-            "https://legislature.maine.gov/statutes/1/title1sec409.html"
+            "https://web.legislature.maine.gov/legis/statutes/1/title1sec409.html"
           ],
+          "finding": "§409(1) provides 30 calendar days from receipt of written notice of refusal, denial or failure.",
           "question": "Confirm trigger absent written notice and applicable court rules."
         },
         "amendments": {
