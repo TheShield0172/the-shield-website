@@ -659,10 +659,13 @@
           "question": "Verify statutory exceptions, balancing standards and body-camera disclosure overrides."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://leg.colorado.gov/bills/sb26-190"
+          ],
+          "finding": "Enacted SB26-190 clarifies that immediate family of a person killed by officer use of force must receive incident audio and video within 21 days of the incident regardless of a misconduct complaint. This family-access rule is not a universal public release deadline.",
+          "question": "Read signed act and reconcile public-request deadlines, privacy redactions, investigation delays and family-access exceptions under CRS 24-31-902."
         },
         "denial": {
           "status": "pending_reconciliation",
@@ -683,10 +686,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://leg.colorado.gov/bills/sb26-190",
+            "https://leg.colorado.gov/bills/HB25-1114"
+          ],
+          "finding": "SB26-190 became law June 3, 2026, chapter 337. HB25-1114 became law in 2025 and addresses recording defense evidence inspection.",
+          "question": "Reconcile signed acts with current codification and identify other 2026 CORA and CCJRA amendments."
         }
       }
     },
