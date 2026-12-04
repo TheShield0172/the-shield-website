@@ -740,10 +740,13 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://www.cga.ct.gov/2023/rpt/pdf/2023-R-0267.pdf"
+          ],
+          "question": "Reconcile current §1-206(a) and 2026 amendments.",
+          "finding": "Legislative research report explains four-business-day nonresponse triggers appeal, not mandatory production; ten business days for certain personnel files."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -791,16 +794,22 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://www.cga.ct.gov/current/pub/chap_014.htm"
+          ],
+          "question": "Verify judicial review under §4-183 and 2026 session amendments.",
+          "finding": "§1-206(b)(1): appeal denial to Freedom of Information Commission by notice of appeal."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://www.cga.ct.gov/current/pub/chap_014.htm"
+          ],
+          "question": "Verify judicial review deadline and special exceptions.",
+          "finding": "§1-206(b)(1): file commission appeal within 30 days after denial; receipt or qualifying postmark determines filing date."
         },
         "amendments": {
           "status": "partial_primary_verified",
@@ -873,16 +882,22 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/"
+          ],
+          "question": "Verify police disciplinary disclosure statutes and privacy case law.",
+          "finding": "§10002(o)(1): personnel, medical or pupil files exempt where disclosure invades personal privacy."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/"
+          ],
+          "question": "Verify police administrative investigations and special disclosure laws.",
+          "finding": "§10002(o)(3): civil or criminal law-enforcement investigatory files excluded; separate criminal-record and intelligence exclusions apply."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -900,16 +915,22 @@
           "question": "Reconcile petition procedure and judicial remedies."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/"
+          ],
+          "question": "Verify petition procedure and agency-specific exceptions.",
+          "finding": "§10005(b)-(e): judicial relief or Attorney General petition; specified state bodies require Chief Deputy petition before Superior Court appeal; custodian bears justification burden."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/"
+          ],
+          "question": "Verify tolling and applicability to optional petitions.",
+          "finding": "§10005(b): suit within 60 days of denial; for specified state bodies petition Chief Deputy within 60 days, then appeal adverse decision to Superior Court within 60 days."
         },
         "amendments": {
           "status": "pending_reconciliation",
