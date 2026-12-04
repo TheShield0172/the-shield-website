@@ -174,10 +174,15 @@
           "question": "Reconcile current AS 40.25.110/.115 and 2 AAC 96.325."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://law.alaska.gov/doclibrary/APRA.html",
+            "https://www.akleg.gov/basis/get_documents.asp?docid=3536&session=27",
+            "https://law.justia.com/codes/alaska/title-40/chapter-25/article-1/section-40-25-110/"
+          ],
+          "question": "Reconcile 2026 amendments and municipal fee rules; distinguish electronic services under AS 40.25.115.",
+          "finding": "AS 40.25.110: if monthly search and copying exceeds five person-hours, all qualifying labor is chargeable at actual salary and benefit cost, not just excess hours. Public-interest waivers are discretionary and uniformly applied to similarly situated persons."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -186,10 +191,14 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://www.akleg.gov/basis/get_documents.asp?docid=3537&session=27",
+            "https://law.justia.com/codes/alaska/title-40/chapter-25/article-1/section-40-25-120/"
+          ],
+          "question": "Confirm 2026 amendments and controlling case law; distinguish administrative investigations.",
+          "finding": "AS 40.25.120(a)(6) limits law-enforcement withholding to specified harms, including interference with proceedings, privacy, fair trial, confidential sources or methods, circumvention and physical safety."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -409,19 +418,25 @@
           "question": "Reconcile special electronic services and 2026 amendments."
         },
         "personnel": {
-          "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "status": "partial_primary_review",
+          "checked": "2026-12-04",
           "sources": [
-            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf#page=504"
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf",
+            "https://arkansasag.gov/wp-content/uploads/2024-FOIA-Handbook-21st-Edition-ver4-SINGLES.pdf",
+            "https://law.justia.com/codes/arkansas/title-25/chapter-19/section-25-19-105/"
           ],
-          "finding": "Personnel/evaluation requests generally trigger a 24-hour disclosure determination and notice efforts; subjects or designated representatives may access their own otherwise exempt records.",
-          "question": "Verify substantive disclosure tests and subsection (c)(4) exceptions."
+          "finding": "Section 25-19-105(c) conditions disclosure of employee evaluations on final suspension or termination resolution, reliance on the records and compelling public interest. Subject access remains available. Custodian generally decides within 24 hours; expedited AG review is available, with gross-salary exception.",
+          "question": "Reconcile subsequent amendments and case law distinguishing personnel from evaluation records."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://media.ark.org/statelibrary/AR-Public-Library-Laws-Annotated-2025-2026.pdf",
+            "https://law.justia.com/codes/arkansas/title-25/chapter-19/section-25-19-105/"
+          ],
+          "question": "Confirm current codification, 2026 amendments and case law on closure and undisclosed status.",
+          "finding": "Section 25-19-105(b)(6) exempts undisclosed law enforcement investigations of suspected criminal activity; this is not a categorical exemption for all administrative investigations."
         },
         "body_camera": {
           "status": "pending_reconciliation",
