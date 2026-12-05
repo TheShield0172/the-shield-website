@@ -2336,16 +2336,23 @@
           "finding": "First two hours of search and preparation free; actual costs for standard format, reasonable fees for customized format; discretionary waiver on request for affidavit-supported indigency or public interest."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-311",
+            "https://mgaleg.maryland.gov/2024RS/chapters_noln/Ch_549_sb0007E.pdf"
+          ],
+          "finding": "Ordinary personnel records are mandatorily withheld subject to specified access rights. Police misconduct investigations, hearings, disciplinary decisions and unsolicited positive feedback are excluded from that classification; technical infractions remain personnel records.",
+          "question": "Check technical-infraction definition, other exemptions and 2026 enactments."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-351"
+          ],
+          "finding": "Investigatory withholding is discretionary, with seven statutory grounds limiting withholding from persons in interest. Nontechnical police misconduct records have mandatory medical, contact and family redactions and discretionary other witness redactions; specified prosecutors have access. Notify subject upon inspection without revealing requester identity.",
+          "question": "Check judicial interpretation of person in interest and 2026 amendments."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -2459,16 +2466,23 @@
           "question": "Check special fee statutes and approved exceptions."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://malegislature.gov/Laws/GeneralLaws/Parti/Titlei/Chapter4/Section7",
+            "https://malegislature.gov/Laws/SessionLaws/Acts/2020/Chapter253"
+          ],
+          "finding": "The personnel/privacy exemption in clause 26(c) expressly excludes law enforcement misconduct investigation records, following 2020 chapter 253. Other exemptions may still apply.",
+          "question": "Check case law on disciplinary records outside misconduct investigations and 2026 amendments."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://malegislature.gov/Laws/GeneralLaws/Parti/Titlei/Chapter4/Section7"
+          ],
+          "finding": "Clause 26(f) protects nonpublic investigatory materials where disclosure would probably prejudice effective law enforcement contrary to public interest; not a categorical exemption for every investigative record.",
+          "question": "Check judicial interpretation, segregability and application to completed misconduct investigations."
         },
         "body_camera": {
           "status": "pending_reconciliation",
