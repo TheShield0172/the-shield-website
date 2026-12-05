@@ -2805,10 +2805,13 @@
           "question": "Check POST records and 2026 amendments."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/cite/13.82"
+          ],
+          "finding": "Subdivision 7 protects active criminal investigative data except public arrest, service-request and incident data. Inactive files generally public except jeopardy to another investigation, protected identities and offensive recordings; court evidence public. District court may order active-file disclosure after balancing benefit and harm.",
+          "question": "Reconcile special classifications in subdivisions 8–11 and administrative misconduct investigations under 13.43."
         },
         "body_camera": {
           "status": "partial_primary_verified",
