@@ -1247,10 +1247,13 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://oip.hawaii.gov/wp-content/uploads/2016/06/Log-Basic-Training-PowerPoint-TRANSCRIPT-June-2016.pdf#page=35"
+          ],
+          "finding": "OIP training describes notice within ten working days, or acknowledgment within ten and notice within twenty in complex cases.",
+          "question": "Confirm current administrative rule text and exceptions; distinguish notice from delivery."
         },
         "production": {
           "status": "pending_reconciliation",
@@ -1334,19 +1337,24 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-102/",
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-101/"
+          ],
+          "finding": "Access generally extends to every person; residency affects timing. Resident definition generally requires continuous Idaho domicile for 30 days, with statutory entity and family provisions.",
+          "question": "Reconcile special restrictions and nonresident employee timing."
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-04",
           "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-102/",
             "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
           ],
-          "finding": "Direct an explicitly identified public-records request to the designated custodian; noncompliant requests need not receive a response.",
-          "question": "Reconcile additional identity and residency requirements under §74-102."
+          "finding": "Direct clearly identified request to designated custodian. Provide contact details and sworn residency declaration; sufficiently describe records, including date range when required. Email permitted.",
+          "question": "Confirm special legislative request rules and identity exceptions."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -1373,10 +1381,14 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-106/",
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-113/"
+          ],
+          "finding": "Personnel information generally exempt except specified employment and compensation details; written consent and separate own-record access provisions may apply.",
+          "question": "Verify exceptions to own-record access and police discipline-specific rules."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -1400,16 +1412,23 @@
           "question": "Verify written denial requirements and filing trigger under §74-115."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-115/",
+            "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0748.pdf"
+          ],
+          "finding": "Published code provides district court enforcement where records are located; 2026 HB748 proposes magistrate court complaint route.",
+          "question": "Verify final disposition and effective date of HB748 before treating court route as current."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-04",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-115/"
+          ],
+          "finding": "Published code specifies 180 calendar days from mailing of denial or partial denial.",
+          "question": "Reconcile HB748 disposition and deemed-denial filing trigger."
         },
         "amendments": {
           "status": "pending_reconciliation",
