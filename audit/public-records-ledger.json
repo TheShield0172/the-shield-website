@@ -1603,22 +1603,24 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
           "sources": [
-            "https://secure.in.gov/dor/legal-records-requests/"
+            "https://secure.in.gov/dor/legal-records-requests/",
+            "https://www.in.gov/pac/files/advisory/26-FC-122-Koch-Advisory-Opinion.pdf"
           ],
-          "finding": "DOR guidance distinguishes 24-hour in-person/telephone acknowledgment from seven calendar days for mail, email or fax.",
-          "question": "Reconcile current IC 5-14-3-9 and HEA 1360."
+          "finding": "IC 5-14-3-9: 24 hours for telephone or in-person requests; seven days from receipt for mail, fax or approved electronic portal; silence is deemed denial.",
+          "question": "Confirm 2026 codified text and electronic portal rules."
         },
         "production": {
-          "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
           "sources": [
-            "https://secure.in.gov/dor/legal-records-requests/"
+            "https://secure.in.gov/dor/legal-records-requests/",
+            "https://faqs.in.gov/hc/en-us/articles/115005226148-How-long-does-the-agency-have-to-give-me-the-records-I-requested"
           ],
-          "finding": "IC 5-14-3-3(b), as described by DOR, requires production within a reasonable time, not within acknowledgment periods.",
-          "question": "Verify current statutory text and recording-specific deadlines."
+          "finding": "Production is required within a reasonable time, not the acknowledgment period.",
+          "question": "Reconcile current statute and special recording deadlines."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1754,10 +1756,13 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://ipib.iowa.gov/26fc0032-steve-hebert-v-city-fort-dodge-dismissal-order"
+          ],
+          "question": "Verify full current statute and recording-specific exceptions.",
+          "finding": "Section 22.7(5) protects investigative reports but immediate incident facts generally public unless serious investigative jeopardy or clear present danger."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -1772,16 +1777,22 @@
           "question": "Verify current denial rules and exceptions against primary authority."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://ipib.iowa.gov/public-records/chapter-22-frequently-asked-questions-0"
+          ],
+          "question": "Verify chapter 22.10 and 23.12 text and judicial review.",
+          "finding": "District court enforcement in county of principal place of business or formal IPIB complaint; board jurisdiction excludes specified branches."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://ipib.iowa.gov/about-ipib/ipib-frequently-asked-questions-chapter-23"
+          ],
+          "question": "Verify separate judicial enforcement limitation.",
+          "finding": "Section 23.7 complaint deadline is 60 days from violation or reasonable discovery; board cannot waive deadline."
         },
         "amendments": {
           "status": "pending_reconciliation",
