@@ -2796,10 +2796,13 @@
           "finding": "Inspection free; qualifying paper copies up to 100 pages capped at 25 cents/page; special commercial-value and waiver questions remain."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/2026/cite/13.43"
+          ],
+          "finding": "Complaint existence and status are public regardless of discipline; final disciplinary disposition, reasons and supporting data are public subject to confidential-source and other exceptions. Collective bargaining arbitration can postpone finality; fully reversed discipline does not become public. Undercover personnel have special protections.",
+          "question": "Check POST records and 2026 amendments."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -2826,16 +2829,22 @@
           "question": "Reconcile special-record denial rules."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/2026/cite/13.085"
+          ],
+          "finding": "Sworn administrative complaint to compel compliance requires $1,000 filing fee or bond; final decision review under §§14.63–14.69.",
+          "question": "Verify alternative district court remedy under §13.08 and current agency naming."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/2026/cite/13.085"
+          ],
+          "finding": "Administrative complaint within two years of violation; undiscoverable concealment or misrepresentation permits filing within one year of discovery. Reconsideration of probable-cause dismissal within five business days.",
+          "question": "Verify distinct civil action and judicial review deadlines."
         },
         "amendments": {
           "status": "pending_reconciliation",
