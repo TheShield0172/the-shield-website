@@ -5050,16 +5050,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
+          ],
+          "finding": "Statutory entitlement limited to Tennessee citizens; agencies may voluntarily serve others.",
+          "question": "Confirm current codified text and special access rights."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
+          ],
+          "finding": "Inspection-only requests cannot be required in writing; copies may require writing or a form; remote channels available subject to agency policy.",
+          "question": "Check current statute and agency-specific channels."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -5068,10 +5074,13 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
+          ],
+          "finding": "Prompt access when practicable; otherwise within seven business days provide records, written denial or reasonable production estimate.",
+          "question": "Reconcile current statute and special exceptions."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -5101,10 +5110,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
+          ],
+          "finding": "Written denial must state basis within seven business days when prompt access is impracticable.",
+          "question": "Verify judicial remedy and filing limits."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -5183,10 +5195,13 @@
           "question": "Verify current acknowledgment rules and exceptions against primary authority."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1"
+          ],
+          "finding": "§552.221 requires prompt production; if unavailable within ten business days, written certification and reasonable availability date and hour required.",
+          "question": "Check special suspension and body-camera rules."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -5213,10 +5228,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1"
+          ],
+          "finding": "§552.221(f)-(g), as amended effective September 1 2025, requires written notice within ten business days for no responsive records or withholding under a previous determination, identifying that determination.",
+          "question": "Reconcile §552.301 and exceptions."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -5231,10 +5249,13 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1"
+          ],
+          "finding": "HB4219 effective September 1 2025 added §552.221(f)-(g) notice duties.",
+          "question": "Review remaining HB4219 provisions and other 2025 enactments."
         }
       }
     },
