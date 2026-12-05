@@ -3043,28 +3043,31 @@
           "question": "Verify current request rules and exceptions against primary authority."
         },
         "acknowledgment": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-29",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
           "sources": [
             "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
           ],
-          "finding": "Section 610.023(3): act on request by end of third business day after custodian receives it.",
-          "question": "Check special law-enforcement timelines."
+          "finding": "Action required by third business day after custodian receives request.",
+          "question": "Check special records statutes."
         },
         "production": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-29",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
           "sources": [
             "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
           ],
-          "finding": "Production may exceed three days for reasonable cause; custodian must explain delay in detail and give place and earliest availability date and time.",
-          "question": "Check special records and fee-related delays."
+          "finding": "Reasonable cause permits later production; custodian must explain delay and specify earliest availability; available requested format required.",
+          "question": "Check judicial interpretations of reasonable cause."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.026"
+          ],
+          "finding": "Ordinary paper copies up to 9 by 14 inches capped at $0.10 per page; labor limits and lowest-cost staffing apply; discretionary public-interest reduction; advance payment permitted.",
+          "question": "Check special record fee schedules and Gross v Parson application."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -3085,13 +3088,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-29",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
           "sources": [
             "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
           ],
-          "finding": "On request, written denial grounds citing specific law due by end of third business day after receipt of request for statement.",
-          "question": "Check special denial procedures."
+          "finding": "On request, written denial citing specific law due by third business day after receipt of request for statement.",
+          "question": "Check special law enforcement denial rules."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -3106,10 +3109,13 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.026"
+          ],
+          "finding": "Effective August 28 2025, HB145 and 59 added withdrawal for unpaid fees or unanswered clarification after 90 days, or 150 days if fees exceed $1,000, with required notice and litigation exception. Similar requests within six months may incur prior fees.",
+          "question": "Check other 2026 session laws affecting chapter 610."
         }
       }
     },
@@ -3372,37 +3378,40 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
           "sources": [
             "https://www.leg.state.nv.us/nrs/NRS-239.html"
           ],
-          "finding": "NRS 239.0107 accepts oral or written requests to the custodian.",
-          "question": "Check special record request requirements and enacted 2025 amendments."
+          "finding": "NRS 239.0107 permits oral or written requests to custodian.",
+          "question": "Check agency forms under 239.008 and special records."
         },
         "acknowledgment": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
           "sources": [
             "https://www.leg.state.nv.us/nrs/NRS-239.html"
           ],
-          "finding": "NRS 239.0107 requires action by end of fifth business day after custodian receives request.",
-          "question": "Check statutory exceptions."
+          "finding": "NRS 239.0107 requires statutory action by fifth business day after receipt, not merely acknowledgment.",
+          "question": "Check exceptions in subsection 2."
         },
         "production": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
           "sources": [
             "https://www.leg.state.nv.us/nrs/NRS-239.html"
           ],
-          "finding": "Five business days is not an unconditional production deadline: written notice of earliest reasonably expected availability is permitted, with further written explanation and revised date if missed.",
-          "question": "Check exceptions and enforcement."
+          "finding": "If unavailable within five business days, written notice must specify earliest reasonably expected availability; missed estimate requires explanation and revised date.",
+          "question": "Check special record exceptions."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/NRS-239.html"
+          ],
+          "finding": "NRS 239.052 generally caps copy fee at actual cost unless specific law sets fee; waiver discretionary under written posted policy.",
+          "question": "Reconcile extraordinary charges and 2025 proposed fee amendments."
         },
         "personnel": {
           "status": "pending_reconciliation",
