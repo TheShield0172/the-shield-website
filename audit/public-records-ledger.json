@@ -2745,10 +2745,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/2026/cite/13.82"
+          ],
+          "finding": "Under §13.82 subd. 4, caller audio is private as to the caller; a transcript must be prepared on request and is public unless it identifies a person protected under subd. 17. Actual transcription cost applies.",
+          "question": "Check other confidentiality provisions and session-law changes."
         },
         "eligibility": {
           "status": "partial_primary_checked",
@@ -2805,10 +2808,13 @@
           "question": "Verify current investigations rules and exceptions against primary authority."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/2026/cite/13.825"
+          ],
+          "finding": "Under §13.825 subd. 2, recordings default to private/nonpublic with exceptions including qualifying firearm discharge and substantial bodily harm. Fatal force recordings generally must be released within 14 days unless the chief asserts investigative interference in writing; specified family members may request inspection within five days of request, subject to compelling investigative grounds.",
+          "question": "Reconcile 2026 session laws, data-subject access and retention rules."
         },
         "denial": {
           "status": "partial_primary_checked",
