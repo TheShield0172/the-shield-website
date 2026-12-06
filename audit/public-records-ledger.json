@@ -4365,10 +4365,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2025/070.html"
+          ],
+          "finding": "January 8 2026 PAC advisement: police-held 911 audio is not mandatory under 24A.8(A); discretionary withholding is subject to balancing requester/public interests and judicial review.",
+          "question": "Check non-police dispatch custodians and special confidentiality statutes."
         },
         "eligibility": {
           "status": "partial_primary_review",
@@ -4410,22 +4413,33 @@
           "question": "Check full public-interest exception, commercial fees, redaction fees and 2026 amendments."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/061.html",
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/024.html"
+          ],
+          "finding": "24A.7(A) permits withholding internal personnel investigations from the public; 24A.7(C) grants employee access to own file unless another statute makes it confidential. June 2026 PAC applied this to an apparent former employee.",
+          "question": "Verify current codification, mandatory public personnel fields and former employee scope."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.oklahoma.gov/content/dam/ok/en/oag/open-records/oma-and-ora-resources/Open%20Records%20One%20Pager%20Law%20Enforcement.pdf",
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2025/070.html"
+          ],
+          "finding": "24A.8 distinguishes mandatory listed police records from discretionary withholding of other records, subject to judicial balancing; initial incident information and arrest facts are among mandatory categories if kept.",
+          "question": "Check 24A.12, administrative investigations and current amendments."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.oklahoma.gov/content/dam/ok/en/oag/open-records/oma-and-ora-resources/Open%20Records%20One%20Pager%20Law%20Enforcement.pdf"
+          ],
+          "finding": "AG July 2025 guidance identifies mandatory disclosure categories under 24A.8(A)(10), including force, stops, arrests, investigative detentions and qualifying public-interest footage; redaction limitations do not excuse production.",
+          "question": "Verify current statutory redaction categories and 2026 amendments."
         },
         "denial": {
           "status": "pending_reconciliation",
@@ -6194,10 +6208,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.wyoleg.gov/2026/Digest/HB0151.pdf",
+            "https://wyoleg.gov/Session/2026/SessionLanding"
+          ],
+          "finding": "HB0151 proposed fee limits and remedies but was not considered for introduction on February 13, 2026; do not treat its proposed provisions as law.",
+          "question": "Identify disposition of separate 26LSO-0051 revisions and reconcile all enacted 2026 changes."
         }
       }
     }
