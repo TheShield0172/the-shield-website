@@ -1256,10 +1256,14 @@
           "question": "Confirm current administrative rule text and exceptions; distinguish notice from delivery."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://oip.hawaii.gov/wp-content/uploads/2013/09/acknowledgment_to_requester-revised.pdf",
+            "https://oip.hawaii.gov/wp-content/uploads/2005/05/0526-OIP-Op.-Ltr.-No.-05-14-Read-re-Withholding-of-Inmate-Records-and-Regulations-on-Inmate-Access-rights-1.pdf"
+          ],
+          "question": "Confirm current HAR 2-71-13 through 2-71-15 and exceptions.",
+          "finding": "OIP guidance distinguishes ordinary full disclosure within ten business days from notice-based production within five business days after notice or required prepayment; incremental releases generally follow twenty-business-day intervals."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1274,10 +1278,14 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0022.htm",
+            "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0013.htm"
+          ],
+          "question": "Verify current 92F-14 privacy balancing and police incident report disclosure decisions.",
+          "finding": "HRS 92F-22 separately limits individual access to own records, including criminal intelligence and investigative records maintained by qualifying crime-control agencies, confidential sources and pending proceedings against the individual. General public access is separately governed by 92F-13."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -1286,10 +1294,14 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0013.htm",
+            "https://oip.hawaii.gov/wp-content/uploads/2013/09/acknowledgment_to_requester-revised.pdf"
+          ],
+          "question": "Verify current mandatory notice contents and deadlines in HAR.",
+          "finding": "OIP notice guidance requires identification of withheld portions and justification for nondisclosure; HRS 92F-13 enumerates privacy, litigation, legitimate government function, other-law and legislative working-paper exceptions."
         },
         "appeals": {
           "status": "partial_primary_verified",
@@ -1924,10 +1936,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://ksrevisor.gov/rpts/2025NewAmendsAndRepealsKSAOrder.pdf",
+            "https://www.kslegislature.gov/b2025_26/laws/////045_000_0000_chapter/045_002_0000_article/"
+          ],
+          "question": "Read enacted session laws and reconcile 2026 codified provisions and subsequent enactments.",
+          "finding": "Official Revisor composite lists HB 2134 amendments to 45-219 and 45-221 effective July 1 2025; HB 2166 and HB 2007 affect 45-229 with changes effective July 1 2026. Older fee and exemption text must not be treated as current."
         }
       }
     },
