@@ -3605,16 +3605,26 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/",
+            "https://www.nj.gov/grc/public/faqs/",
+            "https://www.nj.gov/grc/decisions/pdf/2026-321.pdf"
+          ],
+          "finding": "GRC confirms out-of-state and commercial requesters may apply; anonymous requests allowed except victim records, but anonymous requesters cannot pursue OPRA enforcement.",
+          "question": "Check offender and litigation-specific restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/",
+            "https://www.nj.gov/grc/public/faqs/",
+            "https://www.nj.gov/grc/decisions/pdf/2026-321.pdf"
+          ],
+          "finding": "Written adopted form or equivalent letter/email containing required information; commercial-purpose certification required. Oral requests do not qualify.",
+          "question": "Check litigation certifications and agency portal rules."
         },
         "acknowledgment": {
           "status": "partial_primary_review",
@@ -3671,22 +3681,37 @@
           "question": "Reconcile written reasons and special denial rules."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/",
+            "https://www.nj.gov/grc/public/faqs/",
+            "https://www.nj.gov/grc/decisions/pdf/2026-321.pdf"
+          ],
+          "finding": "Named requester may elect Superior Court or GRC complaint, not both; GRC decisions appealable to Appellate Division.",
+          "question": "Reconcile court rules and common-law access remedies."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/",
+            "https://www.nj.gov/grc/public/faqs/",
+            "https://www.nj.gov/grc/decisions/pdf/2026-321.pdf"
+          ],
+          "finding": "45 calendar days from denial for OPRA complaint; GRC final decision appeal within 45 days. June 30 2026 decision 2026-321 rejected delay based on informal resolution attempts.",
+          "question": "Check tolling and court-specific computation."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/",
+            "https://www.nj.gov/grc/public/faqs/",
+            "https://www.nj.gov/grc/decisions/pdf/2026-321.pdf"
+          ],
+          "finding": "P.L.2024 c.16 effective September 3 2024 introduced revised forms and 45-day complaint limit; council adjudication deadline of 90 days plus possible 45-day extension begins 18 months after effective date, excluding mediation.",
+          "question": "Check subsequent 2025–2026 enactments."
         }
       }
     },
