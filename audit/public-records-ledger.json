@@ -4482,10 +4482,13 @@
           "question": "Reconcile ORS 192.329 exceptions and tolling."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.oregon.gov/puc/Documents/Law-Book_2026.pdf"
+          ],
+          "finding": "ORS 192.329 requires prompt completion or written reasonable estimate within ten business days after statutory acknowledgment deadline; staffing, service impairment and request volume exceptions apply. Fees and clarification suspend obligations; specified nonresponse or nonpayment for 60 days closes request.",
+          "question": "Reconcile 2026 session laws and special record procedures."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -4516,16 +4519,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.oregon.gov/puc/Documents/Law-Book_2026.pdf"
+          ],
+          "finding": "ORS 192.329(2) requires asserted exemptions, specific underlying law for ORS 192.355(8)/(9), segregability compliance, written noncustody statement where applicable and notice of review rights.",
+          "question": "Check special confidentiality exceptions and 2026 amendments."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://www.oregon.gov/puc/Documents/Law-Book_2026.pdf"
+          ],
+          "finding": "ORS 192.407 permits challenges to untimely responses and unreasonable estimates; ORS 192.411 permits state-agency denial petitions to Attorney General, generally decided within seven days subject to statutory exceptions.",
+          "question": "Verify local district attorney route under 192.415, elected official exceptions and court filing limits."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -5773,16 +5782,22 @@
           "question": "Verify exemption explanation requirements under .210 and judicial remedies."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.550"
+          ],
+          "finding": "RCW 42.56.550 permits superior court review of withholding and unreasonable time or cost estimates; agency bears burden. Review is de novo; prevailing requesters recover costs and reasonable attorney fees; daily penalties up to $100 are discretionary.",
+          "question": "Check county venue exceptions, special remedies and controlling case law."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-05",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.550"
+          ],
+          "finding": "RCW 42.56.550(6) establishes one year from exemption claim or last partial/installment production.",
+          "question": "Reconcile accrual for silent withholding, abandonment and other special remedies."
         },
         "amendments": {
           "status": "pending_reconciliation",
