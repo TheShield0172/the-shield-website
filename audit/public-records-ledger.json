@@ -1475,21 +1475,21 @@
         },
         "eligibility": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-06",
           "sources": [
             "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
           ],
-          "finding": "Any person may inspect or copy subject to sections 7 and 8.5.",
-          "question": "Reconcile specialized requester restrictions."
+          "finding": "Section 3(a) grants access to any person, subject to sections 7 and 8.5.",
+          "question": "Reconcile special requester categories and statutory definition of person."
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-06",
           "sources": [
             "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
           ],
-          "finding": "Written requests directed to public body; electronic request must be in message body, not attachment or link. Standard form cannot be required; oral requests may be honored.",
-          "question": "Check effective dates and specialized request procedures."
+          "finding": "Section 3(c) requires written requests, allows discretionary oral requests, prohibits mandatory standard forms; electronic request details must be in message body, not attachments or links.",
+          "question": "Confirm effective dates and special agency submission rules."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -1499,12 +1499,12 @@
         },
         "production": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-06",
           "sources": [
             "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
           ],
-          "finding": "Ordinary requests require compliance or denial within five business days; statutory extension up to five additional business days, or written agreed extension. Commercial, recurrent and voluminous requests have separate rules.",
-          "question": "Verify special timelines and human-verification tolling."
+          "finding": "Ordinary requests require compliance or denial within five business days, with a qualifying five-business-day extension or agreed written extension; special requester categories have separate timelines.",
+          "question": "Reconcile sections 3.1, 3.2 and 3.6."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -1540,16 +1540,24 @@
           "question": "Verify section 9 written denial requirements."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.ilga.gov/documents/legislation/ilcs/documents/000501400K9.5.htm",
+            "https://ilga.gov/Documents/legislation/ilcs/documents/000501400K11.htm"
+          ],
+          "finding": "Eligible requesters may seek Public Access Counselor review or circuit court injunctive or declaratory relief; commercial requests have limited PAC access.",
+          "question": "Check binding opinion review and special requester procedures."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.ilga.gov/documents/legislation/ilcs/documents/000501400K9.5.htm",
+            "https://ilga.gov/Documents/legislation/ilcs/documents/000501400K11.htm"
+          ],
+          "finding": "PAC review request must be signed, written and filed within 60 days of final denial with request and responses attached. Do not apply that limit automatically to direct court suits.",
+          "question": "Verify direct litigation limitation and administrative review deadlines."
         },
         "amendments": {
           "status": "pending_reconciliation",
@@ -1666,12 +1674,12 @@
         },
         "amendments": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-06",
           "sources": [
-            "https://www.in.gov/pac/"
+            "https://iga.in.gov/legislative/2022/bills/senate/117"
           ],
-          "finding": "PAC identifies APRA changes under HEA 1360 including suspicion-related notices and reporting.",
-          "question": "Read enacted HEA 1360 and effective dates before updating eligibility or denial guidance."
+          "finding": "Enacted Public Law 86 of 2022 restricts disclosure of daily police log information concerning minor crime victims absent parental consent or statutory/court exception.",
+          "question": "Reconcile current IC 5-14-3 text and later amendments through 2026."
         }
       }
     },
