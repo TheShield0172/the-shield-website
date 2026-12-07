@@ -2172,10 +2172,14 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://www.legis.la.gov/legis/Law.aspx?d=99691&p=y",
+            "https://www.legis.la.gov/legis/Law.aspx?d=99703"
+          ],
+          "finding": "RS 44:32(D) requires written exemption determination with legal basis within five days excluding weekends and legal holidays when disclosure status is questioned; 44:35(A) permits suit after five such days without written determination or reasonable time estimate.",
+          "question": "Check special agency rules and later amendments."
         },
         "appeals": {
           "status": "partial_primary_verified",
@@ -2187,10 +2191,13 @@
           "question": "Verify filing limitations and special remedies."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://www.legis.la.gov/legis/Law.aspx?d=99703"
+          ],
+          "finding": "RS 44:35(A) establishes a five-day silence trigger for suit, not an express outer filing deadline.",
+          "question": "Determine applicable prescription and case law before giving a filing deadline."
         },
         "amendments": {
           "status": "pending_reconciliation",
@@ -5640,10 +5647,13 @@
           "question": "Verify §319 and judicial filing limits."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/fullchapter/01/005"
+          ],
+          "finding": "Sections 318–319 specify agency decision timing but do not expressly state an outer requester filing deadline in the reviewed text.",
+          "question": "Verify applicable court rules, limitations and exhaustion."
         },
         "amendments": {
           "status": "pending_reconciliation",
