@@ -4681,16 +4681,23 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://www.openrecords.pa.gov/RTKL/About.cfm"
+          ],
+          "finding": "OOR interprets section 102 as requiring US legal residency, not Pennsylvania citizenship; qualifying entities may request.",
+          "question": "Reconcile current statutory amendments and anonymous requester policies."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://www.openrecords.pa.gov/RTKL/About.cfm",
+            "https://www.openrecords.pa.gov/RTKL/HowToFile.cfm"
+          ],
+          "finding": "Written requests preserve appeal rights; state and local agencies must accept the OOR standard form. Direct to agency open records officer.",
+          "question": "Check special police recording request procedures and current section 703."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -4711,10 +4718,13 @@
           "question": "Check statutory extension notice and consent rules."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://www.openrecords.pa.gov/RTKL/About.cfm"
+          ],
+          "finding": "OOR fee schedule governs ordinary charges; review to determine accessibility cannot be charged; other necessary costs must be reasonable unless statute provides otherwise.",
+          "question": "Verify current fee schedule, section 1307 waiver discretion and special recording fees."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -4735,10 +4745,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://www.openrecords.pa.gov/Documents/RTKL/PA_Right-To-Know_Law.pdf"
+          ],
+          "finding": "Section 903 requires written denial describing records, legal grounds, responsible officer contact and signature, date and appeal procedure.",
+          "question": "Check subsequent amendments and special-record denial procedures."
         },
         "appeals": {
           "status": "partial_primary_verified",
@@ -4826,10 +4839,13 @@
           "question": "Check agency electronic submission procedures and special records."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://riag.ri.gov/media/4811/download?language=en"
+          ],
+          "finding": "AG guidance describes a ten-business-day substantive response (access, denial, extension or cost estimate), not merely acknowledgment; cost estimate tolls response time.",
+          "question": "Reconcile current sections 38-2-3 and 38-2-4 and amendments since 2024."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -4874,10 +4890,13 @@
           "question": "Verify appeal routes and payment-related fee waiver exceptions."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-07",
+          "sources": [
+            "https://riag.ri.gov/media/4811/download?language=en"
+          ],
+          "finding": "Section 38-2-8 as reproduced in AG booklet allows chief administrative officer review, decision within ten business days, AG complaint or private superior court relief.",
+          "question": "Verify current statute, filing limits and any exhaustion requirements."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
