@@ -1617,10 +1617,15 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.in.gov/pac/formal-complaints",
+            "https://www.in.gov/dor/legal-records-requests/",
+            "https://www.in.gov/dA/36bbfdc7b4/pac-handbook.pdf?language_id=1"
+          ],
+          "question": "Reconcile current IC 5-14-3-3 and agency-specific form authority.",
+          "finding": "Requests must identify records with reasonable particularity. Official PAC guidance recommends written or online submissions; DOR requires its own form even following oral contact. The 2022 PAC handbook recognizes oral requests."
         },
         "acknowledgment": {
           "status": "partial_primary_review",
@@ -1667,16 +1672,24 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.in.gov/dA/36bbfdc7b4/pac-handbook.pdf?language_id=1",
+            "https://www.in.gov/dor/legal-records-requests/"
+          ],
+          "question": "Verify current IC 5-14-3-9 and special recording denial rules.",
+          "finding": "2022 PAC handbook requires written denial for written, fax or email requests, identifying statutory grounds and responsible official; segregable material must be released. Current DOR guidance distinguishes acknowledgment deadlines from actual production."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.in.gov/dA/36bbfdc7b4/pac-handbook.pdf?language_id=1",
+            "https://www.in.gov/pac/formal-complaints"
+          ],
+          "question": "Verify current IC 5-14-3-9, complaint deadlines, attorney fee prerequisites and any 2026 amendments.",
+          "finding": "PAC complaint process remains available under current official guidance; 2022 handbook identifies circuit or superior court in county of denial as judicial enforcement route."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -1979,16 +1992,23 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/statutes/statute.aspx?hl=en-US&id=51391"
+          ],
+          "question": "Verify all six residency categories in KRS 61.870(10), exceptions and subsequent amendments.",
+          "finding": "KRS 61.872(1)-(2) limits general statutory inspection entitlement to Commonwealth residents; custodian may request a statement of qualifying residency."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/statutes/statute.aspx?hl=en-US&id=51391",
+            "https://apps.legislature.ky.gov/law/kar/titles/040/001/040/"
+          ],
+          "question": "Check special legislative and law enforcement request procedures.",
+          "finding": "Custodian may require signed written request with legible name and description. Hand delivery, mail, fax and designated custodian email are authorized. No particular form may be mandated; standardized OAG form must be accepted."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
