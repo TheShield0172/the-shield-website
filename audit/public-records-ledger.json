@@ -3416,10 +3416,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/nrs-239.html"
+          ],
+          "finding": "NRS 239.010 generally permits inspection by any person during office hours, subject to statutory confidentiality.",
+          "question": "Check special requester-specific access statutes."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -3476,22 +3479,31 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/nrs-239.html"
+          ],
+          "finding": "NRS 239.0107(1)(d) requires written confidentiality denial with specific statutory or other legal authority by the fifth business day.",
+          "question": "Check special-record denial procedures and partial disclosure obligations."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/nrs-239.html"
+          ],
+          "finding": "NRS 239.011 permits district court relief in the county where the record is located for denial, unreasonable delay or improper fees; prevailing requester receives costs and reasonable attorney fees.",
+          "question": "Check separate older-record remedies and procedural prerequisites."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-06",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/nrs-239.html"
+          ],
+          "finding": "NRS 239.011 does not specify a filing period in its text; do not infer unlimited time.",
+          "question": "Determine applicable limitations and accrual from Nevada procedural statutes and controlling cases."
         },
         "amendments": {
           "status": "pending_reconciliation",
