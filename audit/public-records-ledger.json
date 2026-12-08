@@ -380,16 +380,25 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf",
+            "https://arkansasag.gov/divisions/opinions-foia/arkansas-freedom-of-information-act/",
+            "https://law.justia.com/codes/arkansas/title-25/chapter-19/section-25-19-105/"
+          ],
+          "finding": "Section 25-19-105(a)(1) generally grants Arkansas citizens access; incarcerated convicted felons and their representatives are excluded subject to an attorney exception.",
+          "question": "Reconcile citizenship case law, attorney exception scope and 2026 changes."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf",
+            "https://law.justia.com/codes/arkansas/title-25/chapter-19/section-25-19-105/"
+          ],
+          "finding": "Section 25-19-105(a)(2) permits in-person, telephone, mail, fax, email and other custodian-provided electronic channels; reasonable specificity required.",
+          "question": "Confirm current official subsection and special record request procedures."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -6312,16 +6321,25 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf",
+            "https://law.justia.com/codes/wyoming/title-16/chapter-4/article-2/section-16-4-203/"
+          ],
+          "finding": "Under §16-4-203(e), applicant may request a written explanation of denial identifying legal authority.",
+          "question": "Confirm current official subsection text and 2026 amendments."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf",
+            "https://governor.wyo.gov/contact/public-records-ombudsman",
+            "https://wyoleg.gov/InterimCommittee/2026/07-202605213-01LSOFactSheet-PublicRecordsActMultistateComparison.pdf"
+          ],
+          "finding": "Sections 16-4-202(c)(v) and 16-4-203(f) provide ombudsman and district court remedies for specified delay disputes; ombudsman can mediate, set release timelines and waive fees.",
+          "question": "Verify remedy for categorical exemption denials, filing limits and 2026 enacted amendments."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
