@@ -503,10 +503,14 @@
           "question": "Verify current eligibility rules and exceptions against primary authority."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://oag.ca.gov/system/files/media/pra-guidelines.pdf",
+            "https://oag.ca.gov/contact/publicrecords_form"
+          ],
+          "finding": "California DOJ accepts oral requests generally and encourages written requests; online and mail routes are available for DOJ records.",
+          "question": "Verify statewide statutory request and assistance requirements and immediate-inspection exception."
         },
         "acknowledgment": {
           "status": "partial_primary_review",
@@ -554,16 +558,23 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://oag.ca.gov/system/files/media/pra-guidelines.pdf"
+          ],
+          "finding": "DOJ guidance states denials of written requests are provided in writing; disclosure decisions include reasons.",
+          "question": "Verify statewide statutory denial contents, responsible officials and current amendments."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://www.oag.ca.gov/consumers/general/pra_faq",
+            "https://oag.ca.gov/node/100689"
+          ],
+          "finding": "DOJ identifies superior court injunction, declaratory relief and mandate as remedies; AG generally does not enforce individual requests against other agencies.",
+          "question": "Verify current §§7923.000–7923.500, fees, procedural rules and filing limits."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -5331,10 +5342,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://statutes.capitol.texas.gov/?artSec=552.021&chapter=GV.552&code=GV&tab=1"
+          ],
+          "finding": "Section 552.221(a) provides access on application by any person; no general Texas residency requirement appears in that provision.",
+          "question": "Reconcile incarcerated-person exception under §552.028 and record-specific eligibility."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -5361,16 +5375,23 @@
           "question": "Check special suspension and body-camera rules."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://statutes.capitol.texas.gov/?artSec=552.021&chapter=GV.552&code=GV&tab=1"
+          ],
+          "finding": "Section 552.2615 requires an itemized written estimate when covered charges exceed $40, including notice of a cheaper viewing alternative if available.",
+          "question": "Verify §552.267 waiver standard, deposit thresholds, cost rules and response deadlines."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1",
+            "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=GV&Date=5%2F9%2F2025&Value=552.117"
+          ],
+          "finding": "Section 552.022(a)(2) identifies employee names, salary, title and employment dates as public unless confidential by law; §552.117 protects specified personal contact and family information.",
+          "question": "Reconcile current §552.117, peace-officer exceptions and Local Government Code §143.089 civil-service files."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -5394,10 +5415,13 @@
           "question": "Reconcile §552.301 and exceptions."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1"
+          ],
+          "finding": "Section 552.321 permits requester mandamus in district court where the governmental body's main offices are located for specified failures to seek an AG ruling or disclose public information.",
+          "question": "Reconcile §552.3215, new 2025 complaint process and filing limitations."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
