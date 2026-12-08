@@ -3266,16 +3266,22 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0090/0020-0060-0100-0090.html"
+          ],
+          "finding": "MCA 2-6-1009 requires written explanation of a denial.",
+          "question": "Check specificity requirements under constitutional right-to-know case law."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0090/0020-0060-0100-0090.html"
+          ],
+          "finding": "District court complaint under civil procedure rules is available for unlawful denial; nonlocal agency failure to respond under 2-6-1006(3) also permits complaint. Prevailing claimant may receive costs and reasonable attorney fees.",
+          "question": "Confirm local-government delay remedies and procedural filing limits."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -6155,10 +6161,13 @@
           "question": "Check current codification and special audiovisual procedures."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://law.justia.com/codes/wisconsin/chapter-19/section-19-35/"
+          ],
+          "finding": "Section 19.35(3) permits actual necessary direct location costs when at least $50, prepayment when total exceeds $5, and discretionary public-interest fee reductions or waivers.",
+          "question": "Confirm official current codification, audiovisual redaction exceptions and 2026 amendments."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -6197,10 +6206,14 @@
           "question": "Verify section 19.37 current text and filing limits."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://law.justia.com/codes/wisconsin/chapter-19/section-19-37/",
+            "https://www.wisdoj.gov/Pages/AboutUs/public-records.aspx"
+          ],
+          "finding": "Section 19.37(1m) sets a 90-day denial-to-mandamus limit specifically for committed or incarcerated persons; subsection (1n) excludes specified notice-of-claim statutes.",
+          "question": "Verify official current codification and general mandamus timeliness doctrines for other requesters."
         },
         "amendments": {
           "status": "pending_reconciliation",
