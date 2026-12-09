@@ -3590,16 +3590,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+          ],
+          "finding": "RSA 91-A:4 I grants access to every citizen; the text does not itself specify state residency.",
+          "question": "Resolve judicial interpretation of citizen and nonresident access."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+          ],
+          "finding": "RSA 91-A:4 IV requires reasonably described existing records; subsection VII does not require compilation into a new format.",
+          "question": "Verify agency-specific submission rules and case law on reasonable description."
         },
         "acknowledgment": {
           "status": "primary_reviewed",
@@ -3671,10 +3677,13 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+          ],
+          "finding": "Official section history lists 2026 chapter 206:5 effective August 31, 2026; current text includes electronic communication charges and waiver provisions.",
+          "question": "Compare enacted chapter 206 against previous text and reconcile existing fee and denial entries."
         }
       }
     },
@@ -4304,16 +4313,22 @@
           "question": "Check AG review and court remedies."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://ndlegis.gov/prod/cencode/t44c04.pdf#page=22"
+          ],
+          "finding": "Sections 44-04-21.1 and 21.2 provide attorney general review and civil enforcement; records litigation requires a dated written request accompanying the complaint.",
+          "question": "Verify exhaustion, civil filing deadline and exceptions in full current text."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://ndlegis.gov/prod/cencode/t44c04.pdf#page=22"
+          ],
+          "finding": "Attorney general review generally must be requested within 30 days of alleged violation; 90-day exception concerns meeting notice, not records requests.",
+          "question": "Verify separate civil action limitation and tolling under 44-04-21.2."
         },
         "amendments": {
           "status": "pending_reconciliation",
