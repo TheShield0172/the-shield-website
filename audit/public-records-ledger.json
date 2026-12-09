@@ -1900,10 +1900,13 @@
           "question": "Reconcile 2026 amendments and use restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0020_section/045_002_0020_k.pdf"
+          ],
+          "finding": "KSA 45-220 permits written inspection requests but generally prohibits requiring a particular form; information demands are limited subject to subsection (c).",
+          "question": "Reconcile 2026 text and commercial solicitation certification exceptions."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -1930,10 +1933,13 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://www.ag.ks.gov/divisions/administration/open-government/kora-faq"
+          ],
+          "finding": "Official AG guidance explains that personnel records may be closed, but names, positions, salaries, length of service and employment contracts are generally open under 45-221.",
+          "question": "Verify current statutory exceptions and officer-specific disciplinary disclosure."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -3102,10 +3108,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://www.revisor.mo.gov/main/OneSection.aspx?section=610.023"
+          ],
+          "finding": "Section 610.023(2) provides inspection and copying access to the public; no residency restriction appears in this subsection.",
+          "question": "Check special record-specific eligibility restrictions and distinguish litigation standing."
         },
         "request": {
           "status": "pending_reconciliation",
@@ -3168,10 +3177,13 @@
           "question": "Check special law enforcement denial rules."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-08",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?bid=30424&section=610.027"
+          ],
+          "finding": "Section 610.027 authorizes judicial enforcement by specified parties in circuit court in the county of the body's principal place of business.",
+          "question": "Verify filing limits, complaint procedures and special law enforcement remedies."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
