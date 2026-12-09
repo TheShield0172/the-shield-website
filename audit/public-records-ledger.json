@@ -5653,16 +5653,22 @@
           "question": "Check special statutory access restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/01/005/00318"
+          ],
+          "question": "Verify oral versus written requests and agency-specific submission channels.",
+          "finding": "Section 318(d) requires consultation to clarify requests; subsection (h) requires state agencies to publish designated records contact details."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/01/005/00318"
+          ],
+          "question": "Check special statutory exceptions and interaction with fee estimates.",
+          "finding": "Section 318 requires prompt production or statutory alternative, ordinarily within three business days; no separate receipt-only deadline appears in this section. Unusual circumstances permit written extension to ten business days from receipt."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -5781,10 +5787,13 @@
           "question": "Check special access rights for nonresidents and investigative files."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
+          ],
+          "question": "Verify oral requests and agency-specific channels against advisory opinions.",
+          "finding": "Section 2.2-3704(B) requires reasonable specificity but no citation to FOIA; subsection A permits custodian to require name and legal address."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -5841,16 +5850,22 @@
           "question": "Verify enforcement and segregation provisions elsewhere in chapter."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/2.2-3713/"
+          ],
+          "question": "Verify procedural service rules, advisory council role and appellate review.",
+          "finding": "Section 2.2-3713 permits affidavit-supported mandamus or injunction in general district or circuit court, with venue depending on public body. Seven-day hearing provision requires service of copy at least three working days before filing."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/2.2-3713/"
+          ],
+          "question": "Determine applicable limitations and laches through controlling Virginia decisions and general statutes.",
+          "finding": "Section 2.2-3713 does not specify a general limitations period in its text; three-working-day prefiling notice relates to expedited hearing, not a limitations period."
         },
         "amendments": {
           "status": "pending_reconciliation",
