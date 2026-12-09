@@ -5927,16 +5927,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://apps.leg.wa.gov/rcw/default.aspx?cite=42.56.080"
+          ],
+          "finding": "Access generally extends to any person without differentiation by requester; purpose inquiries are limited to statutory exceptions.",
+          "question": "Reconcile requester-specific restrictions in RCW 42.56.240(14) and commercial lists."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://apps.leg.wa.gov/rcw/default.aspx?cite=42.56.080"
+          ],
+          "finding": "Identifiable records may be requested in person, by mail or email without mandatory official format. Topic-wide requests are not automatically invalid; requests for essentially all agency records are invalid.",
+          "question": "Check special school recording date requirements and automated request exception."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -5957,10 +5963,13 @@
           "question": "Verify installment and estimate challenge rules under RCW 42.56.080 and .550."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://app.leg.wa.gov/rcw/default.aspx?Cite=42.56.120"
+          ],
+          "finding": "Inspection and locating generally free, subject to statutory exceptions. Default copy rates include $0.15 per paper page, $0.10 per scanned page, $0.05 per four electronic files and $0.10 per GB; actual-cost schedules or qualifying $2 flat fee may apply. Waivers discretionary under agency rules.",
+          "question": "Reconcile body-camera redaction charges, customized service charges and deposits."
         },
         "personnel": {
           "status": "pending_reconciliation",
