@@ -4420,23 +4420,25 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "partial_primary_verified",
-          "checked": "2026-12-05",
+          "status": "partial_primary_reviewed",
+          "checked": "2026-12-09",
           "sources": [
-            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43",
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43/9-7-2026"
           ],
-          "finding": "§149.43(B)(3): partial or total denial requires explanation with legal authority; written request requires written explanation.",
-          "question": "Check redaction-specific exceptions and remedies."
+          "finding": "§149.43(B)(3): partial or total denial requires explanation with legal authority; written request requires written explanation. | §149.43(B)(3): explain partial or complete denial with legal authority; written request requires written explanation.",
+          "question": "Check special redaction and audiovisual rules."
         },
         "appeals": {
-          "status": "partial_primary_verified",
-          "checked": "2026-12-05",
+          "status": "partial_primary_reviewed",
+          "checked": "2026-12-09",
           "sources": [
             "https://codes.ohio.gov/ohio-revised-code/section-2743.75/4-9-2025",
-            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43",
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43/9-7-2026"
           ],
-          "finding": "§149.43(C)(1): serve prescribed complaint under Civil Rule 4, allow three business days to cure, then elect either §2743.75 complaint or mandamus, not both.",
-          "question": "Verify affirmation requirements, costs and exceptions."
+          "finding": "§149.43(C)(1): serve prescribed complaint under Civil Rule 4, allow three business days to cure, then elect either §2743.75 complaint or mandamus, not both. | §149.43(C)(1)-(2): serve prescribed complaint under Civil Rule 4, allow three business days to cure, then elect complaint under §2743.75 or mandamus, not both; file required affirmation or suit is dismissed.",
+          "question": "Reconcile §2743.75 procedure and filing limits."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -4445,13 +4447,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "partial_primary_verified",
-          "checked": "2026-12-05",
+          "status": "partial_primary_reviewed",
+          "checked": "2026-12-09",
           "sources": [
-            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43",
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43/9-7-2026"
           ],
-          "question": "Compare HB31 text against prior version to identify all changed exemptions.",
-          "finding": "Official current §149.43 identifies HB31, effective September 7, 2026; prior versions must not be used as current law."
+          "question": "Compare HB 31 changes and subsequent enacted legislation.",
+          "finding": "Official current §149.43 identifies HB31, effective September 7, 2026; prior versions must not be used as current law. | Current official version effective September 7, 2026, HB 31; includes pre-suit complaint and affirmation requirements."
         }
       }
     },
@@ -5293,13 +5296,13 @@
           "question": "Reconcile current statute and special exceptions."
         },
         "fees_waivers": {
-          "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "status": "partial_primary_reviewed",
+          "checked": "2026-12-09",
           "sources": [
             "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
           ],
-          "finding": "Official OORC guidance lists presumptively reasonable standard copy charges of $0.15 monochrome and $0.50 color, with labor generally chargeable after the first hour; higher actual copy costs may apply.",
-          "question": "Verify current schedule, statutory exceptions, waiver rules and aggregation."
+          "finding": "Official OORC guidance lists presumptively reasonable standard copy charges of $0.15 monochrome and $0.50 color, with labor generally chargeable after the first hour; higher actual copy costs may apply. | Official guidance distinguishes free inspection from copy charges; electronic copies may involve labor and storage costs, paper charges only where paper is produced.",
+          "question": "Verify current schedule, labor threshold and waiver rules."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -5320,13 +5323,13 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-05",
+          "status": "partial_primary_reviewed",
+          "checked": "2026-12-09",
           "sources": [
             "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
           ],
-          "finding": "Written denial must state basis within seven business days when prompt access is impracticable.",
-          "question": "Verify judicial remedy and filing limits."
+          "finding": "Written denial must state basis within seven business days when prompt access is impracticable. | Comptroller guidance citing §10-7-503: if prompt access impracticable, within seven business days provide records, written denial with basis, or written reasonable production estimate.",
+          "question": "Verify current codified text and special exemptions."
         },
         "appeals": {
           "status": "pending_reconciliation",
