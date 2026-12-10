@@ -1640,10 +1640,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-10",
+          "sources": [
+            "https://www.in.gov/pac/files/advisory/26-FC-122-Koch-Advisory-Opinion.pdf"
+          ],
+          "finding": "October 7, 2026 PAC opinion cites IC 5-14-3-3(a): any person generally may inspect and copy records during regular business hours, subject to exceptions.",
+          "question": "Reconcile current statutory exceptions and HEA 1360 portal address/residency verification."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -1721,18 +1724,23 @@
           "finding": "PAC complaint process remains available under current official guidance; 2022 handbook identifies circuit or superior court in county of denial as judicial enforcement route."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-10",
+          "sources": [
+            "https://www.in.gov/dA/36bbfdc7b4/pac-handbook.pdf?language_id=1"
+          ],
+          "finding": "2022 PAC handbook identifies a 30-day formal PAC complaint period following denial; this is not a general judicial filing deadline.",
+          "question": "Verify current IC 5-14-5 complaint deadline after 2026 amendments and separately determine judicial limitation period."
         },
         "amendments": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-06",
+          "checked": "2026-12-10",
           "sources": [
-            "https://iga.in.gov/legislative/2022/bills/senate/117"
+            "https://iga.in.gov/legislative/2022/bills/senate/117",
+            "https://www.in.gov/inprs/destinationretirement/post/2026-legislative-updates",
+            "https://www.in.gov/pac/index"
           ],
-          "finding": "Enacted Public Law 86 of 2022 restricts disclosure of daily police log information concerning minor crime victims absent parental consent or statutory/court exception.",
+          "finding": "Enacted Public Law 86 of 2022 restricts disclosure of daily police log information concerning minor crime victims absent parental consent or statutory/court exception. Official INPRS guidance identifies HEA 1360 effective July 1, 2026, allowing portal human/address verification and certain security-related refusals, with seven-day reporting to PAC; reconcile enacted text before generalizing.",
           "question": "Reconcile current IC 5-14-3 text and later amendments through 2026."
         }
       }
