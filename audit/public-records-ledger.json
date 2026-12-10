@@ -1524,10 +1524,13 @@
           "question": "Confirm effective dates and special agency submission rules."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://www.ilga.gov/documents/legislation/ilcs/documents/000501400K3.htm"
+          ],
+          "question": "Reconcile commercial, recurrent and voluminous request exceptions.",
+          "finding": "Section 3 requires compliance, extension or written denial within five business days for ordinary written requests; mere acknowledgment is not sufficient. Qualifying extension up to five additional business days."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -1557,10 +1560,13 @@
           "question": "Verify current investigations rules and exceptions against primary authority."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://ilga.gov/legislation/ilcs/fulltext?DocName=005007060K10-20"
+          ],
+          "question": "Reconcile special privacy cases and subsequent enacted amendments.",
+          "finding": "50 ILCS 706/10-20(b) generally exempts recordings but requires disclosure for specified flagged encounters subject to privacy/consent conditions, and provides access for encounter subjects and officers or representatives, subject to FOIA exemptions and redaction."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -1592,10 +1598,13 @@
           "question": "Verify direct litigation limitation and administrative review deadlines."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-09",
+          "sources": [
+            "https://ilga.gov/ftp/legislation/104/BillStatus/HTML/10400SB3218.html"
+          ],
+          "question": "Check all enacted 104th General Assembly FOIA amendments and effective dates.",
+          "finding": "SB3218 proposes restrictions on law enforcement records and increased copy fees; official status shows referral to Assignments, not enactment. Do not apply proposed changes as law."
         }
       }
     },
