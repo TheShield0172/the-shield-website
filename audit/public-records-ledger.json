@@ -2877,10 +2877,13 @@
           "finding": "Request responsible authority or designee."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-10",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/2026/cite/13/full"
+          ],
+          "finding": "Section 13.03 subdivision 2 requires prompt and appropriate handling of public-data requests, without a separate numeric acknowledgment deadline in that provision. Data-subject requests have a distinct deadline under section 13.04.",
+          "question": "Check special agency-specific acknowledgment requirements and applicable administrative rules."
         },
         "production": {
           "status": "partial_primary_checked",
@@ -6211,16 +6214,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-10",
+          "sources": [
+            "https://legis.wisconsin.gov/lc/media/sgif41ze/mar2023_sen_procedures_manual_hardcopy_final_ada.pdf"
+          ],
+          "finding": "Legislative Council guidance describes general public access with restrictions for confined or committed persons and exceptions for records referring to them or qualifying minor children. Identity and purpose generally need not be disclosed, subject to security exceptions.",
+          "question": "Verify current sections 19.32 and 19.35 and exceptions in the codified statute."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-10",
+          "sources": [
+            "https://legis.wisconsin.gov/lc/media/sgif41ze/mar2023_sen_procedures_manual_hardcopy_final_ada.pdf"
+          ],
+          "finding": "Legislative Council guidance explains that oral requests are valid but written requests are necessary for judicial enforcement under sections 19.35 and 19.37.",
+          "question": "Reconcile current codified text and any 2026 amendments; verify agency-specific procedures."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
