@@ -4386,10 +4386,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-11",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+          ],
+          "finding": "R.C. 149.43(B)(1),(4),(8): any person generally qualifies without identity or purpose disclosure; convicted or adjudicated incarcerated requesters seeking criminal investigation/prosecution records face judicial necessity requirements.",
+          "question": "Check other special statutory requester restrictions and criminal discovery under (G)."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -4401,22 +4404,31 @@
           "question": "Check special requester restrictions under B(8)."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-11",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+          ],
+          "finding": "No universal numerical receipt acknowledgment in (B)(1); where advance video preparation payment is required, estimated actual cost must be supplied within five business days.",
+          "question": "Check special record-specific response statutes and case law."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-11",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+          ],
+          "finding": "Inspection must be prompt and copies available within a reasonable period; video review and redaction time are relevant and advance-payment policy may defer the production obligation until full estimated payment.",
+          "question": "Reconcile controlling cases and special record deadlines."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-11",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43"
+          ],
+          "finding": "Current September 7 2026 version of (B)(1) permits actual video preparation costs capped at $75 per hour of video and $750 total, subject to (B)(11); advance estimate and limited overage rules apply.",
+          "question": "Verify (B)(11) exceptions, waiver rules and ordinary copying cost case law."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -5301,10 +5313,13 @@
           "question": "Check current statute and agency-specific channels."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-11",
+          "sources": [
+            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
+          ],
+          "finding": "Official Open Records Counsel guidance distinguishes prompt availability from the seven-business-day substantive response requirement when prompt access is impracticable; a bare receipt acknowledgment is insufficient.",
+          "question": "Reconcile current codified 10-7-503(a)(2)(B), special exceptions and 2026 amendments."
         },
         "production": {
           "status": "partial_primary_review",
