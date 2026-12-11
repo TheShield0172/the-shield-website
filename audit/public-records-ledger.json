@@ -1820,10 +1820,13 @@
           "question": "Verify statutory fee calculation, free inspection and waiver rules."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-11",
+          "sources": [
+            "https://www.legis.iowa.gov/docs/code/2026/22.html"
+          ],
+          "finding": "Iowa Code 22.7(11) protects personal personnel information but makes specified employment information public, including documented reasons for disciplinary demotion, discharge or resignation in lieu of termination, subject to 80G.3.",
+          "question": "Reconcile 80G.3, 22.15, officer-specific access under 80F and 2026 session amendments."
         },
         "investigations": {
           "status": "partial_primary_review",
