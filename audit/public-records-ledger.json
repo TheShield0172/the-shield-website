@@ -2208,22 +2208,31 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://www.legis.la.gov/Legis/Law.aspx?d=99638"
+          ],
+          "finding": "RS 44:11 protects home addresses, personal telephone and email, payroll bank details, Social Security numbers and employee/dependent health records; statutory disclosure and litigation-access exceptions apply.",
+          "question": "Reconcile officer disciplinary records, RS 44:11.2 protected individuals and 2026 acts."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://www.legis.la.gov/legis/Law.aspx?d=99685&p=y"
+          ],
+          "finding": "RS 44:3(A)(1),(4) exempts pending or reasonably anticipated criminal litigation records, but initial complaint reports, booking records, citations and bills of information are public subject to other protections. Subsections F and K provide qualified family/victim access.",
+          "question": "Confirm 2026 SB106 disposition and other enacted changes; distinguish internal administrative investigations."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://www.legis.la.gov/legis/Law.aspx?d=99685&p=y"
+          ],
+          "finding": "RS 44:3(A)(8),(I) permits withholding recordings implicating reasonable privacy expectations, with judicial disclosure procedure and court-set costs; requests must identify each incident with reasonable specificity. Off-duty privacy protection is separately stated.",
+          "question": "Reconcile 2026 SB106 and other recording-specific statutes; check controlling privacy decisions."
         },
         "denial": {
           "status": "partial_primary_review",
@@ -3274,10 +3283,13 @@
           "question": "Check special record eligibility restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+          ],
+          "finding": "MCA 2-6-1006(1),(3)(d)-(e) requires accessible request channels and nonlocal agency designated contacts; by November 1, 2026 nonlocal agencies must publish request processes and specified request/response information, subject to exceptions.",
+          "question": "Check actual agency implementation, privacy redaction and local procedures."
         },
         "acknowledgment": {
           "status": "partial_primary_checked",
@@ -3289,19 +3301,22 @@
           "question": "Check exceptions and effective dates."
         },
         "production": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
           "sources": [
             "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
           ],
-          "finding": "Nonlocal agencies must supply qualifying single readily available records within five working days after acknowledgment; person/property-only requests excluded. Local governments have a timely response or estimate standard.",
-          "question": "Verify complex request limits, tolling and extensions."
+          "finding": "Nonlocal agencies must provide qualifying single readily available records within five working days after acknowledgment, excluding person/property-only requests. Complex requests may take 90 days or six months with written explanation; fee estimates and clarification suspend obligations. Unanswered clarification may lead to closure after 30 days and notice. Local agencies have timely access or estimate standard.",
+          "question": "Check special statutory exceptions and judicial interpretation of timely response."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+          ],
+          "finding": "MCA 2-6-1006(5) generally caps specified labor at $25/hour, prohibits duplicate charging, permits additional direct costs, and for complex requests permits a filing fee up to $5 with first service hour free after payment. Estimated fees may be required in advance; secretary of state has separate rules.",
+          "question": "Verify waiver authority, convenience fees and special record charges."
         },
         "personnel": {
           "status": "pending_reconciliation",
