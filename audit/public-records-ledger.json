@@ -2114,13 +2114,13 @@
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-12",
           "sources": [
             "https://apps.legislature.ky.gov/law/kar/titles/040/001/030/",
             "https://apps.legislature.ky.gov/law/acts/21rs/documents/0160.pdf"
           ],
-          "finding": "AG review requires written request and written denial if provided; AG does not reconsider decisions; circuit court review available.",
-          "question": "Confirm direct judicial route and special legislative records procedure."
+          "finding": "AG review requires written request and written denial if provided; AG does not reconsider decisions; circuit court review available. Current 40 KAR 1:030, certified effective July 24, 2026, confirms no reconsideration, circuit court appeal, notice to AG and mootness if requested documents are supplied.",
+          "question": "Confirm current KRS 61.880 and direct judicial route, special legislative records and effect of partial disclosure."
         },
         "filing_limits": {
           "status": "partial_primary_verified",
@@ -2375,10 +2375,14 @@
           "question": "Confirm trigger absent written notice and applicable court rules."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://legislature.maine.gov/statutes/1/title1sec408-A.html",
+            "https://legislature.maine.gov/legis/statutes/1/title1sec408-A.pdf"
+          ],
+          "finding": "October 5, 2026 statutory compilation incorporates PL 2025 chapters 175 and 186: denial notice must cite statutory authority; burdensome-request protection requires Superior Court procedure, with advance notice of intent at least 10 days before filing. Cost notification threshold is over $50 under PL 2023 chapter 155.",
+          "question": "Check later 2026 session laws and effective dates; reconcile special police-record statutes."
         }
       }
     },
