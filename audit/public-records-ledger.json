@@ -979,10 +979,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399%2F0365%2FSections%2F0365.171.html"
+          ],
+          "finding": "2026 Fla. Stat. 365.171(12) protects identifying portions of emergency communications records in the custody of the emergency service agency, rather than categorically exempting every recording. Public safety agency disclosure and a limited AED emergency exception are provided.",
+          "question": "Reconcile other audio exemptions, redaction practice and any later session laws."
         },
         "eligibility": {
           "status": "partial_primary_verified",
@@ -1031,12 +1034,13 @@
         },
         "investigations": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-04",
+          "checked": "2026-12-12",
           "sources": [
-            "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&SubMenu=1&URL=0100-0199%2F0119%2FSections%2F0119.071.html&mode=View+Statutes"
+            "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&SubMenu=1&URL=0100-0199%2F0119%2FSections%2F0119.071.html&mode=View+Statutes",
+            "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199%2F0119%2F0119.html"
           ],
-          "finding": "§119.071(2)(k) protects employee misconduct complaints and investigation material until inactive or written notice of conclusion and disciplinary decision.",
-          "question": "Verify criminal investigative exemptions, §112.533 and 2026 amendments."
+          "finding": "§119.071(2)(k) protects employee misconduct complaints and investigation material until inactive or written notice of conclusion and disciplinary decision. Under 119.071(2)(c) active criminal intelligence and investigative information is exempt; 119.011(3) excludes specified basic incident and arrest information subject to separate exemptions and defines active status, including pending prosecutions and appeals.",
+          "question": "Reconcile section 112.533, victim protections and 2026 session laws."
         },
         "body_camera": {
           "status": "partial_primary_verified",
