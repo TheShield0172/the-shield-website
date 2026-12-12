@@ -651,7 +651,7 @@
             "https://coag.gov/media-center/colorado-open-records-act-cora/"
           ],
           "finding": "Ordinary CORA availability period is three working days, with up to seven additional working days for qualifying circumstances; agency-specific receipt and payment policies differ.",
-          "question": "Verify 2026 amendments and separate CCJRA deadlines."
+          "question": "SB26-107 failed; verify other enacted 2026 amendments and separate CCJRA deadlines."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -707,12 +707,13 @@
         },
         "amendments": {
           "status": "partial_primary_review",
-          "checked": "2026-12-04",
+          "checked": "2026-12-12",
           "sources": [
             "https://leg.colorado.gov/bills/sb26-190",
-            "https://leg.colorado.gov/bills/HB25-1114"
+            "https://leg.colorado.gov/bills/HB25-1114",
+            "https://leg.colorado.gov/bills/sb26-107"
           ],
-          "finding": "SB26-190 became law June 3, 2026, chapter 337. HB25-1114 became law in 2025 and addresses recording defense evidence inspection.",
+          "finding": "SB26-190 became law June 3, 2026, chapter 337. HB25-1114 became law in 2025 and addresses recording defense evidence inspection. SB26-107 was postponed indefinitely on March 5, 2026 (official status Lost); its proposed five-day response and ten-day extension did not become law.",
           "question": "Reconcile signed acts with current codification and identify other 2026 CORA and CCJRA amendments."
         }
       }
@@ -2066,10 +2067,13 @@
           "question": "Confirm current codified text and 2026 amendments; distinguish delayed production under 61.872."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-12",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/statutes/statute.aspx?hl=en-US&id=51391"
+          ],
+          "finding": "KRS 61.872(5), effective June 29, 2021, requires immediate notice if records are unavailable and an inspection appointment within five days of receipt unless the custodian explains the delay in detail and specifies the earliest availability, time and place. Subsection (3) requires mailing qualifying readily available records after fees and postage are received.",
+          "question": "Reconcile computation of days with KRS 61.880 and current AG decisions; verify special agency exceptions and subsequent amendments."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
