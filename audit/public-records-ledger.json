@@ -2791,16 +2791,22 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://legislature.mi.gov/Laws/MCL?objectName=mcl-15-243"
+          ],
+          "finding": "MCL 15.243(1)(s)(ix) permits withholding law enforcement personnel records unless the public interest in disclosure outweighs nondisclosure in the particular instance; not a categorical mandatory exemption.",
+          "question": "Review controlling Michigan decisions and separate statutory disclosure duties."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://legislature.mi.gov/Laws/MCL?objectName=mcl-15-243"
+          ],
+          "finding": "MCL 15.243(1)(b) limits investigative-record withholding to enumerated harms, including interference, unfair adjudication, privacy, confidential sources, investigative methods, safety and specified anonymous sexual-misconduct litigants.",
+          "question": "Review controlling case law on internal affairs and segregability; reconcile subsequent amendments."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -4187,10 +4193,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://www.ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_132/gs_132-1.4.html"
+          ],
+          "finding": "G.S. 132-1.4(c)(4) makes emergency call contents public subject to caller/victim/witness identification protections and exclusion of calls by minors; transcripts or altered voices may protect identity. Subsection (i) generally does not require retention beyond 30 days absent court order.",
+          "question": "Reconcile G.S. 132-1.5, retention schedules and effective dates of SL 2026-41."
         },
         "eligibility": {
           "status": "partial_primary_review",
@@ -4244,10 +4253,13 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://www.ncleg.gov/enactedlegislation/statutes/html/bysection/chapter_132/gs_132-1.4.html"
+          ],
+          "finding": "G.S. 132-1.4(a),(c),(f) excludes criminal investigation and intelligence records from public records, permits court-ordered release, preserves specified basic incident/arrest information and does not change the status of otherwise public records used in investigations.",
+          "question": "Reconcile SL 2026-41 effective dates and distinguish administrative internal affairs records."
         },
         "body_camera": {
           "status": "pending_reconciliation",
