@@ -5647,10 +5647,13 @@
           "question": "Verify statutory fee calculation and waiver criteria."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://le.utah.gov/xcode/Title63G/C63G_1800010118000101.pdf#page=39"
+          ],
+          "finding": "§63G-2-301 lists basic employment and qualification information as public, subject to confidentiality and exceptions for undercover and qualifying investigative personnel.",
+          "question": "Verify disciplinary outcomes, compelled statements, private personnel files and subsequent amendments."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -5659,10 +5662,13 @@
           "question": "Verify current investigations rules and exceptions against primary authority."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://le.utah.gov/xcode/Title63G/Chapter2/63G-2-S305.html"
+          ],
+          "finding": "Effective July 1, 2026, §63G-2-305(64) permits protected classification of recordings inside specified healthcare or human services facilities, with exceptions for alleged crimes, injury/death or weapon discharge, complaints or litigation, critical incidents, and subject requests for reclassification.",
+          "question": "Reconcile private classification under §63G-2-302, subject access, redaction and other exemptions."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -6464,10 +6470,13 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://wyoleg.gov/InterimCommittee/2023/01-2023042408-01TopicSummary-Judiciary-PublicRecordsandInvestigations.pdf#page=2"
+          ],
+          "finding": "Legislative Service Office explains §16-4-203(b)(i) as discretionary withholding based on public interest, not a mandatory blanket exemption.",
+          "question": "Confirm current codified text and 2026 amendments; distinguish internal personnel investigations."
         },
         "body_camera": {
           "status": "pending_reconciliation",
