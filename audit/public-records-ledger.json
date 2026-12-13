@@ -3441,16 +3441,22 @@
           "question": "Check special fee statutes and 2024 amendment application."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712.05"
+          ],
+          "finding": "§84-712.05(8) permits withholding personal personnel information except salaries and routine directory information.",
+          "question": "Determine treatment of final discipline and officer certification records under separate statutes and case law."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712.05"
+          ],
+          "finding": "§84-712.05(5) permits withholding qualifying investigative records, subject to exceptions for alcohol/drug testing and certain concluded employee-death investigations requested by family; other confidentiality protections remain.",
+          "question": "Reconcile police incident reports, closed investigations and body-camera-specific law."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -3459,22 +3465,31 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712.04"
+          ],
+          "finding": "Written denial must describe withheld material, correlate reasons and statutory subsections to portions withheld, identify responsible official and notify requester of review rights; denial letters must be retained and available.",
+          "question": "Check segregability under §84-712.06 and special confidentiality statutes."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712.03"
+          ],
+          "finding": "Requester may seek district court mandamus or petition Attorney General, who must determine within 15 calendar days. If agency disregards favorable determination, requester may sue or demand AG suit within 15 calendar days of demand.",
+          "question": "Check mandamus procedural requirements and limitations separately."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712.03"
+          ],
+          "finding": "§84-712.03 sets AG decision and suit-on-demand clocks but no express requester filing deadline in this section.",
+          "question": "Determine applicable limitations, accrual and equitable delay rules; do not infer unlimited time."
         },
         "amendments": {
           "status": "partial_primary_review",
@@ -3953,10 +3968,13 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-13",
+          "sources": [
+            "https://nmdoj.gov/wp-content/uploads/Attorney-General-Opinion-2026-11-Application-of-the-NMSCs-ABQ-Journal-decision-to-internal-affairs-investigations-of-LE-Officers.pdf"
+          ],
+          "finding": "September 3, 2026 AG Opinion 2026-11 interprets May 28, 2026 Albuquerque Journal Supreme Court decision as limiting §14-2-1(C) exemption in police internal affairs files to opinion portions.",
+          "question": "Read controlling opinion and reconcile other exemptions applicable to factual portions; AG opinion is interpretive, not itself binding precedent."
         },
         "investigations": {
           "status": "pending_reconciliation",
