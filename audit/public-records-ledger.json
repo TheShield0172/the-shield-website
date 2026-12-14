@@ -5018,16 +5018,22 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://webserver.rilegislature.gov/Statutes/title38/38-2/38-2-2.htm"
+          ],
+          "finding": "§38-2-2(4)(A)(I)(b) protects legally confidential or unjustifiably privacy-invasive personnel information, but enumerates public employment and compensation data; peace officers' municipality of residence is excluded from disclosure.",
+          "question": "Resolve disciplinary and internal affairs privacy balancing through current AG decisions and case law."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://webserver.rilegislature.gov/Statutes/title38/38-2/38-2-2.htm"
+          ],
+          "finding": "§38-2-2(4)(D) limits criminal investigative withholding to six specified harms; agency management records and initial adult arrest and charge records are expressly public.",
+          "question": "Check internal affairs decisions, segregation requirements and 2026 amendments."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -5151,10 +5157,13 @@
           "question": "Check separate body-camera statute and disciplinary records."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t23c001"
+          ],
+          "finding": "§23-1-240(G) excludes body-worn camera data from ordinary FOIA disclosure; specified authorities may release it voluntarily. Recording subjects and other enumerated parties have access routes through procedural rules or court orders; agencies have access for relevant officer misconduct investigations. Codified history lists 2015 Act 71.",
+          "question": "Verify current court decisions, procedural access requirements, and whether any uncodified 2026 enactment changes this section."
         },
         "denial": {
           "status": "pending_reconciliation",
