@@ -2312,10 +2312,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://legislature.maine.gov/legis/statutes/25/title25sec2929.html"
+          ],
+          "finding": "25 MRSA §2929(3)-(4): 911 audio is confidential subject to enumerated exceptions; nonconfidential information must be disclosed in transcript form. Exceptions include specified criminal justice uses, protection-order proceedings and good-cause court orders. Codification includes PL 2025 c.167.",
+          "question": "Reconcile 2026 session laws, CAD records held outside PSAPs and transcript fees."
         },
         "eligibility": {
           "status": "partial_primary_checked",
@@ -5772,10 +5775,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/30/087/07059"
+          ],
+          "finding": "30 VSA §7059(a)(1) restricts individually identifiable system database information, including ALI/ANI, to specified purposes under board rules. This provision alone does not establish a blanket exemption for call audio.",
+          "question": "Review remaining subsections, board rules, audio and CAD disclosure, and 2026 session laws; online text incorporates 2025 session."
         },
         "eligibility": {
           "status": "partial_primary_verified",
