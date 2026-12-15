@@ -81,10 +81,14 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://alison.legislature.state.al.us/code-of-alabama?section=12-21-3.1",
+            "https://law.justia.com/codes/alabama/title-12/chapter-21/article-1/division-1/division-1/section-12-21-3-1/"
+          ],
+          "finding": "Section 12-21-3.1(b) excludes law enforcement investigative reports and related materials from public records; investigative writings and recordings are privileged.",
+          "question": "Reconcile Mack (2021), closed investigations, noninvestigative incident reports and 2026 amendments."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -219,10 +223,14 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://dec.alaska.gov/media/18536/3-08-2aac96.pdf",
+            "https://www.law.cornell.edu/regulations/alaska/2-AAC-96.335"
+          ],
+          "finding": "2 AAC 96.335 requires written initial denial of a written request, with specific legal grounds, date, signature and notice of administrative and immediate judicial review.",
+          "question": "Confirm current regulation amendments and municipal applicability."
         },
         "appeals": {
           "status": "partial_primary_verified",
