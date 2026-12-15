@@ -1061,10 +1061,13 @@
           "question": "Check special statutory deadlines for particular records."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0100-0199%2F0119%2FSections%2F0119.07.html"
+          ],
+          "finding": "Section 119.07(1)(a),(c),(d) requires reasonable access, prompt acknowledgment and good-faith response, including reasonable efforts to locate records and production of segregable nonexempt material. These provisions do not set a fixed general production deadline.",
+          "question": "Verify controlling Florida decisions on reasonable delay, special record deadlines and 2026 session laws."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -1490,12 +1493,12 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-15",
           "sources": [
             "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-103/"
           ],
-          "finding": "Failure to respond within applicable period constitutes denial under subsection (3).",
-          "question": "Verify written denial requirements and filing trigger under §74-115."
+          "finding": "Section 74-103(3)-(5) treats missed response deadlines as denial; denial or partial denial requires written notice identifying statutory authority, appeal rights and deadlines, and whether counsel reviewed the request or consultation was available but declined.",
+          "question": "Reconcile deemed-denial filing trigger and final disposition of 2026 HB748."
         },
         "appeals": {
           "status": "partial_primary_verified",
