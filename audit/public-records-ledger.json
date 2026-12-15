@@ -538,10 +538,13 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7922.525."
+          ],
+          "finding": "Gov. Code 7922.525(a) grants inspection rights to every person during agency office hours, subject to exceptions; subsection (b) requires release of reasonably segregable nonexempt portions. Current text identifies SB 1525, effective January 1, 2025.",
+          "question": "Check special requester restrictions and 2026 session laws."
         },
         "request": {
           "status": "partial_primary_review",
@@ -664,10 +667,13 @@
           "question": "Reconcile current statute and CCJRA distinctions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://content.leg.colorado.gov/open-records-requests"
+          ],
+          "finding": "General Assembly policy requires sufficiently specific written requests to the custodian by mail, email or hand delivery; requests for member records go to both member and OLLS director. This is legislative policy, not a universal statewide writing requirement.",
+          "question": "Verify executive and local agency rules and CCJRA request methods."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -677,12 +683,13 @@
         },
         "production": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-15",
           "sources": [
             "https://cdor.colorado.gov/cora",
-            "https://coag.gov/media-center/colorado-open-records-act-cora/"
+            "https://coag.gov/media-center/colorado-open-records-act-cora/",
+            "https://www.leg.colorado.gov/bills/SB26-107"
           ],
-          "finding": "Ordinary CORA availability period is three working days, with up to seven additional working days for qualifying circumstances; agency-specific receipt and payment policies differ.",
+          "finding": "Ordinary CORA availability period is three working days, with up to seven additional working days for qualifying circumstances; agency-specific receipt and payment policies differ. Legislative bill SB26-107 proposed changing 3/7 working-day periods to 5/10 but was indefinitely postponed March 5, 2026; do not treat this proposal as enacted.",
           "question": "SB26-107 failed; verify other enacted 2026 amendments and separate CCJRA deadlines."
         },
         "fees_waivers": {
