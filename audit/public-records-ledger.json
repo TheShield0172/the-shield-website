@@ -114,10 +114,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-43",
+            "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/SB270-enr.pdf"
+          ],
+          "finding": "Current §36-12-43 expressly preserves existing confidentiality protections and defines time-intensive requests as requiring more than eight staff hours; Act 2024-278 is identified in the codification.",
+          "question": "Reconcile 2025–2026 session laws and exactly-eight-hour classification with standard-request definition."
         }
       }
     },
@@ -264,10 +268,14 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://www.azleg.gov/legtext/57leg/2R/laws/0250.htm",
+            "https://www.azleg.gov/legtext/57leg/2R/summary/H.HB2406_033126_SIGNED.DOCX.htm"
+          ],
+          "finding": "2026 HB2406 chapter 250 establishes confidentiality for emergency call recordings within the deceased-minor records provisions; this is not a blanket exemption for all emergency calls.",
+          "question": "Verify effective date, exact statutory definition and exceptions, ordinary 911 audio and CAD disclosure."
         },
         "eligibility": {
           "status": "partial_primary_verified",
@@ -331,10 +339,14 @@
           "question": "Verify current investigations rules and exceptions against primary authority."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://www.azleg.gov/legtext/57leg/2R/laws/0250.htm",
+            "https://www.azleg.gov/ars/39/00121-04.htm"
+          ],
+          "finding": "Section 39-121.04 imposes a public-interest versus privacy burden in special actions involving images of minor witnesses or victims. 2026 HB2406 chapter 250 adds separate confidentiality rules for recordings depicting deceased minors or death locations.",
+          "question": "Verify effective date, new article 6 exceptions, general footage balancing and local video fees."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -361,10 +373,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://www.azleg.gov/legtext/57leg/2R/laws/0250.htm",
+            "https://www.azleg.gov/legtext/57leg/2R/summary/S.1078GOV_ASVETOED.DOCX.htm"
+          ],
+          "finding": "2026 HB2406 chapter 250 enacted deceased-minor record protections; SB1078 proposed de novo review but was vetoed April 13, 2026, and must not be treated as enacted.",
+          "question": "Verify HB2406 effective date and remaining 2026 bills including HB2139 and SB1804."
         }
       }
     },
