@@ -848,10 +848,14 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://www.cga.ct.gov/current/pub/chap_014.htm",
+            "https://portal.ct.gov/foi/regulations/the-foi-act/2024-foi-act"
+          ],
+          "finding": "Section 1-206(a) requires written denial by the custodian within four business days, or ten for requests subject to §1-214(b)-(c); noncompliance within the applicable period is deemed denial, not an unconditional production deadline.",
+          "question": "Reconcile 2026 session acts and Commission decisions on deemed denial and subsequent written denial."
         },
         "appeals": {
           "status": "partial_primary_verified",
@@ -906,16 +910,22 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://www.delcode.delaware.gov/title29/c100/index.html"
+          ],
+          "finding": "§10003(a) guarantees reasonable access to citizens; do not promise enforceable access to nonresidents based on this provision alone.",
+          "question": "Verify Delaware citizenship interpretation, nonresident discretionary access and controlling case law."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-15",
+          "sources": [
+            "https://www.delcode.delaware.gov/title29/c100/index.html"
+          ],
+          "finding": "§10003(c),(e)-(g): written requests may be delivered personally, by mail, email, fax or online; standard form optional if otherwise compliant; reasonably specific description required; designated coordinator assists requesters.",
+          "question": "Check agency-specific policies and 2026 session amendments."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
