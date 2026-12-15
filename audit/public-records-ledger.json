@@ -141,10 +141,15 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://www.labor.alaska.gov/lss/program_directives/PD_25-02.pdf",
+            "https://www.akleg.gov/basis/get_documents.asp?docid=3537&session=27",
+            "https://law.justia.com/codes/alaska/title-40/chapter-25/article-1/section-40-25-120/"
+          ],
+          "finding": "AS 40.25.120(a) grants inspection rights to every person, subject to statutory exceptions; no residency condition in this provision.",
+          "question": "Reconcile 2026 session laws and special access restrictions."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -185,10 +190,13 @@
           "finding": "AS 40.25.110: if monthly search and copying exceeds five person-hours, all qualifying labor is chargeable at actual salary and benefit cost, not just excess hours. Public-interest waivers are discretionary and uniformly applied to similarly situated persons."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-14",
+          "sources": [
+            "https://law.alaska.gov/doclibrary/APRA.html"
+          ],
+          "finding": "Department of Law guidance identifies AS 39.25.080(a) as protecting most state employee personnel records, with specified public information including name, title, employment dates and compensation.",
+          "question": "Check current statutory text, municipal personnel rules and police disciplinary disclosure case law."
         },
         "investigations": {
           "status": "partial_primary_review",
