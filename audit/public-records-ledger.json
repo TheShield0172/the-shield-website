@@ -1627,12 +1627,14 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-15",
           "sources": [
-            "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm"
+            "https://www.ilga.gov/Documents/legislation/ilcs/documents/000501400K3.htm",
+            "https://illinoisattorneygeneral.gov/Page-Attachments/FOIAOMA-Training-Registration/5ILCS140s9.pdf",
+            "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=85&ActName=Freedom+of+Information+Act.&ChapterID=2&Print=True"
           ],
-          "finding": "Missed ordinary response or extension deadline constitutes denial; late copies cannot be charged under section 3.",
-          "question": "Verify section 9 written denial requirements."
+          "finding": "Missed ordinary response or extension deadline constitutes denial; late copies cannot be charged under section 3. Section 9 requires written reasons, detailed factual grounds, responsible officials' names and positions, PAC contact and review rights, and judicial review notice; section 7 exemptions require supporting legal citation. Missed section 3 deadlines exhaust administrative remedies.",
+          "question": "Reconcile 2026 session laws and special denial procedures."
         },
         "appeals": {
           "status": "partial_primary_verified",
@@ -1762,13 +1764,15 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-06",
+          "checked": "2026-12-15",
           "sources": [
             "https://www.in.gov/dA/36bbfdc7b4/pac-handbook.pdf?language_id=1",
-            "https://www.in.gov/dor/legal-records-requests/"
+            "https://www.in.gov/dor/legal-records-requests/",
+            "https://www.in.gov/dA/cd0a68cd14/12-INF-17.pdf?language_id=1",
+            "https://bja.ojp.gov/sites/bja/files/media/document/hb1019.04.enrs_.pdf"
           ],
-          "question": "Verify current IC 5-14-3-9 and special recording denial rules.",
-          "finding": "2022 PAC handbook requires written denial for written, fax or email requests, identifying statutory grounds and responsible official; segregable material must be released. Current DOR guidance distinguishes acknowledgment deadlines from actual production."
+          "question": "Verify final HB1360 disposition, effective text and special recording denial rules.",
+          "finding": "2022 PAC handbook requires written denial for written, fax or email requests, identifying statutory grounds and responsible official; segregable material must be released. Current DOR guidance distinguishes acknowledgment deadlines from actual production. Historical enrolled 2016 act and 2025 codification support specific exemption and responsible official requirements; oral requests may be denied orally. 2026 HB1360 proposed adding electronic portal requests to seven-day deemed denial rule; final enactment not yet verified."
         },
         "appeals": {
           "status": "partial_primary_verified",
