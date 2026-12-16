@@ -2580,13 +2580,14 @@
           "finding": "Written reasons, authority, description and review remedies within ten working days of denial; disclose segregable portions. Certain discretionary denials require redaction explanation."
         },
         "appeals": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
           "sources": [
-            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&section=4-362"
+            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&section=4-362",
+            "https://oag.maryland.gov/resources-info/Pages/public-information-act-faq.aspx"
           ],
-          "question": "Verify board prerequisites and filing deadlines.",
-          "finding": "Circuit court complaint available for denied access subject to statutory conditions; compliance board decisions may be appealed."
+          "question": "Verify statutory Board jurisdiction, exhaustion requirements and filing deadlines under §§4-1A and 4-362.",
+          "finding": "Circuit court complaint available for denied access subject to statutory conditions; compliance board decisions may be appealed.\nAttorney General guidance identifies court action, Public Access Ombudsman dispute resolution, and Compliance Board complaint after unsuccessful Ombudsman resolution when within Board jurisdiction."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -2983,13 +2984,14 @@
           "finding": "Any person may inspect public government data, subject to classifications."
         },
         "request": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
           "sources": [
-            "https://www.revisor.mn.gov/statutes/cite/13.03"
+            "https://www.revisor.mn.gov/statutes/cite/13.03",
+            "https://www.revisor.mn.gov/statutes/cite/13.05"
           ],
-          "question": "Reconcile special-record exceptions and 2026 session laws before final certification.",
-          "finding": "Request responsible authority or designee."
+          "question": "Identify statutory exceptions to anonymous access and reconcile agency procedures.",
+          "finding": "Request responsible authority or designee.\nSection 13.05 subd. 12 generally prohibits requiring identity or justification unless specifically authorized by statute; clarifying information may be sought solely to facilitate access."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -3001,13 +3003,14 @@
           "question": "Check special agency-specific acknowledgment requirements and applicable administrative rules."
         },
         "production": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
           "sources": [
-            "https://www.revisor.mn.gov/statutes/cite/13.03/pdf"
+            "https://www.revisor.mn.gov/statutes/cite/13.03/pdf",
+            "https://www.revisor.mn.gov/statutes/cite/13.03"
           ],
-          "finding": "2026 section 13.03 subdivision 3(g) permits suspension of further response when notified requester fails to inspect or collect available data within five business days, until inspection or collection and payment.",
-          "question": "Verify ordinary production timing and amendment effective date against session law."
+          "finding": "2026 section 13.03 subdivision 3(g) permits suspension of further response when notified requester fails to inspect or collect available data within five business days, until inspection or collection and payment.\nSection 13.03 subd. 3(c) requires copies as soon as reasonably possible if unavailable at request time; subd. 3(g) allows suspension after five business days of failure to collect or inspect notified available data.",
+          "question": "Verify effective date of subdivision 3(g) and special-record deadlines."
         },
         "fees_waivers": {
           "status": "partial_primary_checked",
@@ -3046,13 +3049,14 @@
           "question": "Reconcile 2026 session laws, data-subject access and retention rules."
         },
         "denial": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
           "sources": [
-            "https://www.revisor.mn.gov/statutes/cite/13.03/pdf"
+            "https://www.revisor.mn.gov/statutes/cite/13.03/pdf",
+            "https://www.revisor.mn.gov/statutes/cite/13.03"
           ],
-          "finding": "2026 edition requires specific legal basis for denial and written certification on request.",
-          "question": "Reconcile special-record denial rules."
+          "finding": "2026 edition requires specific legal basis for denial and written certification on request.\nSubdivision 3(f) allows oral notice at request time or written notice as soon as possible thereafter; specific legal basis required, and written certification must be supplied upon request.",
+          "question": "Reconcile special-record denial rules and applicable administrative remedies."
         },
         "appeals": {
           "status": "partial_primary_verified",
