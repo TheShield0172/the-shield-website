@@ -2456,12 +2456,13 @@
         },
         "filing_limits": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-04",
+          "checked": "2026-12-16",
           "sources": [
-            "https://web.legislature.maine.gov/legis/statutes/1/title1sec409.html"
+            "https://web.legislature.maine.gov/legis/statutes/1/title1sec409.html",
+            "https://www.legislature.maine.gov/statutes/1/title1sec409.html"
           ],
-          "finding": "§409(1) provides 30 calendar days from receipt of written notice of refusal, denial or failure.",
-          "question": "Confirm trigger absent written notice and applicable court rules."
+          "finding": "Section 409(1): appeal within 30 calendar days after receipt of written notice of refusal, denial or failure; agency position due 14 calendar days after service of appeal. Venue is county of residence or agency principal office.",
+          "question": "Resolve trigger when no written notice arrives, nonresident venue and court rules; reconcile later 2026 session laws."
         },
         "amendments": {
           "status": "partial_primary_verified",
@@ -2700,19 +2701,23 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10"
+          ],
+          "question": "Verify full subsection requirements, special exemptions and 2026 amendments.",
+          "finding": "Section 10(b) requires a written response when withholding or unable to produce within ten business days; response includes appeal and judicial review rights, estimated fees and applicable production timeframe."
         },
         "appeals": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
           "sources": [
-            "https://malegislature.gov/Laws/GeneralLaws/Parti/Titlex/Chapter66/Section10A"
+            "https://malegislature.gov/Laws/GeneralLaws/Parti/Titlex/Chapter66/Section10A",
+            "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10A"
           ],
-          "finding": "Initial requester may petition supervisor of records; determination due within ten business days; superior court review available.",
-          "question": "Verify regulatory petition deadline and separate judicial filing limits."
+          "finding": "Initial requester may petition Supervisor of Records, who must determine petition within ten business days. Review of supervisor order or failure to determine is by certiorari; independent civil enforcement is available under subsection (c), in Suffolk Superior Court for state agencies or local county Superior Court for municipalities.",
+          "question": "Verify regulatory petition deadline, certiorari filing limit and independent civil action limitation; reconcile 2026 amendments."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
