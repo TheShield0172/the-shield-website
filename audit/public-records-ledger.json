@@ -1842,19 +1842,23 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.legis.iowa.gov/docs/code/2026/22.html"
+          ],
+          "question": "Reconcile special access restrictions and 2026 session laws.",
+          "finding": "Section 22.2(1) grants every person inspection and copying rights, subject to statutory exceptions; physical inspection is generally free unless otherwise provided by law."
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-16",
           "sources": [
-            "https://www.legis.iowa.gov/docs/publications/FTNO/1543201.pdf"
+            "https://www.legis.iowa.gov/docs/publications/FTNO/1543201.pdf",
+            "https://www.legis.iowa.gov/docs/code/2026/22.html"
           ],
-          "finding": "Legislative staff summary recognizes in-person and written requests to the lawful custodian.",
-          "question": "Verify section 22.3 text and electronic request procedures."
+          "finding": "Sections 22.3 and 22.4 allow in-person, written, telephone and electronic requests; physical presence cannot be required for copies.",
+          "question": "Check special record procedures and subsequent amendments."
         },
         "acknowledgment": {
           "status": "pending_reconciliation",
@@ -1873,12 +1877,14 @@
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-16",
           "sources": [
-            "https://www.legis.iowa.gov/docs/publications/FTNO/1543201.pdf"
+            "https://www.legis.iowa.gov/docs/publications/FTNO/1543201.pdf",
+            "https://www.legis.iowa.gov/docs/code/2026/22.html",
+            "https://ipib.iowa.gov/public-records/chapter-22-frequently-asked-questions-0"
           ],
-          "finding": "Legislative staff summary describes reasonable fees capped at actual service cost.",
-          "question": "Verify statutory fee calculation, free inspection and waiver rules."
+          "finding": "Section 22.3 requires reasonable efforts to avoid charges other than copying for requests taking under 30 minutes; fees must reflect direct reasonable costs, not ordinary overhead. Legal costs should be limited to confidential review/redaction.",
+          "question": "Reconcile 2026 session changes and special fee schedules; verify discretionary waivers."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -1991,12 +1997,14 @@
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-16",
           "sources": [
-            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf"
+            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf",
+            "https://www.kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k",
+            "https://www.ag.ks.gov/divisions/administration/open-government/kora-faq"
           ],
-          "finding": "Agency must act on request by end of third business day after receipt.",
-          "question": "Check 2026 text and special statutory exceptions."
+          "finding": "Section 45-218(d) requires action by the end of the third business day following receipt; AG guidance confirms this is a response deadline, not guaranteed delivery.",
+          "question": "Check special statutory exceptions and subsequent session laws."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -2036,12 +2044,14 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-16",
           "sources": [
-            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf"
+            "https://www.kslegislature.gov/media/statute/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k.pdf",
+            "https://www.kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0018_section/045_002_0018_k",
+            "https://www.ag.ks.gov/divisions/administration/open-government/kora-faq"
           ],
-          "finding": "On request, written denial grounds with specific legal authority are due by end of third business day after receipt of that request.",
-          "question": "Check 2026 text and appeal routes."
+          "finding": "Section 45-218 and AG guidance require written legal grounds upon request; existing three-business-day deadline for that written statement remains recorded.",
+          "question": "Verify full current subsection text and judicial enforcement routes."
         },
         "appeals": {
           "status": "pending_reconciliation",
