@@ -3148,10 +3148,13 @@
           "question": "Reconcile procurement exceptions and enacted amendments."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "question": "Verify waiver authority, special fee schedules and 2026 amendments; commission compilation may lag session laws.",
+          "finding": "§25-61-7 limits ordinary charges to actual search, review, duplication and applicable mailing costs; labor uses the lowest competent pay scale and fees are collected in advance. Electronic data fee scales have separate rules; §25-61-5(2) caps redaction fees at actual cost."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -3160,10 +3163,13 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact"
+          ],
+          "question": "Verify closed-case decisions, body-camera-specific rules and 2026 amendments.",
+          "finding": "§25-61-3(e)-(f) and §25-61-12(2) distinguish public incident reports from exempt investigative reports held by law enforcement, which may be released discretionarily. Victim identity need not be disclosed."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -3256,10 +3262,14 @@
           "question": "Check special record-specific eligibility restrictions and distinguish litigation standing."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.revisor.mo.gov/main/OneSection.aspx?section=37.070",
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.023"
+          ],
+          "question": "Verify local government procedures and special record-specific submission requirements.",
+          "finding": "§37.070 requires state departments to interpret requests broadly regardless of wording or communication format, including telephone and electronic submissions. §610.023 assigns receipt to the custodian; §37.070 does not expand chapter 610."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
