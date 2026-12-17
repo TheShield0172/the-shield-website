@@ -4246,19 +4246,22 @@
           "finding": "Failure to comply with subsection 3 constitutes denial; ordinary appeal denial requires written reasons."
         },
         "appeals": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
           "sources": [
             "https://www.nysenate.gov/legislation/laws/PBO/89"
           ],
-          "question": "Verify judicial filing period and special subsection 5 exceptions.",
-          "finding": "Ordinary written administrative appeal within 30 days; agency has ten business days to explain further denial or provide access; Article 78 review available."
+          "question": "Verify Article 78 general filing period and subsection 5 judicial deadlines for requester versus submitter.",
+          "finding": "Ordinary written administrative appeal within 30 days; agency has ten business days to explain further denial or provide access; Article 78 review available. | Special subsection 5 procedure provides seven business days from written notice to appeal and ten business days for determination; distinguish from ordinary 30-day administrative appeal."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://www.nysenate.gov/legislation/laws/PBO/89"
+          ],
+          "question": "Verify CPLR 217 ordinary Article 78 period and accrual, including constructive denial.",
+          "finding": "Section 89(5)(d)(i) sets a 15-day judicial filing period after service of adverse written determination for a person seeking an exception from disclosure; this is not the ordinary requester deadline."
         },
         "amendments": {
           "status": "pending_reconciliation",
@@ -4619,10 +4622,13 @@
           "finding": "§149.43(A)(2): exemption requires high probability of disclosure of enumerated protected information; routine incident reports excluded from specific investigatory work product; direct appeal completion or expiration controls duration of that work-product protection."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43/9-7-2026"
+          ],
+          "question": "Enumerate (A)(17) restricted categories, consent representatives and fee exceptions; reconcile case law.",
+          "finding": "Division (H) allows limited consent-based release of restricted footage subject to criminal proceeding conditions; judicial release may be ordered on clear and convincing evidence that public interest substantially outweighs asserted privacy and other interests."
         },
         "denial": {
           "status": "partial_primary_reviewed",
