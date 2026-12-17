@@ -5042,13 +5042,14 @@
         },
         "filing_limits": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-17",
           "sources": [
             "https://www.openrecords.pa.gov/Appeals/HowToFile.cfm",
-            "https://www.openrecords.pa.gov/RTKL/CitizensGuide.cfm"
+            "https://www.openrecords.pa.gov/RTKL/CitizensGuide.cfm",
+            "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2008/0/0003..HTM"
           ],
-          "finding": "Ordinary OOR appeal within 15 business days of mailed denial or deemed denial; judicial appeal generally 30 calendar days from mailing final determination.",
-          "question": "Verify statutory sections 1101, 1301–1302 and special recording deadlines."
+          "finding": "Ordinary OOR appeal within 15 business days of mailed denial or deemed denial; judicial appeal generally 30 calendar days from mailing final determination. Section 1101(a) confirms ordinary appeal within 15 business days of mailing of response or deemed denial; appeal must address agency grounds. Section 1101(b) generally requires determination within 30 days of receipt unless requester agrees otherwise.",
+          "question": "Verify judicial sections 1301–1302 separately, special Act 22 recording deadlines and subsequent amendments."
         },
         "amendments": {
           "status": "pending_reconciliation",
@@ -5165,21 +5166,23 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-17",
           "sources": [
-            "https://webserver.rilegislature.gov/statutes/title38/38-2/38-2-7.HTM"
+            "https://webserver.rilegislature.gov/statutes/title38/38-2/38-2-7.HTM",
+            "https://webserver.rilegislature.gov/statutes/title38/38-2/38-2-7.htm"
           ],
-          "finding": "Written specific grounds and appeal instructions due within 10 business days; silence generally constitutes denial, subject to valid extension.",
-          "question": "Verify appeal routes and payment-related fee waiver exceptions."
+          "finding": "Written specific grounds and appeal instructions due within 10 business days; silence generally constitutes denial, subject to valid extension. Section 38-2-7 requires written specific reasons and appeal procedures within ten business days; omitted grounds waived absent good cause. Nonresponse constitutes denial subject to lawful extension; untimely production waives copying and retrieval fees except while awaiting properly charged payment. Agency must state if records do not exist or are not held.",
+          "question": "Reconcile 2026 H7305/S2389 final disposition and extension rules under section 38-2-3."
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-07",
+          "checked": "2026-12-17",
           "sources": [
-            "https://riag.ri.gov/media/4811/download?language=en"
+            "https://riag.ri.gov/media/4811/download?language=en",
+            "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-8.htm"
           ],
-          "finding": "Section 38-2-8 as reproduced in AG booklet allows chief administrative officer review, decision within ten business days, AG complaint or private superior court relief.",
-          "question": "Verify current statute, filing limits and any exhaustion requirements."
+          "finding": "Section 38-2-8 as reproduced in AG booklet allows chief administrative officer review, decision within ten business days, AG complaint or private superior court relief. Section 38-2-8 allows chief administrative officer review with determination within ten business days of petition; complaint to attorney general after custodian or chief denial, or private counsel for superior court relief.",
+          "question": "Verify filing limits and exhaustion case law; reconcile 2026 amendments."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
