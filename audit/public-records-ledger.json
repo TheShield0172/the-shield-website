@@ -5760,12 +5760,12 @@
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-17",
           "sources": [
             "https://archives.utah.gov/transparency-services/government-records-access/faq/"
           ],
-          "finding": "Written request to holding entity with name, address, telephone if available and specific description; portal, email, fax, mail or in person.",
-          "question": "Reconcile current §63G-2-204."
+          "finding": "Official Archives guidance confirms written requests to the holding entity, identifying requester and records; the Open Records Portal is recommended, not described as exclusive.",
+          "question": "Current legislature HTML for §63G-2-204 returned navigation only; reconcile statutory contact fields, separate requests to each entity and effective dates using official PDF."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -5963,12 +5963,13 @@
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-17",
           "sources": [
-            "https://legislature.vermont.gov/statutes/section/01/005/00318"
+            "https://legislature.vermont.gov/statutes/section/01/005/00318",
+            "https://legislature.vermont.gov/statutes/section/01/005/00319"
           ],
-          "finding": "Agency-head appeal determination due within five business days; upheld denial must explain judicial review under §319.",
-          "question": "Verify §319 and judicial filing limits."
+          "finding": "Agency head must decide appeal in writing within five business days; judicial enforcement lies in Civil Division of Superior Court in specified venues, with de novo review and agency burden of proof. Legislative compilation includes 2026 session.",
+          "question": "Verify exhaustion, judicial filing limits and applicable court rules."
         },
         "filing_limits": {
           "status": "partial_primary_review",
