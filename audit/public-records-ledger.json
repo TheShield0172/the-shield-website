@@ -3688,10 +3688,13 @@
           "question": "Verify current investigations rules and exceptions against primary authority."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://www.leg.state.nv.us/NRS/NRS-289.html"
+          ],
+          "finding": "NRS 289.830(2) treats recordings made under that section as public records; requests must identify individual incidents. Where confidential material cannot be redacted, inspection is restricted to the location holding the record.",
+          "question": "Reconcile 2025 BDR 23-0245 final disposition, agency coverage and confidentiality under other statutes."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -3841,10 +3844,13 @@
           "question": "Verify filing limits and current appeal rules."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://gc.nh.gov/rsa/html/VI/91-A/91-A-7-c.htm"
+          ],
+          "finding": "RSA 91-A:7-c(I) requires superior court appeal of a final ombudsman ruling within 30 calendar days of issuance, attaching the ruling. This is not the initial complaint deadline.",
+          "question": "Verify initial ombudsman complaint and direct court filing limits, reconsideration tolling and final disposition of 2025 HB66."
         },
         "amendments": {
           "status": "partial_primary_review",
