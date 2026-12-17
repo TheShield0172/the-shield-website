@@ -5558,13 +5558,15 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "partial_primary_reviewed",
-          "checked": "2026-12-09",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
           "sources": [
-            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html"
+            "https://comptroller.tn.gov/office-functions/open-records-counsel/open-meetings/frequently-asked-questions/tennessee-public-records-act-faqs.html",
+            "https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2025/TNCodeBill_Volume1_2025.pdf",
+            "https://revenue.support.tn.gov/hc/en-us/articles/360059486091-PRR-7-Department-Response-Time-to-Public-Records-Request"
           ],
-          "finding": "Written denial must state basis within seven business days when prompt access is impracticable. | Comptroller guidance citing §10-7-503: if prompt access impracticable, within seven business days provide records, written denial with basis, or written reasonable production estimate.",
-          "question": "Verify current codified text and special exemptions."
+          "finding": "§10-7-503(a)(2)-(3): when prompt access is impracticable, within seven business days supply records, written reasoned denial, or written reasonable production estimate; failure to respond constitutes denial and permits action under §10-7-505.",
+          "question": "Reconcile 2026 amendments, special exemptions and judicial filing limits."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -5640,10 +5642,13 @@
           "question": "Reconcile current §552.234 and 2025 amendments."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://tcss.legis.texas.gov/Docs/GV/htm/GV.552.htm"
+          ],
+          "question": "Reconcile §552.301 referral notices, business-day definition, suspension and special recording rules.",
+          "finding": "§552.221(d),(f),(g): no universal immediate acknowledgment deadline established here; if production cannot occur within ten business days, certify in writing and set reasonable availability date and hour. No responsive information or withholding under previous determination requires written notice by tenth business day; identify previous determination."
         },
         "production": {
           "status": "partial_primary_review",
