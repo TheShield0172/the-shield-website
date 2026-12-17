@@ -5234,10 +5234,13 @@
           "question": "Check specialized access and use restrictions."
         },
         "request": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current request rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-30(C)-(E): written requests trigger statutory determination deadlines; specified recent meeting, incident, custody and meeting-distributed records are available for in-person inspection without writing, subject to exemptions.",
+          "question": "Verify electronic submission rules and agency-specific procedures."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -5291,10 +5294,13 @@
           "question": "Verify current court decisions, procedural access requirements, and whether any uncodified 2026 enactment changes this section."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-30(C): determination must state reasons; missed notice deadline constitutes approval for nonexempt information only; exemptions survive silence.",
+          "question": "Verify judicial remedies for deemed approval and special recording procedures."
         },
         "appeals": {
           "status": "pending_reconciliation",
@@ -5428,12 +5434,12 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-17",
           "sources": [
-            "https://www.sdlegislature.gov/Statutes/1-27"
+            "https://sdlegislature.gov/Statutes/1-27"
           ],
-          "finding": "§1-27-37 requires written reasons; missed deadline or missed estimate without revision is deemed denial.",
-          "question": "Check special agency exceptions."
+          "finding": "§1-27-37 requires written reasons for refusal; missed response or unrevised missed estimate constitutes deemed denial. Failure to clarify in writing within ten business days constitutes withdrawal. §1-27-1.4 requires public access to denial-letter files.",
+          "question": "Verify statutory cross-reference error in §1-27-37(5) and special agency exceptions."
         },
         "appeals": {
           "status": "partial_primary_verified",
