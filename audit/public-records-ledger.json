@@ -4705,11 +4705,13 @@
         },
         "eligibility": {
           "status": "partial_primary_review",
-          "checked": "2026-11-29",
+          "checked": "2026-12-17",
           "sources": [
-            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/027.html"
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/027.html",
+            "https://www.oscn.net/applications/OCISWeb/DeliverDocument.asp?CiteID=80292",
+            "https://govt.westlaw.com/okjc/Document/N851AC4A04F0911F1833186FF4E2E38C3?contextData=%28sc.Default%29&originationContext=documenttoc&transitionType=DocumentItem&viewType=FullText"
           ],
-          "finding": "2026 PAC advisement applies 24A.5 access for any person, subject to exemptions.",
+          "finding": "The 2026 codified §24A.5, version effective May 6, 2026, retains access for any person during regular business hours, subject to statutory confidentiality.",
           "question": "Check requester-specific statutory restrictions."
         },
         "request": {
@@ -4889,11 +4891,12 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-05",
+          "checked": "2026-12-17",
           "sources": [
-            "https://www.oregon.gov/puc/Documents/Law-Book_2026.pdf"
+            "https://www.oregon.gov/puc/Documents/Law-Book_2026.pdf",
+            "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html"
           ],
-          "finding": "ORS 192.329(2) requires asserted exemptions, specific underlying law for ORS 192.355(8)/(9), segregability compliance, written noncustody statement where applicable and notice of review rights.",
+          "finding": "ORS 192.329(2) requires asserted exemptions, specific underlying law for ORS 192.355(8)/(9), segregability compliance, written noncustody statement where applicable and notice of review rights. Legislature codification confirms completion includes access to nonexempt records or explanation of public availability, and a qualified written statement when acknowledging existence is prohibited or would trigger federal sanctions.",
           "question": "Check special confidentiality exceptions and 2026 amendments."
         },
         "appeals": {
