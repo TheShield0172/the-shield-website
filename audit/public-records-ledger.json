@@ -3933,10 +3933,14 @@
           "question": "Check interactions with special criminal records and emergency exceptions."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://nj.gov/grc/laws/act/index.html",
+            "https://www.nj.gov/grc/public/complaints/fees.html"
+          ],
+          "finding": "N.J.S.A. 47:1A-5(b)-(c): ordinary printed copies cost 5 cents letter or smaller, 7 cents legal or larger, subject to other statutory fees and demonstrated actual costs. Electronic access generally free; actual media supplies may be charged. No charge for referral to public website or qualifying crime-victim records. Extraordinary service charges require reasonable direct costs, itemization and opportunity to object; rebuttable presumption of reasonableness. Deposit may be required above $5.",
+          "question": "Reconcile special police-record fees, body-camera charges, discretionary waivers and 2025–2026 amendments."
         },
         "personnel": {
           "status": "pending_reconciliation",
@@ -4073,10 +4077,14 @@
           "question": "Reconcile section 14-2-10 extension notice and special exemptions."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-16",
+          "sources": [
+            "https://nmdoj.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf",
+            "https://nmdoj.gov/get-help/inspection-of-public-records-act/"
+          ],
+          "finding": "Section 14-2-9(C) as reproduced in DOJ guide permits reasonable copying fees, capped at $1 per printed page up to 11x17, actual storage-device/download and transmission costs, and advance payment for copies. No per-page electronic fee or charge for determining disclosure; DOJ guidance distinguishes copying from inspection and search. DOJ office provides electronic records without charge; its physical fee schedule is office-specific.",
+          "question": "Verify current codified text and 2025–2026 amendments, special police-record fees and discretionary waiver authority; guide predates recent case law."
         },
         "personnel": {
           "status": "partial_primary_verified",
