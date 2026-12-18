@@ -6073,10 +6073,13 @@
           "question": "Verify waiver rules and special fee provisions."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3705.1/"
+          ],
+          "finding": "Section 2.2-3705.1(1) permits withholding identifiable personnel information but preserves subject access and written waiver by adult subjects. Public compensation and employment contracts generally remain accessible, with exceptions for confidential employment settlements and salary disclosure for annual pay of $10,000 or less.",
+          "question": "Reconcile police administrative investigations under §2.2-3706(B)(9), subject access conflicts and 2026 amendment effective dates."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -6228,16 +6231,22 @@
           "question": "Verify current personnel rules and exceptions against primary authority."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.240"
+          ],
+          "finding": "RCW 42.56.240(1) exempts specific investigative and intelligence records where withholding is essential to effective law enforcement or privacy protection; not a blanket exemption for all police records.",
+          "question": "Reconcile closed investigations, internal discipline, case law and 2026 session law 2508-S."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.240"
+          ],
+          "finding": "RCW 42.56.240(14) requires withholding privacy-exempt footage; enumerated privacy presumptions are rebuttable. Requests must identify a participant, case number, incident date/time/location or involved officer. Qualifying requesters under (e) are exempt from redaction costs; others may be charged reasonable necessary redaction costs.",
+          "question": "Reconcile all qualifying requester categories, 2026 session law 2508-S and judicial fee exceptions."
         },
         "denial": {
           "status": "partial_primary_verified",
