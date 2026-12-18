@@ -91,10 +91,15 @@
           "question": "Reconcile Mack (2021), closed investigations, noninvestigative incident reports and 2026 amendments."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://www.legislature.state.al.us/pdf/SearchableInstruments/2023RS/HB289-enr.pdf",
+            "https://law.justia.com/codes/alabama/title-36/chapter-21/article-10/section-36-21-212/",
+            "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB157-int.pdf"
+          ],
+          "finding": "Act 2023-507 distinguishes viewing from receiving a copy; written requests to the custodial agency head identify the incident, and viewing is limited to recorded subjects and qualifying representatives. SB157 introduced in 2026 proposes broader public access; enactment not established.",
+          "question": "Confirm final disposition of SB157 and current §§36-21-210–214, including court-ordered release and appeal deadlines."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -217,10 +222,14 @@
           "finding": "AS 40.25.120(a)(6) limits law-enforcement withholding to specified harms, including interference with proceedings, privacy, fair trial, confidential sources or methods, circumvention and physical safety."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://dps.alaska.gov/newsroom/request-dps-records/",
+            "https://www.akleg.gov/basis/get_documents.asp?docid=3537&session=27"
+          ],
+          "finding": "State DPS expressly accepts body-camera requests through its public records portal; exceptions and fees apply. AS 40.25.120(a)(6) provides harm-based law enforcement exemptions.",
+          "question": "Verify current statutory amendments, municipal camera policies and redaction/fee exceptions; DPS procedure is not statewide municipal policy."
         },
         "denial": {
           "status": "partial_primary_verified",
