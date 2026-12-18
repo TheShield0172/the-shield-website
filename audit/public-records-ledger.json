@@ -6368,16 +6368,22 @@
           "question": "Verify waiver provisions and special fee statutes."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://code.wvlegislature.gov/29B-1-4/"
+          ],
+          "finding": "§29B-1-4(a)(2) protects personal information where disclosure unreasonably invades privacy, subject to a clear-and-convincing public-interest showing; preserves access to one's own personal file. Subsection (a)(21) separately protects enumerated officer and family personal information.",
+          "question": "Reconcile disciplinary records, judicial balancing tests, and any 2026 session laws."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://code.wvlegislature.gov/29B-1-4/"
+          ],
+          "finding": "§29B-1-4(a)(4)(A) exempts crime detection/investigation records and internal law-enforcement records maintained for law-enforcement purposes.",
+          "question": "Verify controlling case law on closed investigations, incident reports and internal administrative discipline."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -6498,10 +6504,14 @@
           "question": "Confirm official current codification, audiovisual redaction exceptions and 2026 amendments."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-17",
+          "sources": [
+            "https://www.wisdoj.gov/Open%20Government/2025%20CVMIC%20Open%20Government%20Presentation.pdf#page=23",
+            "https://www.wisdoj.gov/Documents/2023%203rd%20quarter%20Corr%20with%20Index.pdf#page=22"
+          ],
+          "finding": "DOJ guidance identifies §19.36(10) restrictions on personal contact information, ongoing employee misconduct investigations, examination material and staff-management evaluations, subject to §103.13; other disciplinary records may be disclosed subject to applicable balancing and §19.356 notice.",
+          "question": "Official legislative §19.36 endpoint inaccessible on 2026-12-17; obtain current certified text, reconcile 2026 amendments and notice exceptions."
         },
         "investigations": {
           "status": "pending_reconciliation",
