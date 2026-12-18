@@ -614,10 +614,13 @@
           "question": "Verify current investigations rules and exceptions against primary authority."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=7923.625."
+          ],
+          "question": "Reconcile 2026 session laws, noncritical recordings, privacy case law and judicial enforcement.",
+          "finding": "Gov. Code 7923.625 applies to recordings of firearm discharge at a person or force causing death or great bodily injury, not all body-camera footage. Investigative delay initially up to 45 calendar days from actual or constructive agency knowledge; continued delay requires demonstrated substantial interference, and after one year clear and convincing evidence. Continued withholding requires reassessment and notice every 30 days. Privacy redaction and qualified subject/family access rules apply."
         },
         "denial": {
           "status": "partial_primary_review",
@@ -736,13 +739,14 @@
           "question": "Verify statutory exceptions, balancing standards and body-camera disclosure overrides."
         },
         "body_camera": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-04",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
           "sources": [
-            "https://leg.colorado.gov/bills/sb26-190"
+            "https://leg.colorado.gov/bills/sb26-190",
+            "https://www.leg.colorado.gov/laws/session-laws/SB26-190/337/download"
           ],
-          "finding": "Enacted SB26-190 clarifies that immediate family of a person killed by officer use of force must receive incident audio and video within 21 days of the incident regardless of a misconduct complaint. This family-access rule is not a universal public release deadline.",
-          "question": "Read signed act and reconcile public-request deadlines, privacy redactions, investigation delays and family-access exceptions under CRS 24-31-902."
+          "finding": "Signed SB26-190, chapter 337, approved June 3, 2026, with safety clause, amends CRS 24-31-902(2)(a),(b)(I). Nonfatal misconduct complaint recordings are due to any requester within 21 days of request. Fatal force misconduct complaint recordings are released after the 21-day family period; employing agency must make reasonable efforts to identify family and provide recordings within 21 days of incident unless declined, with 72-hour advance review notice. Separate post-investigation family access applies under (2)(a)(III).",
+          "question": "Reconcile unchanged privacy and investigation exceptions, criminal objections and apparent 16-25-302 cross-reference in signed section 3 against 16-2.5-302 in section 4; verify codification."
         },
         "denial": {
           "status": "pending_reconciliation",
