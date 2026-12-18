@@ -344,10 +344,14 @@
           "question": "Verify general fee rules and final disposition/effective date of 2026 SB1437."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://www.azleg.gov/ars/39/00128.htm",
+            "https://www.azleg.gov/ars/39/00121.htm"
+          ],
+          "finding": "A.R.S. 39-128 requires preservation and public access to disciplinary records including employee responses unless disclosure is unlawful; protected addresses, telephone numbers and photographs under 39-123 and 39-124 are excepted.",
+          "question": "Reconcile protected officer identifiers, pending investigations, nondisciplinary personnel files and 2026 effective dates."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -442,10 +446,14 @@
           "question": "Confirm current official subsection and special record request procedures."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT879.pdf",
+            "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F520%2F28059%2FExhibit+E+-+Beebe_JPR_Presentation_2026-11-12.pdf"
+          ],
+          "finding": "Act 879 of 2023 requires written responses to written requests within the applicable statutory period for nonexistent records, exemptions or lack of administrative control. This is not a separate universal acknowledgment clock; subsection (e) provides a three-working-day inspection appointment for records in use or storage.",
+          "question": "Verify current consolidated subsection (a)(3), later amendments and special personnel deadlines."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -469,13 +477,14 @@
         },
         "personnel": {
           "status": "partial_primary_review",
-          "checked": "2026-12-04",
+          "checked": "2026-12-18",
           "sources": [
             "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf",
             "https://arkansasag.gov/wp-content/uploads/2024-FOIA-Handbook-21st-Edition-ver4-SINGLES.pdf",
-            "https://law.justia.com/codes/arkansas/title-25/chapter-19/section-25-19-105/"
+            "https://law.justia.com/codes/arkansas/title-25/chapter-19/section-25-19-105/",
+            "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2025%2F2025R&id=SB248"
           ],
-          "finding": "Section 25-19-105(c) conditions disclosure of employee evaluations on final suspension or termination resolution, reliance on the records and compelling public interest. Subject access remains available. Custodian generally decides within 24 hours; expedited AG review is available, with gross-salary exception.",
+          "finding": "Section 25-19-105(c) conditions disclosure of employee evaluations on final suspension or termination resolution, reliance on the records and compelling public interest. Subject access remains available. Custodian generally decides within 24 hours; expedited AG review is available, with gross-salary exception. Proposed SB248 died in Senate committee on May 5, 2025; do not apply its proposed expanded privacy exemption.",
           "question": "Reconcile subsequent amendments and case law distinguishing personnel from evaluation records."
         },
         "investigations": {
