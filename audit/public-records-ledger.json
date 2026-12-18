@@ -864,10 +864,14 @@
           "question": "Reconcile arrest disclosure under §1-215 and specialized statutes."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://www.cga.ct.gov/2026/sup/chap_529.htm",
+            "https://www.cga.ct.gov/2025/pub/chap_529.htm"
+          ],
+          "finding": "§29-6d(f)-(g) sets special disclosure clocks for specified recordings, subject to confidentiality exceptions; recordings of minors have limited consent, officer-defense and criminal-defense exceptions. Specified private activities and sensitive victim scenes are protected.",
+          "question": "Reconcile 2026 session acts including SB225 fee proposal, all timing exceptions and interaction with §1-210."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -992,10 +996,15 @@
           "finding": "§10002(o)(3): civil or criminal law-enforcement investigatory files excluded; separate criminal-record and intelligence exclusions apply."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://delcode.delaware.gov/title11/c084a/index.html",
+            "https://delcode.delaware.gov/title11/c084/",
+            "https://delcode.delaware.gov/title11/c094/sc01/"
+          ],
+          "finding": "11 Del. C. ch. 84A requires cameras for specified public-facing duties; §8404 provides for dissemination standards, and §9403(5) gives victims review rights over portions containing their statements. These provisions do not establish universal public access.",
+          "question": "Retrieve current dissemination regulations and reconcile FOIA investigative exemptions, public release procedures and 85 Del. Laws ch. 303 effective date."
         },
         "denial": {
           "status": "partial_primary_verified",
