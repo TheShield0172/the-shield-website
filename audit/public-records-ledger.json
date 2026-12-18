@@ -6587,10 +6587,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf"
+          ],
+          "finding": "§16-4-203(d)(x) requires withholding 911-system information except for official business by law enforcement/public agencies, the person in interest, or court order; §16-9-107 classifies it as a public record subject to lawful denial.",
+          "question": "Distinguish CAD records independently generated from 911 information; reconcile 2026 session laws."
         },
         "eligibility": {
           "status": "partial_primary_verified",
@@ -6632,10 +6635,13 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf"
+          ],
+          "finding": "§16-4-203(d)(iii) protects personnel files with supervisor and specified POST complaint exceptions; applications, ratings and academic data available to subject and supervisors; employment terms documents public.",
+          "question": "Reconcile POST cross-references and disciplinary case law."
         },
         "investigations": {
           "status": "partial_primary_review",
@@ -6647,10 +6653,13 @@
           "question": "Confirm current codified text and 2026 amendments; distinguish internal personnel investigations."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://wyoleg.gov/statutes/compress/title16.pdf"
+          ],
+          "finding": "§16-4-203(d)(xviii) requires access for official agency business or court order; discretionary access for subject, deadly force or serious injury, qualifying complaints or public safety.",
+          "question": "Verify definition of peace officer recording and 2026 amendments."
         },
         "denial": {
           "status": "partial_primary_review",
