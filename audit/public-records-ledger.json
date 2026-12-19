@@ -2074,13 +2074,14 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-08",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
           "sources": [
+            "https://www.sos.ks.gov/publications/sessionlaws/2026/Chapter-100-HB-2507.html",
             "https://www.ag.ks.gov/divisions/administration/open-government/kora-faq"
           ],
-          "finding": "Official AG guidance explains that personnel records may be closed, but names, positions, salaries, length of service and employment contracts are generally open under 45-221.",
-          "question": "Verify current statutory exceptions and officer-specific disciplinary disclosure."
+          "finding": "HB2507, chapter 100, section 4 effective July 1 2026 retains discretionary personnel exemption in 45-221(a)(4), except names, positions, compensation, employment agreements and service length. AG guidance confirms KORA itself grants no preferential employee access.",
+          "question": "Check officer-specific disciplinary disclosure, other employee access statutes and any later amendments."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -2204,10 +2205,13 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=56330"
+          ],
+          "finding": "KRS 61.878(3), codification effective June 27 2025, grants employees, applicants and register eligibles access to records about themselves including supporting disciplinary documents; excludes examinations and ongoing criminal or administrative investigation documents.",
+          "question": "Check 2026 amendments, police wellness confidentiality interaction and controlling decisions."
         },
         "investigations": {
           "status": "pending_reconciliation",
