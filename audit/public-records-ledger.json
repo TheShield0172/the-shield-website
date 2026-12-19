@@ -2331,18 +2331,22 @@
           "question": "Reconcile estimates and exceptions under 44:32 and 2026 amendments."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.legis.la.gov/legis/Law.aspx?d=99691&p=y"
+          ],
+          "finding": "RS 44:32 permits reasonable copying and electronic transmission fees, requires a publicly accessible fee schedule when fees are charged, allows advance payment and discretionary reduced or free copies for indigent Louisiana citizens.",
+          "question": "Reconcile state-agency fee rules, inspection/overtime costs, special custodians and 2026 session laws."
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-12",
+          "checked": "2026-12-19",
           "sources": [
-            "https://www.legis.la.gov/Legis/Law.aspx?d=99638"
+            "https://www.legis.la.gov/Legis/Law.aspx?d=99638",
+            "https://www.legis.la.gov/legis/BillInfo.aspx?i=245680"
           ],
-          "finding": "RS 44:11 protects home addresses, personal telephone and email, payroll bank details, Social Security numbers and employee/dependent health records; statutory disclosure and litigation-access exceptions apply.",
+          "finding": "RS 44:11 protects home addresses, personal telephone and email, payroll bank details, Social Security numbers and employee/dependent health records; statutory disclosure and litigation-access exceptions apply. HB116 (2024), proposing broader personnel disclosure, was vetoed and must not be treated as enacted.",
           "question": "Reconcile officer disciplinary records, RS 44:11.2 protected individuals and 2026 acts."
         },
         "investigations": {
@@ -2475,10 +2479,15 @@
           "finding": "Standard paper copies capped at 10 cents/page; no electronic per-page fee; first two staff hours free, then up to $25/hour; discretionary indigency/public-interest waiver."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.legislature.maine.gov/legis/statutes/30-A/title30-Asec2702.html",
+            "https://www.legislature.maine.gov/legis/statutes/30-A/title30-Asec503.html",
+            "https://www.legislature.maine.gov/doc/12741"
+          ],
+          "finding": "Municipal disciplinary complaints and underlying materials are generally confidential; final decisions imposing or sustaining discipline become public, subject to arbitration rules. If arbitration remains unresolved, the administrative decision becomes public 120 days after written request under §2702. Municipal employees and former employees may request review of their own files in writing. County and state provisions require separate application.",
+          "question": "Verify state employee §7070 and §7070-A, police-specific exceptions, arbitration redactions and subsequent 2026 enactments."
         },
         "investigations": {
           "status": "pending_reconciliation",
