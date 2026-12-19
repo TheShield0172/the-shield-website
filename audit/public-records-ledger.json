@@ -1110,10 +1110,14 @@
           "question": "Verify waiver authority and special fee statutes."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://www.flsenate.gov/Laws/Statutes/2026/112.533",
+            "https://www.flsenate.gov/Laws/Statutes/2026/0112.532"
+          ],
+          "finding": "Sections 112.533(6) and 112.532(4)(b) provide covered officers access to their own personnel file, an opportunity to append a response to adverse items, and on request a complete investigative file before specified serious discipline. These are officer-specific rights, not general public disclosure rights.",
+          "question": "Reconcile general personnel exemptions, covered officer definitions and subsequent session laws."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -1380,10 +1384,13 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0014.htm"
+          ],
+          "finding": "HRS 92F-14(a),(b)(4) balances public interest against privacy and identifies specified misconduct information following sustained suspension or discharge and grievance resolution; the text specifies 30 calendar days after decision, or 90 for county police officers.",
+          "question": "Reconcile remaining statutory provisos, 92F-12, subsequent amendments and controlling police discipline decisions before public guidance."
         },
         "investigations": {
           "status": "partial_primary_verified",
