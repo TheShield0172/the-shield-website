@@ -2661,10 +2661,16 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_549_sb0007e.pdf",
+            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&section=4-311",
+            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&section=4-351",
+            "https://www.mdcourts.gov/data/opinions/cosa/2026/0774s24.pdf"
+          ],
+          "finding": "2024 chapter 549 added unsolicited positive community feedback to the exclusions from personnel classification. Current sections retain the technical-infraction exception. The 2026 Ocean City appellate opinion confirms misconduct records are subject to discretionary investigatory withholding rather than blanket personnel withholding, with other mandatory exemptions still applicable.",
+          "question": "Check subsequent 2026 session laws and appellate history of Ocean City; reconcile technical-infraction definition."
         }
       }
     },
@@ -2792,10 +2798,14 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://malegislature.gov/Laws/SessionLaws/Acts/2020/Chapter253",
+            "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7"
+          ],
+          "finding": "2020 chapter 253 section 2 amended clause 26(c) to exclude law enforcement misconduct investigation records from personnel/privacy exemption; current official text retains this exclusion. Current compilation also identifies 2025 chapter 16 section 1 adding separate exemption (x), effective November 5, 2025; it does not replace the misconduct exception.",
+          "question": "Reconcile 2026 session laws, separate statutory confidentiality and case law applying other exemptions."
         }
       }
     },
