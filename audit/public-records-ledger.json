@@ -1509,12 +1509,13 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-04",
+          "checked": "2026-12-18",
           "sources": [
             "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-106/",
-            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-113/"
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-113/",
+            "https://www.ag.idaho.gov/content/uploads/2026/07/PublicRecordsLaw.pdf"
           ],
-          "finding": "Personnel information generally exempt except specified employment and compensation details; written consent and separate own-record access provisions may apply.",
+          "finding": "Personnel information generally exempt except specified employment and compensation details; written consent and separate own-record access provisions may apply. Section 74-106(1) expressly permits a public official or authorized representative to inspect and copy their personnel records except employment screening/testing material; the July 2026 AG manual confirms this distinction.",
           "question": "Verify exceptions to own-record access and police discipline-specific rules."
         },
         "investigations": {
@@ -1643,10 +1644,14 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-18",
+          "sources": [
+            "https://www.ilga.gov/documents/legislation/ilcs/documents/000501400K7.htm",
+            "https://illinoisattorneygeneral.gov/Page-Attachments/FOIAPAC/2025-Binding-PAC-Opinions/Binding%20Opinion%2025-004.pdf"
+          ],
+          "finding": "Section 7(1)(n) protects records of formal grievance or disciplinary adjudication, but not final outcomes imposing discipline. PAC binding opinion 25-004 distinguishes formal adjudication from ordinary investigation; other exemptions may apply.",
+          "question": "Reconcile effective dates of competing 2026 statutory versions, privacy exemptions and police-specific personnel statutes."
         },
         "investigations": {
           "status": "pending_reconciliation",
