@@ -3152,10 +3152,15 @@
           "question": "Verify distinct civil action and judicial review deadlines."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.revisor.mn.gov/statutes/cite/13.03",
+            "https://www.revisor.mn.gov/statutes/cite/13.03/pdf",
+            "https://www.revisor.mn.gov/statutes/cite/13.43"
+          ],
+          "finding": "2026 codification confirms §13.03 subd. 3(g) permits suspension of further response after five business days following notice of available records if requester fails to inspect or collect. This is not a production deadline. §13.43 retains arbitration-dependent disciplinary finality and undercover exceptions.",
+          "question": "Identify enacting session law and effective date for §13.03 subd. 3(g); reconcile 2026 changes to POST and recording statutes."
         }
       }
     },
@@ -3232,10 +3237,15 @@
           "finding": "§25-61-7 limits ordinary charges to actual search, review, duplication and applicable mailing costs; labor uses the lowest competent pay scale and fees are collected in advance. Electronic data fee scales have separate rules; §25-61-5(2) caps redaction fees at actual cost."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.ethics.ms.gov/thepublicrecordact",
+            "https://www.ms.gov/msec/ethics/PublicRecord/Document/Order%20of%20Dismissal%3B%20R-22-009.pdf",
+            "https://law.justia.com/codes/mississippi/title-25/chapter-1/section-25-1-100/"
+          ],
+          "finding": "Ethics Commission R-22-009 treats records directly related to internal affairs investigations as mandatorily exempt personnel records under §25-1-100; classification depends on facts. The 2025 statutory reproduction contains exceptions for applicant release or consent and certain contracts; this does not establish general employee access to all files.",
+          "question": "Verify current official §25-1-100 text and 2026 amendments, employee-specific access rights, and distinction between independently created incident records and internal affairs materials."
         },
         "investigations": {
           "status": "partial_primary_verified",
