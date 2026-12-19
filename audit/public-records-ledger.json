@@ -1788,10 +1788,14 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.in.gov/pac/files/advisory/26-FC-073-Brown.pdf",
+            "https://secure.in.gov/pac/files/advisory/26-FC-107-Danai-AO.pdf"
+          ],
+          "finding": "2026 PAC opinions quote IC 5-14-3-4(b)(8): discretionary personnel-file withholding excludes specified employment information, formal charge status and factual basis of final suspension, demotion or discharge. Affected employee or representative has access to personnel-file information; underlying documents are not necessarily required for public disclosure.",
+          "question": "Check current consolidated statute, WTHR-TV decision and police-specific exceptions."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -1948,10 +1952,15 @@
           "finding": "Section 22.7(5) protects investigative reports but immediate incident facts generally public unless serious investigative jeopardy or clear present danger."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.legis.iowa.gov/docs/code/2026/22.html",
+            "https://ipib.iowa.gov/26ao0004-confidentiality-certain-records-related-police-investigative-reports-under-iowa-code-2275",
+            "https://ipib.iowa.gov/26fc0102-jaden-smith-v-nevada-public-safety-department-investigative-report-and-probable-cause-order"
+          ],
+          "finding": "Under §22.7(5) and 2026 IPIB guidance, investigative body-camera footage may be confidential, but disputed disclosure requires case-specific Mitchell/Hawk Eye balancing rather than categorical withholding.",
+          "question": "Reconcile Klein remand and controlling opinions directly, sealing orders, noninvestigative recordings and 2026 session amendments."
         },
         "denial": {
           "status": "pending_reconciliation",
