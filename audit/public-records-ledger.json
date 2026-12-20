@@ -4989,10 +4989,15 @@
           "question": "Check 2026 amendments and special fee schedules."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://www.oregonlegislature.gov/bills_laws/ors/ors192.html",
+            "https://www.doj.state.or.us/wp-content/uploads/2024/12/2024-PRM-Manual.pdf",
+            "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orlaw0077.pdf"
+          ],
+          "finding": "ORS 192.345(12) conditionally exempts disciplinary actions and supporting records, subject to public interest. DOJ manual distinguishes no-discipline public safety investigations and internal interview recordings; separate statutory restrictions apply.",
+          "question": "Reconcile exact public safety investigation and interview statutes, employee access and 2026 chapter 77 changes."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -5121,10 +5126,13 @@
           "question": "Verify current fee schedule, section 1307 waiver discretion and special recording fees."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?act=3&chpt=7&iFrame=true&sctn=8&sessInd=0&smthLwInd=0&subsctn=0&txtType=HTM&yr=2008"
+          ],
+          "finding": "RTKL section 708(b)(7)(viii) exempts personnel-file discipline, demotion and discharge information except final agency action resulting in demotion or discharge. Section 708(b)(6) preserves specified compensation and employment information while protecting officer home addresses.",
+          "question": "Reconcile police-specific statutes, employee inspection rights, final-action case law and subsequent amendments."
         },
         "investigations": {
           "status": "pending_reconciliation",
