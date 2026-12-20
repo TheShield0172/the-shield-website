@@ -3906,10 +3906,13 @@
           "question": "Reconcile media exception and effective dates."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://www.gc.nh.gov/rsa/html/vi/91-a/91-a-mrg.htm"
+          ],
+          "question": "Reconcile current Supreme Court decisions on internal personnel practices and police misconduct, employee access under RSA 275:56, and 2026 amendments.",
+          "finding": "RSA 91-A:5 IV distinguishes internal personnel practices and files whose disclosure invades privacy; the statutory language alone does not establish blanket confidentiality for police discipline."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -4041,10 +4044,14 @@
           "question": "Reconcile special police-record fees, body-camera charges, discretionary waivers and 2025–2026 amendments."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://www.nj.gov/grc/laws/act/",
+            "https://pub.njleg.gov/Bills/2024/AL24/16_.HTM"
+          ],
+          "question": "Reconcile current Attorney General internal affairs directives, common-law police discipline decisions, employee access and post-2024 amendments.",
+          "finding": "N.J.S.A. 47:1A-10 generally excludes personnel and pension records, but specified employment, separation, pension and qualification information remains public; disclosure may also be authorized by the individual or required by other law. Common-law access is preserved separately under 47:1A-8."
         },
         "investigations": {
           "status": "pending_reconciliation",
