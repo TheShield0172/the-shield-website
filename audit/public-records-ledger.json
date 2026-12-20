@@ -3384,10 +3384,14 @@
           "question": "Check special record fee schedules and Gross v Parson application."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.revisor.mo.gov/main/OneSection.aspx?section=610.021",
+            "https://ago.mo.gov/wp-content/uploads/2.0-Missouri-Sunshine-Law-CH.pdf"
+          ],
+          "finding": "RSMo 610.021(3),(13), effective 2025-08-28, authorizes closure of identifiable personnel records and personal employment decisions, subject to other disclosure laws. Names, positions, salaries and service lengths are excluded from the personnel exemption. Final votes on covered employment decisions must be public within 72 hours of meeting closure, with prior employee notice.",
+          "question": "Check officer-specific statutes, 2026 amendments and whether employee access is independently mandated."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -3509,10 +3513,14 @@
           "question": "Verify waiver authority, convenience fees and special record charges."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0000/article_0020/part_0010/section_0090/0000-0020-0010-0090.html",
+            "https://leg.mt.gov/content/Committees/Interim/2023-2024/Law-and-Justice/Agency-Oversight/july-2023/POST-Information-Resource-Guide.pdf"
+          ],
+          "finding": "Article II section 9 requires balancing privacy against disclosure; official POST counsel guidance cites Billings Gazette (2011 MT 293) and Great Falls Tribune (1989) for reduced officer privacy in professional misconduct. This does not establish blanket access to entire personnel files.",
+          "question": "Read controlling opinions in full; reconcile POST confidentiality statutes, employee access and subsequent decisions."
         },
         "investigations": {
           "status": "pending_reconciliation",
