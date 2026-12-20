@@ -4471,10 +4471,13 @@
           "finding": "Ordinary uncertified copies limited to direct reproduction cost; extensive resource use can trigger reasonable actual-cost service charge; fee disputes may be mediated by state CIO."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_153A/GS_153A-98.html"
+          ],
+          "question": "Reconcile city and state employee statutes, sheriff-specific rules and 2026 session laws.",
+          "finding": "County personnel files are generally restricted; dates and types of disciplinary dismissal, suspension and demotion are public, and final written dismissal notice must disclose the underlying acts or omissions. Employee correction procedures are required; criminal investigation and undercover information have special restrictions."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -4587,13 +4590,15 @@
           "question": "Check waiver authority and special fee statutes."
         },
         "personnel": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
           "sources": [
-            "https://ndlegis.gov/cencode/t44c04.pdf"
+            "https://ndlegis.gov/cencode/t44c04.pdf",
+            "https://ndlegis.gov/prod/cencode/t44c04.pdf",
+            "https://ndlegis.gov/cencode/t44c04.html"
           ],
-          "finding": "44-04-18.1 and .3 distinguish exempt personal information and confidential medical and specified officer information; internal misconduct investigation exemption ends at completion or 75 calendar days, whichever first.",
-          "question": "Check other exemptions applicable after completion and licensing records."
+          "finding": "Section 44-04-18.1(6) permits withholding internal misconduct investigation records until completion or 75 calendar days from complaint, whichever occurs first; other exemptions may survive. Medical treatment and employee assistance records are confidential; specified personal information is exempt.",
+          "question": "Reconcile 2025–2026 amendments, other surviving exemptions, officer-specific §44-04-18.3 and licensing records."
         },
         "investigations": {
           "status": "pending_reconciliation",
