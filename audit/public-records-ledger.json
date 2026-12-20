@@ -3640,12 +3640,13 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-13",
+          "checked": "2026-12-19",
           "sources": [
-            "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712.05"
+            "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712.05",
+            "https://www.nebraskalegislature.gov/laws/statutes.php?statute=84-712.05"
           ],
-          "finding": "§84-712.05(8) permits withholding personal personnel information except salaries and routine directory information.",
-          "question": "Determine treatment of final discipline and officer certification records under separate statutes and case law."
+          "finding": "§84-712.05(8) permits withholding personal personnel information except salaries and routine directory information. §84-712.05(8) permits withholding personal personnel information, excluding salary and routine directory information. Official codification correlates 2026 LB525 and LB1096, both operative/effective July 18, 2026. Statutory annotations distinguish routine oversight from investigations of specifically alleged illegal acts under subsection (5).",
+          "question": "Review Evertson opinion in full, independent employee access rights, and police-specific disclosure provisions; reconcile session laws directly."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -3769,10 +3770,14 @@
           "question": "Reconcile extraordinary charges and 2025 proposed fee amendments."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-19",
+          "sources": [
+            "https://www.leg.state.nv.us/nrs/NRS-289.html",
+            "https://www.leg.state.nv.us/NRS/NRS-239.html"
+          ],
+          "question": "Reconcile public disclosure under chapter 239, controlling privacy case law, 2025 amendments and covered officer definitions.",
+          "finding": "NRS 289.040 gives covered officers copies of administrative-file entries, a 30-day written rebuttal opportunity and review of files unrelated to current investigations. NRS 289.057(3) permits review after punitive action and notice, subject to other law; 289.080(9) provides pre-recommendation evidence inspection and file copying on appeal. These are officer-specific rights, not general public access."
         },
         "investigations": {
           "status": "pending_reconciliation",
