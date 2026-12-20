@@ -5267,12 +5267,13 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-14",
+          "checked": "2026-12-20",
           "sources": [
-            "https://webserver.rilegislature.gov/Statutes/title38/38-2/38-2-2.htm"
+            "https://webserver.rilegislature.gov/Statutes/title38/38-2/38-2-2.htm",
+            "https://riag.ri.gov/press-releases/attorney-general-issues-apra-finding-lyssikatos-v-narragansett-police-department"
           ],
-          "finding": "§38-2-2(4)(A)(I)(b) protects legally confidential or unjustifiably privacy-invasive personnel information, but enumerates public employment and compensation data; peace officers' municipality of residence is excluded from disclosure.",
-          "question": "Resolve disciplinary and internal affairs privacy balancing through current AG decisions and case law."
+          "finding": "§38-2-2(4)(A)(I)(b) protects legally confidential or unjustifiably privacy-invasive personnel information, but enumerates public employment and compensation data; peace officers' municipality of residence is excluded from disclosure. In its April 15, 2021 announcement of Lyssikatos v. Narragansett PD, the AG reported that 14 of 15 disputed final IA reports required disclosure with privacy redactions; one was properly withheld. This is case-specific, not automatic disclosure.",
+          "question": "Read full AG finding and controlling court opinions; reconcile subsequent decisions, employee-specific access and 2026 amendments."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -5395,10 +5396,13 @@
           "question": "Check special statutory fee schedules."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "finding": "§30-4-40(a)(2) permits withholding personal information where disclosure unreasonably invades privacy; (a)(6) specifies compensation disclosure by category; (a)(13) requires access to materials for at least three finalists subject to exemptions; (b) requires segregation. No blanket personnel exemption established by these provisions.",
+          "question": "Verify police disciplinary case law, employee-specific inspection rights, certification records and 2026 amendments."
         },
         "investigations": {
           "status": "partial_primary_verified",
