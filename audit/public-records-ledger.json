@@ -4193,12 +4193,13 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-13",
+          "checked": "2026-12-20",
           "sources": [
-            "https://nmdoj.gov/wp-content/uploads/Attorney-General-Opinion-2026-11-Application-of-the-NMSCs-ABQ-Journal-decision-to-internal-affairs-investigations-of-LE-Officers.pdf"
+            "https://nmdoj.gov/wp-content/uploads/Attorney-General-Opinion-2026-11-Application-of-the-NMSCs-ABQ-Journal-decision-to-internal-affairs-investigations-of-LE-Officers.pdf",
+            "https://law.justia.com/cases/new-mexico/supreme-court/2026/s-1-sc-40671-0.html"
           ],
-          "finding": "September 3, 2026 AG Opinion 2026-11 interprets May 28, 2026 Albuquerque Journal Supreme Court decision as limiting §14-2-1(C) exemption in police internal affairs files to opinion portions.",
-          "question": "Read controlling opinion and reconcile other exemptions applicable to factual portions; AG opinion is interpretive, not itself binding precedent."
+          "finding": "September 3, 2026 AG Opinion 2026-11 interprets May 28, 2026 Albuquerque Journal Supreme Court decision as limiting §14-2-1(C) exemption in police internal affairs files to opinion portions. May 28 2026 Supreme Court S-1-SC-40671 requires segregation of factual material under §14-2-9(A); AG 2026-11 applies this to administrative police IA. Other exemptions remain applicable.",
+          "question": "Reconcile §14-2-1.2 criminal investigation exemptions and §29-14-7 officer file rights."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -4321,13 +4322,15 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
           "sources": [
-            "https://www.nysenate.gov/legislation/laws/PBO/89"
+            "https://www.nysenate.gov/legislation/laws/PBO/89",
+            "https://www.nysenate.gov/legislation/laws/PBO/86",
+            "https://www.nysenate.gov/legislation/laws/PBO/87"
           ],
-          "question": "Reconcile sections 86 and 87 and current disciplinary disclosure case law.",
-          "finding": "Subsections 2-b and 2-c require specified personal redactions and permit technical-infraction redactions in law enforcement disciplinary records."
+          "question": "Reconcile appellate case law on unsubstantiated complaints and pre-repeal records; check effective date of September 2026 §87 revision.",
+          "finding": "Subsections 2-b and 2-c require specified personal redactions and permit technical-infraction redactions in law enforcement disciplinary records. §86(6)-(9) covers complaints through final dispositions, including corrections, probation and fire agencies; technical infractions must meet all three statutory conditions. §§87(4-a)-(4-b),89(2-b)-(2-c) distinguish mandatory personal redactions from discretionary technical-infraction redactions."
         },
         "investigations": {
           "status": "pending_reconciliation",
