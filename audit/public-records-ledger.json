@@ -4720,10 +4720,13 @@
           "question": "Verify (B)(11) exceptions, waiver rules and ordinary copying cost case law."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-149.43/9-7-2026"
+          ],
+          "question": "Reconcile disciplinary-file case law, employee-specific access, other privacy statutes and the full scope of journalist exceptions.",
+          "finding": "R.C. 149.43(A)(1)(p),(7)-(9) protects designated public service worker residential and familial information, including specified undercover/plainclothes officer photographs; this is not a blanket personnel-file exemption. Division (B)(9) provides a limited signed journalist-request exception for specified information."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -4859,13 +4862,14 @@
         },
         "personnel": {
           "status": "partial_primary_review",
-          "checked": "2026-12-06",
+          "checked": "2026-12-20",
           "sources": [
             "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/061.html",
-            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/024.html"
+            "https://oklahoma.gov/oag/opinions/pac/opinions-advisements/pac-advisements/2026/024.html",
+            "https://govt.westlaw.com/okjc/Document/NC7CD1AE0F74311EC9871C4369789A73F?contextData=%28sc.Default%29&originationContext=documenttoc&transitionType=CategoryPageItem&viewType=FullText"
           ],
-          "finding": "24A.7(A) permits withholding internal personnel investigations from the public; 24A.7(C) grants employee access to own file unless another statute makes it confidential. June 2026 PAC applied this to an apparent former employee.",
-          "question": "Verify current codification, mandatory public personnel fields and former employee scope."
+          "finding": "24A.7(A) permits withholding internal personnel investigations from the public; 24A.7(C) grants employee access to own file unless another statute makes it confidential. June 2026 PAC applied this to an apparent former employee. Official statutory compilation, effective August 26, 2022, confirms subsection A discretionary withholding for internal personnel investigations and clearly unwarranted privacy invasions.",
+          "question": "Verify full subsections B and C, mandatory public fields, former employee scope and subsequent session laws."
         },
         "investigations": {
           "status": "partial_primary_review",
