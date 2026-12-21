@@ -6653,12 +6653,14 @@
         },
         "personnel": {
           "status": "partial_primary_review",
-          "checked": "2026-12-17",
+          "checked": "2026-12-21",
           "sources": [
             "https://www.wisdoj.gov/Open%20Government/2025%20CVMIC%20Open%20Government%20Presentation.pdf#page=23",
-            "https://www.wisdoj.gov/Documents/2023%203rd%20quarter%20Corr%20with%20Index.pdf#page=22"
+            "https://www.wisdoj.gov/Documents/2023%203rd%20quarter%20Corr%20with%20Index.pdf#page=22",
+            "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=7058#page=14",
+            "https://www.wicourts.gov/sc/opinion/DisplayDocument.pdf?content=pdf&seqNo=29079#page=5"
           ],
-          "finding": "DOJ guidance identifies §19.36(10) restrictions on personal contact information, ongoing employee misconduct investigations, examination material and staff-management evaluations, subject to §103.13; other disciplinary records may be disclosed subject to applicable balancing and §19.356 notice.",
+          "finding": "DOJ guidance identifies §19.36(10) restrictions on personal contact information, ongoing employee misconduct investigations, examination material and staff-management evaluations, subject to §103.13; other disciplinary records may be disclosed subject to applicable balancing and §19.356 notice. Local 2489, 2004 WI App 210 ¶¶19–20, holds that a grievance arbitration does not keep a completed sheriff misconduct investigation open after discipline is imposed; Zellner, 2007 WI 53, also addresses post-disposition records.",
           "question": "Official legislative §19.36 endpoint inaccessible on 2026-12-17; obtain current certified text, reconcile 2026 amendments and notice exceptions."
         },
         "investigations": {
@@ -6784,12 +6786,14 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-18",
+          "checked": "2026-12-21",
           "sources": [
-            "https://wyoleg.gov/statutes/compress/title16.pdf"
+            "https://wyoleg.gov/statutes/compress/title16.pdf",
+            "https://www.wyoleg.gov/Legislation/2024/HB0031",
+            "https://wyoleg.gov/2024/SessionLaws.pdf#page=70"
           ],
-          "finding": "§16-4-203(d)(iii) protects personnel files with supervisor and specified POST complaint exceptions; applications, ratings and academic data available to subject and supervisors; employment terms documents public.",
-          "question": "Reconcile POST cross-references and disciplinary case law."
+          "finding": "§16-4-203(d)(iii) protects personnel files with supervisor and specified POST complaint exceptions; applications, ratings and academic data available to subject and supervisors; employment terms documents public. 2024 chapter 41 enacted complaint-specific POST access; §9-1-710(o) requires corrections department production within 30 days of written POST request for certification-related purposes, with nondisclosure except as otherwise required by law and district court enforcement. This is not a public requester deadline.",
+          "question": "Reconcile current §§9-1-704(m), 9-1-708(h), subsequent amendments and disciplinary case law."
         },
         "investigations": {
           "status": "partial_primary_review",
