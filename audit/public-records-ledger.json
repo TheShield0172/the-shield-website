@@ -5808,14 +5808,15 @@
           "question": "Verify §552.267 waiver standard, deposit thresholds, cost rules and response deadlines."
         },
         "personnel": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-08",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
           "sources": [
             "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1",
-            "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=GV&Date=5%2F9%2F2025&Value=552.117"
+            "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=GV&Date=5%2F9%2F2025&Value=552.117",
+            "https://tcss.legis.texas.gov/Docs/GV/htm/GV.552.htm"
           ],
-          "finding": "Section 552.022(a)(2) identifies employee names, salary, title and employment dates as public unless confidential by law; §552.117 protects specified personal contact and family information.",
-          "question": "Reconcile current §552.117, peace-officer exceptions and Local Government Code §143.089 civil-service files."
+          "finding": "Current §§552.022, 552.102(a), 552.117(a)(2): basic employment information and completed investigations generally public subject to confidentiality and §552.108; employee or designated representative has personnel-file access under §552.102(a), subject to other applicable law; specified contact and family data of current or honorably retired peace officers protected regardless of election.",
+          "question": "Reconcile §143.089 civil-service departmental versus civil-service files, §552.023 special access and applicable case law."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -5931,13 +5932,14 @@
           "question": "Verify statutory fee calculation and waiver criteria."
         },
         "personnel": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-13",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
           "sources": [
-            "https://le.utah.gov/xcode/Title63G/C63G_1800010118000101.pdf#page=39"
+            "https://le.utah.gov/xcode/Title63G/C63G_1800010118000101.pdf#page=39",
+            "https://le.utah.gov/xcode/title63g/chapter2/C63G-2_1800010118000101.pdf"
           ],
-          "finding": "§63G-2-301 lists basic employment and qualification information as public, subject to confidentiality and exceptions for undercover and qualifying investigative personnel.",
-          "question": "Verify disciplinary outcomes, compelled statements, private personnel files and subsequent amendments."
+          "finding": "Current §63G-2-301(3)(o), amended by 2026 chapter 408: sustained disciplinary charges and actions generally public after completion and expiration of administrative appeal periods, subject to applicable confidentiality. §63G-2-302(1)(g) protects specified personal employment data.",
+          "question": "Reconcile compelled statements, subject access and §63G-2-302 version effective January 1, 2027."
         },
         "investigations": {
           "status": "pending_reconciliation",
