@@ -6076,10 +6076,13 @@
           "question": "Verify current fees waivers rules and exceptions against primary authority."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-21",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/section/01/005/00317"
+          ],
+          "question": "Reconcile police misconduct case law, former employee access, certification records and session-law effective dates.",
+          "finding": "Section 317(c)(7) exempts personal documents including hiring, evaluation, promotion and discipline files, but expressly grants employees or designated representatives access to their own personnel files. Section 317(b) excludes individual salaries and benefits from exemption. Legislative website incorporates 2026 session actions but labels compilation unofficial."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -6215,11 +6218,12 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-17",
+          "checked": "2026-12-21",
           "sources": [
-            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3705.1/"
+            "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3705.1/",
+            "https://foiacouncil.dls.virginia.gov/ref/Access%20to%20Public%20Records%202026%20DOCUMENT.html"
           ],
-          "finding": "Section 2.2-3705.1(1) permits withholding identifiable personnel information but preserves subject access and written waiver by adult subjects. Public compensation and employment contracts generally remain accessible, with exceptions for confidential employment settlements and salary disclosure for annual pay of $10,000 or less.",
+          "finding": "Section 2.2-3705.1(1) permits withholding identifiable personnel information but preserves subject access and written waiver by adult subjects. Public compensation and employment contracts generally remain accessible, with exceptions for confidential employment settlements and salary disclosure for annual pay of $10,000 or less. The 2026 FOIA Council guide corroborates subject access and adult written waiver; separate statutory prohibitions still require reconciliation.",
           "question": "Reconcile police administrative investigations under §2.2-3706(B)(9), subject access conflicts and 2026 amendment effective dates."
         },
         "investigations": {
