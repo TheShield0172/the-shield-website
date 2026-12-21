@@ -323,12 +323,13 @@
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-21",
           "sources": [
-            "https://www.azleg.gov/ars/39/00121-01.htm"
+            "https://www.azleg.gov/ars/39/00121-01.htm",
+            "https://www.azleg.gov/ars/39/00171.htm"
           ],
-          "finding": "Prompt response required; no numerical general acknowledgment deadline in §39-121.01.",
-          "question": "Check special statutes and controlling case law."
+          "finding": "A.R.S. §39-171(B) requires receipt acknowledgment within five business days unless a centralized online portal provides receipt upon submission. §39-121.01 separately requires prompt production; five days is not a production deadline.",
+          "question": "Confirm effective date of §39-171 against enacted session law and any exceptions; reconcile 2026 compilation timing."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -455,12 +456,13 @@
         },
         "acknowledgment": {
           "status": "partial_primary_review",
-          "checked": "2026-12-18",
+          "checked": "2026-12-21",
           "sources": [
             "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT879.pdf",
-            "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F520%2F28059%2FExhibit+E+-+Beebe_JPR_Presentation_2026-11-12.pdf"
+            "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F520%2F28059%2FExhibit+E+-+Beebe_JPR_Presentation_2026-11-12.pdf",
+            "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F008%2F26306%2FExhibit+C2+-+Arkansas+Concealed+Carry+Statutes.pdf#page=48"
           ],
-          "finding": "Act 879 of 2023 requires written responses to written requests within the applicable statutory period for nonexistent records, exemptions or lack of administrative control. This is not a separate universal acknowledgment clock; subsection (e) provides a three-working-day inspection appointment for records in use or storage.",
+          "finding": "Act 879 of 2023 requires written responses to written requests within the applicable statutory period for nonexistent records, exemptions or lack of administrative control. This is not a separate universal acknowledgment clock; subsection (e) provides a three-working-day inspection appointment for records in use or storage. Legislative-hosted 2023 codification confirms subsection (a)(6) preserves immediate production of responsive records not in active use or storage; subsection (a)(4) allows email response.",
           "question": "Verify current consolidated subsection (a)(3), later amendments and special personnel deadlines."
         },
         "production": {
