@@ -75,10 +75,14 @@
           "question": "Verify statewide fee limits, waivers and applicability of newer statutory procedures."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-21",
+          "sources": [
+            "https://alaleg.gov/files/pdf/eopa/publications/Dos_and_Donts.pdf",
+            "https://personnel.alabama.gov/public-records-request/"
+          ],
+          "question": "Retrieve controlling opinions and current personnel regulations; distinguish employee access, municipal police discipline and 2026 amendments.",
+          "finding": "Legislative public-records guidance discusses Stone v Consolidated Publishing and Blankenship: sensitive personnel information may be withheld under a public-interest/privacy balancing analysis, rather than an automatic exemption for every personnel record. State Personnel Department accepts its request form by email."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -204,12 +208,16 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-14",
+          "checked": "2026-12-21",
           "sources": [
-            "https://law.alaska.gov/doclibrary/APRA.html"
+            "https://law.alaska.gov/doclibrary/APRA.html",
+            "https://www.law.alaska.gov/doclibrary/APRA.html",
+            "https://doa.alaska.gov/dop/EPIC/employeeRecordsUnit/",
+            "https://doa.alaska.gov/dop/fileadmin/Human_Resource_Services/pdf/ConfidentialityAcknowledgment.pdf",
+            "https://codes.findlaw.com/ak/title-39-public-officers-and-employees/ak-st-sect-39-25-080/"
           ],
-          "finding": "Department of Law guidance identifies AS 39.25.080(a) as protecting most state employee personnel records, with specified public information including name, title, employment dates and compensation.",
-          "question": "Check current statutory text, municipal personnel rules and police disciplinary disclosure case law."
+          "finding": "Department of Law guidance identifies AS 39.25.080(a) as protecting most state employee personnel records, with specified public information including name, title, employment dates and compensation. AS 39.25.080 generally protects state personnel files but enumerates public employment data; subsection (c) provides state employees access to their own files and authorization of others. State HR offers requests for disciplinary actions and evaluations subject to access conditions.",
+          "question": "Confirm current legislative text and 2026 amendments; distinguish municipal officers, former employees and police certification files."
         },
         "investigations": {
           "status": "partial_primary_review",
