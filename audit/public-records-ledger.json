@@ -6370,10 +6370,13 @@
           "question": "Reconcile body-camera redaction charges, customized service charges and deposits."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-21",
+          "sources": [
+            "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56&full=true"
+          ],
+          "finding": "RCW 42.56.250(1)(d) protects enumerated employee and dependent contact and identifying data. Subsection (1)(f) protects active employment discrimination or harassment investigations in full and requires specified identity redactions and voice alteration after outcome notification, subject to statutory exceptions and consent. This is not a blanket exemption for all police misconduct records.",
+          "question": "Reconcile RCW 42.56.230, police disciplinary case law, employee access rights, subsection (1)(f)(ii), and replacement text effective June 1, 2028."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -6514,11 +6517,11 @@
         },
         "personnel": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-17",
+          "checked": "2026-12-21",
           "sources": [
             "https://code.wvlegislature.gov/29B-1-4/"
           ],
-          "finding": "§29B-1-4(a)(2) protects personal information where disclosure unreasonably invades privacy, subject to a clear-and-convincing public-interest showing; preserves access to one's own personal file. Subsection (a)(21) separately protects enumerated officer and family personal information.",
+          "finding": "§29B-1-4(a)(2) protects personal information where disclosure unreasonably invades privacy, subject to a clear-and-convincing public-interest showing; preserves access to one's own personal file. Subsection (a)(21) separately protects enumerated officer and family personal information. Rechecked subsection (a)(2): the personal-file exemption expressly preserves the subject's inspection and copying rights; do not equate public access with subject access.",
           "question": "Reconcile disciplinary records, judicial balancing tests, and any 2026 session laws."
         },
         "investigations": {
