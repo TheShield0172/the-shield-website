@@ -5544,10 +5544,14 @@
           "question": "Verify current administrative rate rules."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://sdlegislature.gov/api/Statutes/1-27-1.5.html",
+            "https://sdlegislature.gov/statutes/1-27-1.5"
+          ],
+          "finding": "SDCL 1-27-1.5(7) excludes personnel information except salary and routine directory information; current and former public employee contracts and related compensation documents are outside this exemption. Subsection (15) separately exempts applications except those of persons hired into executive or policymaking positions.",
+          "question": "Compare 2026 session law chapter 12 with prior text; verify officer disciplinary decisions, certification records and employee-specific access."
         },
         "investigations": {
           "status": "pending_reconciliation",
@@ -5669,10 +5673,16 @@
           "question": "Verify current schedule, labor threshold and waiver rules."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-20",
+          "sources": [
+            "https://www.mtas.tennessee.edu/reference/police-personnel-records",
+            "https://www.tn.gov/safety/publicsafety/openrecords",
+            "https://www.tn.gov/content/dam/tn/tbi/documents/_10-7-504_Confidentiality_Of_TBI_Records.pdf",
+            "https://law.justia.com/codes/tennessee/title-10/chapter-7/part-5/section-10-7-504/"
+          ],
+          "finding": "Official agency instructions and UT MTAS guidance reviewed August 13, 2026 confirm generally accessible officer personnel records subject to §§10-7-504(f),(g) redactions and §10-7-503(c) officer notification within three days of inspection or copying. MTAS describes written justification within two days for chief's withholding decision under (g).",
+          "question": "Obtain official current statutory text and reconcile July 1, 2026 changes to subsection (f), later session laws, employee-specific access and disciplinary case law."
         },
         "investigations": {
           "status": "pending_reconciliation",
