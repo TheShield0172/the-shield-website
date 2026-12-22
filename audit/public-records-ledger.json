@@ -585,13 +585,14 @@
           "question": "Verify statewide statutory request and assistance requirements and immediate-inspection exception."
         },
         "acknowledgment": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-30",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-21",
           "sources": [
-            "https://oag.ca.gov/system/files/media/pra-guidelines.pdf"
+            "https://oag.ca.gov/system/files/media/pra-guidelines.pdf",
+            "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1821"
           ],
-          "finding": "DOJ guidance: disclosure determination within 10 days; qualifying extension up to 14 additional days.",
-          "question": "Reconcile current Government Code 7922.535 and special deadlines."
+          "finding": "DOJ guidance: disclosure determination within 10 days; qualifying extension up to 14 additional days. AB1821, chapter 899, signed September 30 2026, changes both periods to business days (10 plus up to 14); ordinary effective date expected January 1 2027, not a production deadline.",
+          "question": "Confirm effective date and transition for pending requests; update calculator with date-sensitive business-day logic."
         },
         "production": {
           "status": "partial_primary_review",
@@ -714,13 +715,14 @@
         },
         "production": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-15",
+          "checked": "2026-12-21",
           "sources": [
             "https://cdor.colorado.gov/cora",
             "https://coag.gov/media-center/colorado-open-records-act-cora/",
-            "https://www.leg.colorado.gov/bills/SB26-107"
+            "https://www.leg.colorado.gov/bills/SB26-107",
+            "https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-open-records-act-cora"
           ],
-          "finding": "Ordinary CORA availability period is three working days, with up to seven additional working days for qualifying circumstances; agency-specific receipt and payment policies differ. Legislative bill SB26-107 proposed changing 3/7 working-day periods to 5/10 but was indefinitely postponed March 5, 2026; do not treat this proposal as enacted.",
+          "finding": "Ordinary CORA availability period is three working days, with up to seven additional working days for qualifying circumstances; agency-specific receipt and payment policies differ. Legislative bill SB26-107 proposed changing 3/7 working-day periods to 5/10 but was indefinitely postponed March 5, 2026; do not treat this proposal as enacted. Legislative legal services confirms inspection availability, not mere acknowledgment, and additional seven-day extension.",
           "question": "SB26-107 failed; verify other enacted 2026 amendments and separate CCJRA deadlines."
         },
         "fees_waivers": {
