@@ -2112,10 +2112,14 @@
           "question": "Check 2026 text and special record categories."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0019_section/045_002_0019_k/",
+            "https://www.ag.ks.gov/divisions/administration/open-government/kora-faq"
+          ],
+          "question": "Reconcile 2026 enacted session laws and state-agency-specific fee limits; verify HB 2599, HB 2822 and SB 70 final dispositions and special recording charges.",
+          "finding": "KSA 45-219 permits written copy requests and advance payment. AG guidance describes actual-cost limits, discretionary charging, no mandatory poverty waiver, staff/redaction costs and refund of excess deposits. Executive-branch fee disputes may be appealed to secretary of administration; 25 cents per page or less is deemed reasonable for such copies. Other disputes may be referred to AG or county/district attorney."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -2243,10 +2247,14 @@
           "question": "Reconcile computation of days with KRS 61.880 and current AG decisions; verify special agency exceptions and subsequent amendments."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=23061",
+            "https://www.ag.ky.gov/Press%20Release%20Attachments/2025%20Open%20Records%20Open%20Meetings%20Guide.pdf"
+          ],
+          "question": "Verify current 2026 session amendments, fee waiver authority, special police recording charges and statutory exceptions.",
+          "finding": "KRS 61.874 and AG guide: ordinary noncommercial reproduction charges limited to actual media/mechanical costs, excluding staff; prepayment and postage permitted. Nonstandard tailored formats and commercial requests have distinct cost rules. Ten cents per paper page is generally reasonable, not universal statutory cap. AG cites Courier Journal, 601 S.W.3d 501, on prohibited pass-through of redaction copying costs."
         },
         "personnel": {
           "status": "partial_primary_verified",
