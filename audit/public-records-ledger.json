@@ -1815,10 +1815,15 @@
           "question": "Reconcile current statute and special recording deadlines."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://www.in.gov/pac/files/pac-handbook.pdf",
+            "https://www.in.gov/sos/elections/files/2023-Election-Administrators-Manual.pdf",
+            "https://codes.findlaw.com/in/title-5-state-and-local-administration/in-code-sect-5-14-3-8/"
+          ],
+          "finding": "Official PAC handbook confirms inspection and disclosure-review charges generally prohibited; local standard copying ceiling is greater of actual copying cost or 10 cents monochrome/25 cents color; certification ceiling $5. 2023 official election manual confirms email copies generally free subject to exceptions. 2026 secondary compilation includes school search and electronic delivery exceptions.",
+          "question": "Retrieve current official IC 5-14-3-8 and reconcile 2026 amendments, school exceptions, law enforcement recording fees and waiver authority."
         },
         "personnel": {
           "status": "partial_primary_review",
@@ -1957,14 +1962,16 @@
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-16",
+          "checked": "2026-12-22",
           "sources": [
             "https://www.legis.iowa.gov/docs/publications/FTNO/1543201.pdf",
             "https://www.legis.iowa.gov/docs/code/2026/22.html",
-            "https://ipib.iowa.gov/public-records/chapter-22-frequently-asked-questions-0"
+            "https://ipib.iowa.gov/public-records/chapter-22-frequently-asked-questions-0",
+            "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1106.pdf",
+            "https://ipib.iowa.gov/public-records/chapter-22-examination-public-records-open-records"
           ],
-          "finding": "Section 22.3 requires reasonable efforts to avoid charges other than copying for requests taking under 30 minutes; fees must reflect direct reasonable costs, not ordinary overhead. Legal costs should be limited to confidential review/redaction.",
-          "question": "Reconcile 2026 session changes and special fee schedules; verify discretionary waivers."
+          "finding": "Section 22.3 requires reasonable efforts to avoid charges other than copying for requests taking under 30 minutes; fees must reflect direct reasonable costs, not ordinary overhead. Legal costs should be limited to confidential review/redaction. Chapter 1106 removes express language conditioning fulfillment on advance payment while retaining reasonable expense liability and copying payment language; do not infer blanket prohibition on advance fees without reconciling the current consolidated text and agency interpretation.",
+          "question": "Confirm effective date, current advance-payment authority, any overlapping 2026 acts, special fee schedules and discretionary waivers."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -2020,10 +2027,14 @@
           "finding": "Section 23.7 complaint deadline is 60 days from violation or reasonable discovery; board cannot waive deadline."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1106.pdf",
+            "https://ipib.iowa.gov/public-records/chapter-22-examination-public-records-open-records"
+          ],
+          "finding": "HF2490, 2026 Acts ch 1106, approved May 15, 2026: revises §22.3, expands separation disclosures in §22.7(11)(a), adds §22.8A judicial injunction for vexatious requesters; volume alone insufficient. Court requires clear and convincing evidence and inadequate lesser measures.",
+          "question": "Confirm effective date and any other 2026 enactments; reconcile injunction procedure and personnel exceptions."
         }
       }
     },
