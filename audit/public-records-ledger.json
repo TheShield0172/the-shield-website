@@ -2384,12 +2384,14 @@
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-19",
+          "checked": "2026-12-22",
           "sources": [
-            "https://www.legis.la.gov/legis/Law.aspx?d=99691&p=y"
+            "https://www.legis.la.gov/legis/Law.aspx?d=99691&p=y",
+            "https://app.lla.state.la.us/llala.nsf/0/4D72AEB4E242083886257A840077B3E7",
+            "https://app.lla.state.la.us/llala.nsf/7C469838E7BC1C5186257AC2004F6279/%24FILE/Public%20Records%20Law%20FAQ.pdf"
           ],
-          "finding": "RS 44:32 permits reasonable copying and electronic transmission fees, requires a publicly accessible fee schedule when fees are charged, allows advance payment and discretionary reduced or free copies for indigent Louisiana citizens.",
-          "question": "Reconcile state-agency fee rules, inspection/overtime costs, special custodians and 2026 session laws."
+          "finding": "RS 44:32 permits reasonable copying and electronic transmission fees, requires a publicly accessible fee schedule when fees are charged, allows advance payment and discretionary reduced or free copies for indigent Louisiana citizens. August 2026 Legislative Auditor guidance confirms state agencies use the uniform schedule, local fees must be reasonable, and state custodians may reduce fees for public-purpose use. Ordinary inspection is free; after-hours exceptions require reconciliation.",
+          "question": "Check controlling administrative schedule text, after-hours compensation, special police fees and 2026 session laws."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -2522,13 +2524,15 @@
           "finding": "Reasonable time; nonbinding good-faith estimate and effort to meet it."
         },
         "fees_waivers": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
           "sources": [
-            "https://legislature.maine.gov/statutes/1/title1sec408-A.html"
+            "https://legislature.maine.gov/statutes/1/title1sec408-A.html",
+            "https://www.legislature.maine.gov/statutes/1/title1sec408-A.html",
+            "https://www.maine.gov/foaa/faq/index.shtml"
           ],
-          "question": "Reconcile special-record exceptions and 2026 session laws before final certification.",
-          "finding": "Standard paper copies capped at 10 cents/page; no electronic per-page fee; first two staff hours free, then up to $25/hour; discretionary indigency/public-interest waiver."
+          "question": "Verify all subsection 10 advance-payment triggers, waiver criteria, special police-record exceptions and 2026 session laws.",
+          "finding": "Standard paper copies capped at 10 cents/page; no electronic per-page fee; first two staff hours free, then up to $25/hour; discretionary indigency/public-interest waiver. Section 408-A(8)-(10) permits actual conversion, storage-device and mailing costs; payment before delivery may be required. Time and cost estimates are required; notify before proceeding if estimate exceeds $50; above $100 advance-payment provisions apply."
         },
         "personnel": {
           "status": "partial_primary_verified",
