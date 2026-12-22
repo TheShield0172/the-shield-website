@@ -1103,12 +1103,13 @@
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-22",
           "sources": [
-            "https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0100-0199%2F0119%2FSections%2F0119.07.html"
+            "https://wwwo.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0100-0199%2F0119%2FSections%2F0119.07.html",
+            "https://flsenate.gov/Laws/Statutes/2026/119.07"
           ],
-          "finding": "Section 119.07(1)(c) requires prompt acknowledgment and good-faith response, not a fixed number of days.",
-          "question": "Check special statutory deadlines for particular records."
+          "finding": "2026 §119.07(1)(c) requires prompt acknowledgment and good-faith response, including reasonable efforts to locate records; no numeric acknowledgment deadline in this subsection.",
+          "question": "Reconcile 2026 session-law changes and special statutory deadlines."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -1397,10 +1398,15 @@
           "finding": "OIP guidance distinguishes ordinary full disclosure within ten business days from notice-based production within five business days after notice or required prepayment; incremental releases generally follow twenty-business-day intervals."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://ags.hawaii.gov/oip/files/2026/04/HAR-2-71-REM.pdf",
+            "https://ags.hawaii.gov/oip/rules/quick-guide-to-oips-administrative-rules/",
+            "https://ags.hawaii.gov/oip/news-from-oip-oip-to-hold-public-hearing-on-proposed-new-administrative-rules/"
+          ],
+          "finding": "HAR 2-71-31 provides $2.50 per 15 minutes of search and $5 per 15 minutes of review/segregation, with first $30 exempt; OIP guide identifies alternative $60 public-interest waiver. October 22, 2026 OIP notice proposes replacement chapters 3-200 and 3-201; adoption not established.",
+          "question": "Confirm final adoption and effective dates of replacement rules; reconcile statutory actual-cost exceptions and inconsistent $90 figure in 2025 manual."
         },
         "personnel": {
           "status": "partial_primary_verified",
