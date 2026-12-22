@@ -1527,10 +1527,14 @@
           "question": "Reconcile AG July 2026 manual describing 35 working days with statutory wording of 35 days."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://legislature.idaho.gov/statutesrules/idstat/Title74/T74CH1/SECT74-102/",
+            "https://www.ag.idaho.gov/office-resources/public-records/"
+          ],
+          "question": "Reconcile resident employee treatment, redaction exceptions and 2026 session laws.",
+          "finding": "§74-102(10)-(12): residents generally receive two labor hours and 100 paper pages free; separate nonresident schedules permitted, subject to actual-cost limits. Resident waiver requires significant public understanding, nonpersonal primary interest and insufficient resources. Itemization and refund of excess advance payment required."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -1663,10 +1667,14 @@
           "question": "Reconcile sections 3.1, 3.2 and 3.6."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://my.ilga.gov/legislation/ilcs/fulltext?DocName=000501400K6",
+            "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=85&ChapterID=2"
+          ],
+          "question": "Reconcile special police-record fees, voluminous exceptions and subsequent public acts.",
+          "finding": "5 ILCS 140/6: ordinary black-and-white letter/legal copies first 50 free then maximum $0.15/page; certification maximum $1. Ordinary noncommercial nonvoluminous electronic requests exclude search/review labor. Public-interest reduction or waiver depends on stated dissemination purpose; commercial and voluminous requests have distinct fee rules."
         },
         "personnel": {
           "status": "partial_primary_verified",
