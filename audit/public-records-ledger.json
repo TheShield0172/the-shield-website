@@ -852,10 +852,14 @@
           "question": "Check commission promptness decisions and copying rules."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://cga.ct.gov/Current/pub/chap_014.htm",
+            "https://www.cga.ct.gov/2026/rpt/pdf/2026-R-0117.pdf"
+          ],
+          "question": "Reconcile special police record fee statutes, indigence standards and any amendments after October 13 2026.",
+          "finding": "CGS 1-212: ordinary copy caps differ by agency ($0.25 state, $0.50 others per page); prepayment may be required at $10 estimated cost. Digital charges are restricted; internal search/retrieval excluded. Mandatory waiver grounds include indigence, exempt records, agency determination of general welfare benefit, qualifying local elected officials and public defenders. October 13 2026 legislative report corroborates."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -984,10 +988,13 @@
           "question": "Check special email provisions and enforcement of estimates."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
+          "sources": [
+            "https://delcode.delaware.gov/title29/c100/index.html"
+          ],
+          "question": "Verify first-hour administrative exemption, legal review restrictions, electronic copying and special police fee statutes; reconcile 2026 session amendments.",
+          "finding": "29 Del C 10003(m): default standard black-and-white paper copies first 20 pages free, then $0.10 per sheet or $0.20 double-sided; administrative charges require itemized advance estimate and lowest capable employee pay rate in quarter-hour increments. Agency policy may waive administrative fees equally for a class. County/municipal codes or other Delaware statutes can override default schedule."
         },
         "personnel": {
           "status": "partial_primary_verified",
