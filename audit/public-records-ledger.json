@@ -2658,13 +2658,15 @@
           "finding": "Ordinary grant/denial and approved production outer limit is 30 days; section 4-356 applications have a 50-day decision rule. Consent may extend limits up to 30 days; statutory dispute resolution tolls limits."
         },
         "fees_waivers": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
           "sources": [
-            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&section=4-206"
+            "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&section=4-206",
+            "https://oag.maryland.gov/resources-info/Documents/pdfs/PIA%20Manual/Appendix_I.pdf",
+            "https://govt.westlaw.com/mdc/Document/NCF54CB518E4111E9A0DDE3FA1FED11A6"
           ],
-          "question": "Check special statutory fees.",
-          "finding": "First two hours of search and preparation free; actual costs for standard format, reasonable fees for customized format; discretionary waiver on request for affidavit-supported indigency or public interest."
+          "question": "Verify police-specific fees and any post-session amendments.",
+          "finding": "First two hours of search and preparation free; actual costs for standard format, reasonable fees for customized format; discretionary waiver on request for affidavit-supported indigency or public interest. October 2026 AG manual corroborates first two free hours; staff and attorney costs prorated to actual salary and time; separate statutory fees control; local school systems must notify applicants of Board fee challenge rights."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -2795,13 +2797,16 @@
           "question": "Check extension exceptions and special records."
         },
         "fees_waivers": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-22",
           "sources": [
-            "https://malegislature.gov/Laws/GeneralLaws/Parti/Titlex/Chapter66/Section10"
+            "https://malegislature.gov/Laws/GeneralLaws/Parti/Titlex/Chapter66/Section10",
+            "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleX/Chapter66/Section10",
+            "https://www.mass.gov/doc/a-guide-to-massachusetts-public-law/download",
+            "https://www.mass.gov/doc/950-cmr-32-public-records-access/download"
           ],
-          "finding": "Standard black-and-white copies capped at five cents per page; state agency first four labor hours free; municipal first two free where population exceeds 20,000; discretionary public-interest or hardship waiver.",
-          "question": "Check special fee statutes and approved exceptions."
+          "finding": "Standard black-and-white copies capped at five cents per page; state agency first four labor hours free; municipal first two free where population exceeds 20,000; discretionary public-interest or hardship waiver. State agency labor generally capped at $25/hour at lowest qualified employee rate; segregation/redaction fees require legal mandate or Supervisor approval. Official guidance says fees cannot be charged absent timely ten-business-day response; electronic copies have no per-page copying charge.",
+          "question": "Verify municipal population exceptions, approved higher rates, special police fees and subsequent amendments."
         },
         "personnel": {
           "status": "partial_primary_verified",
