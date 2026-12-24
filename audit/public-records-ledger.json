@@ -3956,13 +3956,14 @@
           "question": "Verify agency-specific submission rules and case law on reasonable description."
         },
         "acknowledgment": {
-          "status": "primary_reviewed",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
-            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm",
+            "https://gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
           ],
-          "finding": "Five business days to produce, deny or provide written delay explanation and reasonable decision estimate.",
-          "question": "Check special agency statutes."
+          "finding": "RSA 91-A:4 IV requires immediate access when available; otherwise within five business days provide records, deny, or give written reasonable time estimate, reason for delay and itemized cost estimate if applicable.",
+          "question": "Check special agency statutes and remedies for unreasonable delay."
         },
         "production": {
           "status": "primary_reviewed",
@@ -3974,13 +3975,14 @@
           "question": "Check judicial standards for reasonable delay."
         },
         "fees_waivers": {
-          "status": "primary_reviewed",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
-            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
+            "https://www.gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm",
+            "https://gc.nh.gov/rsa/html/VI/91-A/91-A-4.htm"
           ],
-          "finding": "Actual copying costs; electronic communication charges up to $1 above first 250, with statutory waiver provisions.",
-          "question": "Reconcile media exception and effective dates."
+          "finding": "RSA 91-A:4 VIII-IX, amended effective August 31, 2026: electronic communication fees capped at $1 each beyond first 250; attachments and same-subject email threads count as one, chat threads grouped in 50-message increments; requests to same body within 30 days aggregated. Statute provides indigence and public-interest waiver rules, with media language requiring interpretation. Actual copying costs and separately established statutory fees remain relevant.",
+          "question": "Reconcile media exception wording, fee-review forum availability and special police-record fees."
         },
         "personnel": {
           "status": "partial_primary_review",
@@ -4081,14 +4083,15 @@
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-06",
+          "checked": "2026-12-24",
           "sources": [
             "https://www.nj.gov/grc/laws/act/",
             "https://www.nj.gov/grc/public/faqs/",
-            "https://www.nj.gov/grc/decisions/pdf/2026-321.pdf"
+            "https://www.nj.gov/grc/decisions/pdf/2026-321.pdf",
+            "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/45122/45146"
           ],
-          "finding": "Written adopted form or equivalent letter/email containing required information; commercial-purpose certification required. Oral requests do not qualify.",
-          "question": "Check litigation certifications and agency portal rules."
+          "finding": "47:1A-5(g)-(h): written requests delivered by hand, mail or electronic means to appropriate custodian; one agency per submission; clock starts on custodian receipt; substantially identical pending requests to multiple custodians in same agency may be denied.",
+          "question": "Check anonymous request limitations and special law-enforcement access procedures."
         },
         "acknowledgment": {
           "status": "partial_primary_review",
@@ -4101,14 +4104,15 @@
           "question": "Reconcile emergency and immediate-access exceptions."
         },
         "production": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-29",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
             "https://www.nj.gov/grc/laws/act/index.html",
-            "https://www.nj.gov/grc/public/faqs/"
+            "https://www.nj.gov/grc/public/faqs/",
+            "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/45122/45146"
           ],
-          "finding": "Section 5(i) permits reasonable extensions with timely notice; archived records generally due within 21 business days of notice.",
-          "question": "Check interactions with special criminal records and emergency exceptions."
+          "finding": "47:1A-5(i) as amended in 2024: generally grant or deny within seven business days for available records; 14 for commercial requests or Daniel's Law review with notice within seven; qualifying small fire districts receive seven additional business days. Reasonable extensions require notice within seven business days.",
+          "question": "Reconcile immediate-access categories, archived records, emergency rules and subsequent amendments."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
