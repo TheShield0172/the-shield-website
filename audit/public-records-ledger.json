@@ -4243,24 +4243,26 @@
           "question": "Reconcile current section 14-2-8 and electronic submission rules."
         },
         "acknowledgment": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-30",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
             "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
-            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf",
+            "https://www.sos.nm.gov/legislation-and-lobbying/legal-resources/public-records-request/"
           ],
-          "finding": "Written explanation required if inspection not allowed within three business days.",
-          "question": "Check special record timelines."
+          "finding": "Written explanation required if inspection not allowed within three business days. | Secretary of State guidance requires written timing explanation when inspection is not permitted within three business days.",
+          "question": "Check special record timelines. | Confirm current codified §14-2-8 and exceptions for excessively burdensome requests."
         },
         "production": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-30",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
             "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
-            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf",
+            "https://www.sos.nm.gov/legislation-and-lobbying/legal-resources/public-records-request/"
           ],
-          "finding": "Inspection promptly, ordinarily within 15 calendar days; broad or excessively burdensome requests may require additional time.",
-          "question": "Reconcile section 14-2-10 extension notice and special exemptions."
+          "finding": "Inspection promptly, ordinarily within 15 calendar days; broad or excessively burdensome requests may require additional time. | Official guidance states inspection immediately or as practicable, ordinarily no later than 15 calendar days from receipt.",
+          "question": "Reconcile section 14-2-10 extension notice and special exemptions. | Verify statutory extension under §14-2-10 and current amendments."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -4295,14 +4297,15 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-30",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
             "https://www.nmag.gov/get-help/inspection-of-public-records-act/",
-            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf"
+            "https://nmag.gov/wp-content/uploads/NMDOJ-IPRA-Guide-Ninth-Edition-25.03.21.pdf",
+            "https://www.sos.nm.gov/legislation-and-lobbying/legal-resources/public-records-request/"
           ],
-          "finding": "Written reasons for denial ordinarily due within 15 calendar days.",
-          "question": "Verify required signatories and special denial rules."
+          "finding": "Written reasons for denial ordinarily due within 15 calendar days. | Official guidance requires written reasons for denial delivered or mailed within 15 calendar days of receipt.",
+          "question": "Verify required signatories and special denial rules. | Verify statutory signature and responsible-person identification requirements and remedies."
         },
         "appeals": {
           "status": "partial_primary_review",
@@ -4426,22 +4429,24 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
-            "https://www.nysenate.gov/legislation/laws/PBO/89"
+            "https://www.nysenate.gov/legislation/laws/PBO/89",
+            "https://opengovernment.ny.gov/freedom-information-law"
           ],
-          "question": "Check implementing regulations for initial denial notice.",
-          "finding": "Failure to comply with subsection 3 constitutes denial; ordinary appeal denial requires written reasons."
+          "question": "Check implementing regulations for initial denial notice. | Reconcile special trade-secret procedures and agency-specific regulations.",
+          "finding": "Failure to comply with subsection 3 constitutes denial; ordinary appeal denial requires written reasons. | Written denial must state reasons and identify appeal officer; missed statutory response deadlines constitute constructive denial."
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "sources": [
-            "https://www.nysenate.gov/legislation/laws/PBO/89"
+            "https://www.nysenate.gov/legislation/laws/PBO/89",
+            "https://opengovernment.ny.gov/freedom-information-law"
           ],
-          "question": "Verify Article 78 general filing period and subsection 5 judicial deadlines for requester versus submitter.",
-          "finding": "Ordinary written administrative appeal within 30 days; agency has ten business days to explain further denial or provide access; Article 78 review available. | Special subsection 5 procedure provides seven business days from written notice to appeal and ten business days for determination; distinguish from ordinary 30-day administrative appeal."
+          "question": "Verify Article 78 general filing period and subsection 5 judicial deadlines for requester versus submitter. | Verify Article 78 accrual and exhaustion exceptions; distinguish special §89(5) proceedings.",
+          "finding": "Ordinary written administrative appeal within 30 days; agency has ten business days to explain further denial or provide access; Article 78 review available. | Special subsection 5 procedure provides seven business days from written notice to appeal and ten business days for determination; distinguish from ordinary 30-day administrative appeal. | General FOIL denial: written administrative appeal within 30 calendar days; agency must grant access or explain continued denial within 10 business days. Article 78 review follows adverse appeal determination. Section 89(5) has separate procedures."
         },
         "filing_limits": {
           "status": "partial_primary_verified",
