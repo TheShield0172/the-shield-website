@@ -3458,16 +3458,22 @@
           "question": "Check officer-specific statutes, 2026 amendments and whether employee access is independently mandated."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-23",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.100"
+          ],
+          "question": "Reconcile section 610.150, expungement and special confidentiality statutes; check subsequent amendments.",
+          "finding": "Section 610.100 generally opens incident and arrest reports but closes investigative reports until inactive, subject to statutory exceptions and mandatory safety/investigation redactions. An uncharged arrest report generally closes after 30 days, subject to disposition access and section 610.120. Subsections 4–6 provide special access and court remedies."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-23",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.100"
+          ],
+          "question": "Verify section 320.083 exception, special confidentiality statutes and subsequent amendments.",
+          "finding": "Mobile video includes worn and vehicle cameras. Recordings generally remain closed until investigation inactive; nonpublic-location recordings may remain closed, with written-request access for specified subjects and representatives. Subsections 4–5 provide special access and judicial balancing; subsection 8 requires notice and at least ten days to seek injunction before covered disclosure of nonpublic-location recordings."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -3488,10 +3494,13 @@
           "question": "Verify filing limits, complaint procedures and special law enforcement remedies."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-23",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.027"
+          ],
+          "question": "Reconcile case law on scope of subsection (5) and limitations for separate section 610.100 remedies.",
+          "finding": "Section 610.027(5) states enforcement suit must be brought within one year of ascertainable violation and no later than two years after violation."
         },
         "amendments": {
           "status": "partial_primary_verified",
@@ -3542,21 +3551,23 @@
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-12",
+          "checked": "2026-12-23",
           "sources": [
-            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html",
+            "https://opir.mt.gov/OPIR/"
           ],
-          "finding": "MCA 2-6-1006(1),(3)(d)-(e) requires accessible request channels and nonlocal agency designated contacts; by November 1, 2026 nonlocal agencies must publish request processes and specified request/response information, subject to exceptions.",
-          "question": "Check actual agency implementation, privacy redaction and local procedures."
+          "finding": "MCA 2-6-1006(1),(3)(d)-(e) requires accessible request channels and nonlocal agency designated contacts; by November 1, 2026 nonlocal agencies must publish request processes and specified request/response information, subject to exceptions. OPIR routes supported executive agencies through its portal; other agencies must be contacted directly. Personal/property requests go directly to the maintaining agency.",
+          "question": "Verify local procedures and agency implementation."
         },
         "acknowledgment": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-23",
           "sources": [
-            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
+            "https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html",
+            "https://mca.legmt.gov/bills/2025/mca/title_0020/chapter_0060/part_0100/section_0060/0020-0060-0100-0060.html"
           ],
-          "finding": "Nonlocal agencies have five business days from designated contact receipt; local governments instead must respond timely.",
-          "question": "Check exceptions and effective dates."
+          "finding": "Effective July 1, 2026, nonlocal agencies acknowledge within five business days of receipt by designated contact; local governments instead provide timely access or an estimate under subsection (2).",
+          "question": "Check special record-specific overrides and subsequent enacted amendments."
         },
         "production": {
           "status": "partial_primary_verified",
