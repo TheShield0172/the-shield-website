@@ -3696,22 +3696,22 @@
           "question": "Check special statutory exceptions."
         },
         "production": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
             "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712"
           ],
-          "finding": "Extension must identify earliest practicable completion date; requester has ten business days to respond to estimate.",
-          "question": "Check remedies for unreasonable extensions."
+          "finding": "§84-712(4): within four business days of actual receipt of written request, provide estimate and records, denial, or justified delay with earliest practicable fulfillment date and opportunity to narrow. Requester has ten business days to respond to estimate or custodian stops processing.",
+          "question": "Check remedies for unreasonable extensions and special statutory exceptions."
         },
         "fees_waivers": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-28",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-24",
           "sources": [
             "https://nebraskalegislature.gov/laws/statutes.php?statute=84-712"
           ],
-          "finding": "Residents receive eight cumulative labor hours free; nonresidents may incur labor and legal review costs. Deposit permitted above $50; discretionary public-interest waiver.",
-          "question": "Check special fee statutes and 2024 amendment application."
+          "finding": "§84-712(3)(c)-(h): residents receive eight cumulative hours of employee search, identification, physical redaction or copying without labor charge; legal-basis review cannot be charged to residents. Nonresidents may be charged proportional labor and attorney review. No charge for blank or fully redacted pages under (c). Deposit permitted for estimates over $50; discretionary public-interest reduction or waiver. News media qualify as residents under (5).",
+          "question": "Check special fee statutes and application to contractors."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -3828,21 +3828,23 @@
         },
         "production": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-05",
+          "checked": "2026-12-24",
           "sources": [
-            "https://www.leg.state.nv.us/nrs/NRS-239.html"
+            "https://www.leg.state.nv.us/nrs/NRS-239.html",
+            "https://www.leg.state.nv.us/nrs/nrs-239.html"
           ],
-          "finding": "If unavailable within five business days, written notice must specify earliest reasonably expected availability; missed estimate requires explanation and revised date.",
-          "question": "Check special record exceptions."
+          "finding": "NRS 239.0107(1)(c) requires written earliest reasonably expected availability date and time if not available by fifth business day; missed estimate requires written reason and revised date and time. Five days is not an unconditional production deadline.",
+          "question": "Check subsection 2 and special record exceptions."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-05",
+          "checked": "2026-12-24",
           "sources": [
-            "https://www.leg.state.nv.us/nrs/NRS-239.html"
+            "https://www.leg.state.nv.us/nrs/NRS-239.html",
+            "https://www.leg.state.nv.us/nrs/nrs-239.html"
           ],
-          "finding": "NRS 239.052 generally caps copy fee at actual cost unless specific law sets fee; waiver discretionary under written posted policy.",
-          "question": "Reconcile extraordinary charges and 2025 proposed fee amendments."
+          "finding": "NRS 239.052 caps ordinary copy charges at actual cost unless a specific statute or regulation mandates a fee; no fee where law requires free copies. Discretionary waiver requires adopted written policy and conspicuously posted terms.",
+          "question": "Reconcile extraordinary charges, special police fees and 2025 amendments."
         },
         "personnel": {
           "status": "partial_primary_verified",
