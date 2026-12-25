@@ -6180,12 +6180,12 @@
         },
         "production": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-25",
           "sources": [
             "https://legislature.vermont.gov/statutes/section/01/005/00318"
           ],
-          "finding": "Ordinarily produce within three business days; active-use/storage certification sets availability within one calendar week; unusual circumstances allow written extension to at most ten business days from receipt.",
-          "question": "Check special record-specific deadlines and negotiated arrangements."
+          "finding": "Ordinary production or copy is due promptly, at most three business days; active use/storage requires written certification and availability within one calendar week. Unusual circumstances permit written extension to no more than ten business days from receipt.",
+          "question": "Check specialized record statutes and payment-related timing."
         },
         "fees_waivers": {
           "status": "pending_reconciliation",
@@ -6216,22 +6216,22 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-25",
           "sources": [
             "https://legislature.vermont.gov/statutes/section/01/005/00318"
           ],
-          "finding": "Written certification identifies withheld records, statutory grounds, supporting facts, responsible officials and agency-head appeal rights; missed deadlines constitute denial.",
-          "question": "Check special exemptions and segregation requirements."
+          "finding": "Written denial identifies withheld records, statutory basis, supporting facts, responsible officials and agency-head appeal rights; missed statutory deadlines constitute denial.",
+          "question": "Check special confidentiality procedures."
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-17",
+          "checked": "2026-12-25",
           "sources": [
             "https://legislature.vermont.gov/statutes/section/01/005/00318",
             "https://legislature.vermont.gov/statutes/section/01/005/00319"
           ],
-          "finding": "Agency head must decide appeal in writing within five business days; judicial enforcement lies in Civil Division of Superior Court in specified venues, with de novo review and agency burden of proof. Legislative compilation includes 2026 session.",
-          "question": "Verify exhaustion, judicial filing limits and applicable court rules."
+          "finding": "Agency head must issue written appeal determination within five business days; upheld denial must state basis, facts and judicial review rights.",
+          "question": "Check judicial filing limits and exhaustion exceptions under section 319."
         },
         "filing_limits": {
           "status": "partial_primary_review",
@@ -6318,12 +6318,12 @@
         },
         "production": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-25",
           "sources": [
             "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
           ],
-          "finding": "Qualifying written extension permits seven additional working days, or 60 working days for §2.2-3706.1 investigative files; court extensions possible.",
-          "question": "Verify investigative-file eligibility and tolling exceptions."
+          "finding": "Five working days for production or statutory written response; qualifying extension adds seven working days, or 60 working days for criminal investigative files under section 2.2-3706.1. Extraordinary requests may require court extension; qualifying deposit notice tolls response period.",
+          "question": "Check special investigative-file eligibility and court extension practice."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -6358,12 +6358,12 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-25",
           "sources": [
             "https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3704/"
           ],
-          "finding": "Full or partial withholding requires subject description and specific statutory authority per category; nonresponse is deemed denial.",
-          "question": "Verify enforcement and segregation provisions elsewhere in chapter."
+          "finding": "Full or partial withholding must identify withheld subject matter and specific statutory authority by category; full withholding also identifies volume. No-record response must provide other custodian contact if known.",
+          "question": "Check record-specific mandatory withholding and judicial remedies."
         },
         "appeals": {
           "status": "partial_primary_review",
