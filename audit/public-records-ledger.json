@@ -5590,10 +5590,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://sdlegislature.gov/statutes/1-27-1.5"
+          ],
+          "finding": "SDCL 1-27-1.5(5) removes the investigative exemption for 911 audio or transcripts when the agency or court finds disclosure serves the public interest more than withholding.",
+          "question": "Check independent privacy exemptions, dispatch logs and relevant decisions."
         },
         "eligibility": {
           "status": "partial_primary_verified",
@@ -5651,10 +5654,13 @@
           "question": "Compare 2026 session law chapter 12 with prior text; verify officer disciplinary decisions, certification records and employee-specific access."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://sdlegislature.gov/statutes/1-27-1.5"
+          ],
+          "finding": "SDCL 1-27-1.5(5) exempts investigative, intelligence, complaint and related records; bodily-fluid alcohol/drug test records are excepted from this subdivision.",
+          "question": "Reconcile §§23-5-7 and 23-5-11, closed cases and basic incident information."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -5690,10 +5696,14 @@
           "question": "Verify subsequent judicial deadline and estimate disputes."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://sdlegislature.gov/statutes/1-27-1.5",
+            "https://sdlegislature.gov/Statutes/Session_Laws/Chapter/33814"
+          ],
+          "finding": "HB 1092 was enacted as 2026 session law chapter 12 and is reflected in the source history of current §1-27-1.5.",
+          "question": "Compare all changed clauses and check other 2026 session laws."
         }
       }
     },
@@ -5805,10 +5815,13 @@
           "question": "Reconcile 2026 amendments, special exemptions and judicial filing limits."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://comptroller.tn.gov/content/dam/cot/orc/documents/2022OORCPublicRecordsSeminarPP.pdf"
+          ],
+          "finding": "Official Comptroller guidance describes judicial petition under §10-7-505 in chancery or circuit court; government bears justification burden and willful denial may support attorney fees.",
+          "question": "Verify current statutory venue, filing limits and 2026 amendments."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
