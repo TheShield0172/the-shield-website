@@ -5160,10 +5160,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://www.openrecords.pa.gov/RTKL/About.cfm"
+          ],
+          "finding": "OOR identifies §708(b)(18) exemptions for certain 911 records; recordings or transcripts may be released at agency discretion.",
+          "question": "Verify statutory time-response log exception and public-interest determination, and distinguish police-created recordings."
         },
         "eligibility": {
           "status": "partial_primary_verified",
@@ -5227,10 +5230,14 @@
           "question": "Verify current investigations rules and exceptions against primary authority."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://www.openrecords.pa.gov/RTKL/PoliceRecordings.cfm",
+            "https://www.openrecords.pa.gov/Documents/RTKL/Act22_RequestForm.pdf"
+          ],
+          "finding": "Act 22, not RTKL, governs law-enforcement-created audio/video. Request within 60 days of recording by personal delivery or certified mail; agency generally has 30 days to decide. Appeal denial within 30 days to county Court of Common Pleas, not OOR; $125 filing fee and service requirements apply.",
+          "question": "Verify current 42 Pa.C.S. chapter 67A text, amendments, residential notice and redaction standards."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -5346,10 +5353,14 @@
           "question": "Reconcile special record deadlines and 2026 bills."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-4.htm",
+            "https://webserver.rilegislature.gov/statutes/title38/38-2/38-2-7.htm"
+          ],
+          "finding": "Ordinary paper copies capped at $0.15/page; search/retrieval capped at $15/hour, first hour free, requests to same body within 30 days aggregated. Court may waive or reduce qualifying public-interest search/retrieval fees. Untimely production waives copying and retrieval fees except while awaiting proper payment.",
+          "question": "Resolve 2026 H7305/S2389 enactment status and special fee statutes."
         },
         "personnel": {
           "status": "partial_primary_verified",
