@@ -5900,13 +5900,15 @@
           "finding": "§552.221(d),(f),(g): no universal immediate acknowledgment deadline established here; if production cannot occur within ten business days, certify in writing and set reasonable availability date and hour. No responsive information or withholding under previous determination requires written notice by tenth business day; identify previous determination."
         },
         "production": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-05",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
           "sources": [
-            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1"
+            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1",
+            "https://tcss.legis.texas.gov/Docs/GV/htm/GV.552.htm",
+            "https://www.texasattorneygeneral.gov/open-government/governmental-bodies/responding-pia-request"
           ],
-          "finding": "§552.221 requires prompt production; if unavailable within ten business days, written certification and reasonable availability date and hour required.",
-          "question": "Check special suspension and body-camera rules."
+          "finding": "Section 552.221 requires production without unreasonable delay, not a fixed ten-day delivery deadline. If unavailable within ten business days, written certification and a reasonable availability date and hour are required.",
+          "question": "Check suspension and body-camera-specific timing."
         },
         "fees_waivers": {
           "status": "partial_primary_review",
@@ -5941,13 +5943,15 @@
           "question": "Verify current body camera rules and exceptions against primary authority."
         },
         "denial": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-05",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
           "sources": [
-            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1"
+            "https://statutes.capitol.texas.gov/?artSec=552.028&chapter=GV.552&code=GV&tab=1",
+            "https://tcss.legis.texas.gov/Docs/GV/htm/GV.552.htm",
+            "https://www.texasattorneygeneral.gov/open-government/governmental-bodies/responding-pia-request"
           ],
-          "finding": "§552.221(f)-(g), as amended effective September 1 2025, requires written notice within ten business days for no responsive records or withholding under a previous determination, identifying that determination.",
-          "question": "Reconcile §552.301 and exceptions."
+          "finding": "Under §552.221(f)-(g), written notice by ten business days is required for no responsive records or reliance on a previous determination; generally §552.301 requires referral to the AG within ten business days when withholding without an applicable exception to referral.",
+          "question": "Reconcile exceptions to referral and 15-business-day submission requirements."
         },
         "appeals": {
           "status": "partial_primary_review",
@@ -6010,12 +6014,13 @@
         },
         "request": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-17",
+          "checked": "2026-12-25",
           "sources": [
-            "https://archives.utah.gov/transparency-services/government-records-access/faq/"
+            "https://archives.utah.gov/transparency-services/government-records-access/faq/",
+            "https://le.utah.gov/xcode/title63g/chapter2/C63G-2_1800010118000101.pdf"
           ],
-          "finding": "Official Archives guidance confirms written requests to the holding entity, identifying requester and records; the Open Records Portal is recommended, not described as exclusive.",
-          "question": "Current legislature HTML for §63G-2-204 returned navigation only; reconcile statutory contact fields, separate requests to each entity and effective dates using official PDF."
+          "finding": "§63G-2-204(1): written request to retaining entity with name, mailing address, daytime phone, email if available and accepted for communications, and reasonably specific description. Separate requests required for multiple entities.",
+          "question": "Check agency-specific rules and exceptions to obligation to respond."
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
@@ -6027,10 +6032,13 @@
           "question": "Verify expedited response and extraordinary circumstances in current statute."
         },
         "production": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current production rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://le.utah.gov/xcode/title63g/chapter2/C63G-2_1800010118000101.pdf"
+          ],
+          "question": "Check record-specific exceptions and 2026 amendments affecting scope.",
+          "finding": "§63G-2-204(4),(6)-(7): substantive response ordinarily within ten business days, or five for demonstrated public benefit. Extraordinary circumstances permit specified extensions with reasons and availability date; extensive editing has a 15-business-day deadline from original request; legal review allows five additional business days."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
