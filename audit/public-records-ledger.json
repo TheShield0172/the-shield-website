@@ -6811,12 +6811,13 @@
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-25",
           "sources": [
-            "https://www.wisdoj.gov/Open%20Government/PRL_guide.pdf#page=94"
+            "https://www.wisdoj.gov/Open%20Government/PRL_guide.pdf#page=94",
+            "https://www.wisdoj.gov/Pages/AboutUs/public-records.aspx"
           ],
-          "finding": "Written requests may be enforced by mandamus or application to attorney general or district attorney.",
-          "question": "Verify section 19.37 current text and filing limits."
+          "finding": "DOJ confirms mandamus for denial, partial denial, delay or unauthorized fee conditions; requester may file directly or ask county district attorney or attorney general in writing. Prosecutorial enforcement is discretionary.",
+          "question": "Verify current official §19.37 text and filing limits, including written-request prerequisite."
         },
         "filing_limits": {
           "status": "partial_primary_review",
@@ -6966,14 +6967,16 @@
           "question": "Verify current filing limits rules and exceptions against primary authority."
         },
         "amendments": {
-          "status": "partial_primary_review",
-          "checked": "2026-12-06",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
           "sources": [
             "https://www.wyoleg.gov/2026/Digest/HB0151.pdf",
-            "https://wyoleg.gov/Session/2026/SessionLanding"
+            "https://wyoleg.gov/Session/2026/SessionLanding",
+            "https://wyoleg.gov/Legislation/2026/SF0049",
+            "https://wyoleg.gov/InterimCommittee/2026/07-2026101527LSO-0080v0.4.pdf"
           ],
-          "finding": "HB0151 proposed fee limits and remedies but was not considered for introduction on February 13, 2026; do not treat its proposed provisions as law.",
-          "question": "Identify disposition of separate 26LSO-0051 revisions and reconcile all enacted 2026 changes."
+          "finding": "HB0151 was not considered for introduction February 13, 2026; separate SF0049 (26LSO-0051) failed introduction February 9 by 15–16. Its proposed three-business-day acknowledgment requirement is not enacted. October 2026 working draft 27LSO-0080 v0.4 is a proposal, not law.",
+          "question": "Check HB0131 final disposition and all other enacted 2026 changes; monitor 2027 draft."
         }
       }
     }
