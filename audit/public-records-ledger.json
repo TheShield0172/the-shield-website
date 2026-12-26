@@ -128,13 +128,15 @@
         },
         "amendments": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-14",
+          "checked": "2026-12-26",
           "sources": [
             "https://alison.legislature.state.al.us/code-of-alabama?section=36-12-43",
-            "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/SB270-enr.pdf"
+            "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/SB270-enr.pdf",
+            "https://alaleg.gov/code-of-alabama?section=36-12-47",
+            "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB272-enr.pdf"
           ],
-          "finding": "Current §36-12-43 expressly preserves existing confidentiality protections and defines time-intensive requests as requiring more than eight staff hours; Act 2024-278 is identified in the codification.",
-          "question": "Reconcile 2025–2026 session laws and exactly-eight-hour classification with standard-request definition."
+          "finding": "Current §36-12-43 expressly preserves existing confidentiality protections and defines time-intensive requests as requiring more than eight staff hours; Act 2024-278 is identified in the codification. Act 2026-592 added §36-12-47 requiring redaction of financial-transaction identifiers in requested public contract records.",
+          "question": "Verify effective date and school-list solicitation provisions of Act 2026-592, other 2025–2026 amendments, and exactly-eight-hour classification."
         }
       }
     },
@@ -251,11 +253,11 @@
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-26",
           "sources": [
             "https://www.law.alaska.gov/doclibrary/APRA.html"
           ],
-          "finding": "Administrative denial appeal to agency head by mail or hand delivery within 60 working days; untimely response can be appealed.",
+          "finding": "Administrative denial appeal to agency head by mail or hand delivery within 60 working days; untimely response can be appealed. Current Department of Law guidance confirms the appeal must identify the denial date, issuing official and records; for untimely responses identify agency, request date and records. Guidance applies to most state executive agencies, not municipalities or judicial/legislative branches.",
           "question": "Verify judicial review route and current regulatory text."
         },
         "filing_limits": {
