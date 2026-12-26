@@ -6534,18 +6534,23 @@
         },
         "filing_limits": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-05",
+          "checked": "2026-12-25",
           "sources": [
-            "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.550"
+            "https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.550",
+            "https://app.leg.wa.gov/rcw/default.aspx?cite=42.56.550&pdf=true"
           ],
-          "finding": "RCW 42.56.550(6) establishes one year from exemption claim or last partial/installment production.",
-          "question": "Reconcile accrual for silent withholding, abandonment and other special remedies."
+          "finding": "RCW 42.56.550(6) requires filing within one year of exemption claim or last installment production; subsection (5) applies RCW 36.01.050 venue rules to county defendants.",
+          "question": "Reconcile accrual for silent withholding, abandonment and special remedies."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-25",
+          "sources": [
+            "https://app.leg.wa.gov/wac/default.aspx?cite=44-14-040",
+            "https://mrsc.org/stay-informed/mrsc-insight/november-2026/amended-model-rules"
+          ],
+          "question": "Verify final rulemaking order and 2026 statutory session laws, especially 2508-S.",
+          "finding": "Current WAC 44-14-040 model rule encourages simple/complex triage, prompt production of readily available records where practicable, and cooperation on prioritization when requested timing is impracticable. November 26, 2026 model-rule update is distinct from statutory deadlines."
         }
       }
     },
@@ -6626,12 +6631,13 @@
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-25",
           "sources": [
-            "https://code.wvlegislature.gov/pdf/29b-1-3/"
+            "https://code.wvlegislature.gov/pdf/29b-1-3/",
+            "https://code.wvlegislature.gov/29b-1-3/"
           ],
-          "finding": "Reproduction fees limited to actual reproduction cost; search, retrieval and hourly reimbursement prohibited.",
-          "question": "Verify waiver provisions and special fee statutes."
+          "finding": "Section 29B-1-3(e) permits actual reproduction cost recovery, not search or retrieval charges or man-hour reimbursement for reproduction.",
+          "question": "Verify waivers and special fee statutes."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -6668,12 +6674,13 @@
         },
         "appeals": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-03",
+          "checked": "2026-12-25",
           "sources": [
-            "https://code.wvlegislature.gov/29B-1-5/"
+            "https://code.wvlegislature.gov/29B-1-5/",
+            "https://code.wvlegislature.gov/email/29B-1/"
           ],
-          "finding": "Denied requester may seek injunction or declaration in circuit court where record is kept; de novo review, burden on public body.",
-          "question": "Verify filing limitations, costs and any alternative review routes."
+          "finding": "Denied requesters may seek declaratory or injunctive relief in circuit court where records are kept; de novo review with burden on public body. Successful suits under section 5 qualify for attorney fees and court costs under section 7.",
+          "question": "Verify general limitation period and accrual, and alternative remedies."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
