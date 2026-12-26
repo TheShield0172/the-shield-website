@@ -325,12 +325,13 @@
         },
         "acknowledgment": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-21",
+          "checked": "2026-12-26",
           "sources": [
             "https://www.azleg.gov/ars/39/00121-01.htm",
-            "https://www.azleg.gov/ars/39/00171.htm"
+            "https://www.azleg.gov/ars/39/00171.htm",
+            "https://www.azoca.gov/arizona-public-records-law/"
           ],
-          "finding": "A.R.S. §39-171(B) requires receipt acknowledgment within five business days unless a centralized online portal provides receipt upon submission. §39-121.01 separately requires prompt production; five days is not a production deadline.",
+          "finding": "A.R.S. §39-171(B) requires receipt acknowledgment within five business days unless a centralized online portal provides receipt upon submission. §39-121.01 separately requires prompt production; five days is not a production deadline. Subsection A additionally requires website publication of the responsible contact's name, telephone and email; the December 2026 Ombudsman guidance confirms this obligation. The guidance gives September 12 as the general 2026 effective date, not proof of this section's specific enactment date.",
           "question": "Confirm effective date of §39-171 against enacted session law and any exceptions; reconcile 2026 compilation timing."
         },
         "production": {
@@ -525,10 +526,15 @@
           "question": "Verify judicial remedies and special denial rules."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-26",
+          "sources": [
+            "https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf#page=518",
+            "https://arkansasag.gov/wp-content/uploads/2024-FOIA-Handbook-21st-Edition-ver4-SINGLES.pdf#page=17",
+            "https://law.justia.com/codes/arkansas/title-25/chapter-19/section-25-19-107/"
+          ],
+          "finding": "Section 25-19-107 permits immediate circuit court challenge. State agency cases may be filed in Pulaski County or the aggrieved party's county of residence; local entities use appropriate judicial districts. Court must set a hearing within seven days of written application; this is not a requester filing deadline.",
+          "question": "Verify 2026 amendments, sovereign immunity, fee recovery and general limitations periods separately."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
