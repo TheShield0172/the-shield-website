@@ -744,10 +744,13 @@
           "question": "Verify current statutory cap, waiver rules and CCJRA fees."
         },
         "personnel": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current personnel rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-26",
+          "sources": [
+            "https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-open-records-act-cora"
+          ],
+          "finding": "Legislative legal services identifies personnel files as generally subject to mandatory withholding under CRS 24-72-204(3)(a), with applications and performance ratings excepted; person-in-interest access and other exemptions require separate analysis.",
+          "question": "Read current codified text and reconcile police disciplinary records, CCJRA and 2026 amendments."
         },
         "investigations": {
           "status": "partial_primary_verified",
@@ -769,10 +772,14 @@
           "question": "Reconcile unchanged privacy and investigation exceptions, criminal objections and apparent 16-25-302 cross-reference in signed section 3 against 16-2.5-302 in section 4; verify codification."
         },
         "denial": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current denial rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-26",
+          "sources": [
+            "https://content.leg.colorado.gov/sites/default/files/overview_of_the_colorado_open_records_act_11152016.pdf",
+            "https://content.leg.colorado.gov/agencies/office-legislative-legal-services/colorado-open-records-act-cora"
+          ],
+          "finding": "Legislative guidance describes the right to request written grounds citing the legal authority for denial under CRS 24-72-204(4).",
+          "question": "Confirm current codification and separate CCJRA denial procedure; older legislative brief is not amendment verification."
         },
         "appeals": {
           "status": "pending_reconciliation",
