@@ -906,13 +906,14 @@
         },
         "denial": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-15",
+          "checked": "2026-12-26",
           "sources": [
             "https://www.cga.ct.gov/current/pub/chap_014.htm",
-            "https://portal.ct.gov/foi/regulations/the-foi-act/2024-foi-act"
+            "https://portal.ct.gov/foi/regulations/the-foi-act/2024-foi-act",
+            "https://cga.ct.gov/Current/pub/chap_014.htm"
           ],
-          "finding": "Section 1-206(a) requires written denial by the custodian within four business days, or ten for requests subject to §1-214(b)-(c); noncompliance within the applicable period is deemed denial, not an unconditional production deadline.",
-          "question": "Reconcile 2026 session acts and Commission decisions on deemed denial and subsequent written denial."
+          "finding": "Section 1-206(a) requires written denial by the custodian within four business days, or ten for requests subject to §1-214(b)-(c); noncompliance within the applicable period is deemed denial, not an unconditional production deadline.\nCGS 1-206(a): written denial within four business days, or ten business days for requests subject to 1-214(b)-(c); noncompliance within applicable period is deemed denial. This is not a universal production deadline.",
+          "question": "Reconcile 2026 session acts and Commission decisions on deemed denial and subsequent written denial. Reconcile special records statutes and 2026 session acts."
         },
         "appeals": {
           "status": "partial_primary_verified",
@@ -925,12 +926,13 @@
         },
         "filing_limits": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-04",
+          "checked": "2026-12-26",
           "sources": [
-            "https://www.cga.ct.gov/current/pub/chap_014.htm"
+            "https://www.cga.ct.gov/current/pub/chap_014.htm",
+            "https://cga.ct.gov/Current/pub/chap_014.htm"
           ],
-          "question": "Verify judicial review deadline and special exceptions.",
-          "finding": "§1-206(b)(1): file commission appeal within 30 days after denial; receipt or qualifying postmark determines filing date."
+          "question": "Verify judicial review deadline and special exceptions. Verify judicial review deadline under 4-183 and accrual exceptions.",
+          "finding": "§1-206(b)(1): file commission appeal within 30 days after denial; receipt or qualifying postmark determines filing date.\nCGS 1-206(b)(1): FOI Commission appeal within 30 days of denial; receipt or qualifying postmark controls."
         },
         "amendments": {
           "status": "partial_primary_verified",
@@ -995,12 +997,12 @@
         },
         "production": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-01",
+          "checked": "2026-12-26",
           "sources": [
             "https://delcode.delaware.gov/title29/c100/"
           ],
-          "finding": "§10003(h): extension for volume, legal advice or stored/archived records requires reason and good-faith time estimate; 15 business days is not unconditional production.",
-          "question": "Check special email provisions and enforcement of estimates."
+          "finding": "§10003(h): extension for volume, legal advice or stored/archived records requires reason and good-faith time estimate; 15 business days is not unconditional production.\n29 Del. C. 10003(h): respond within 15 business days with access, denial or extension for volume, legal advice or archived/stored records; extension requires reason and good-faith estimate, not a fixed production deadline.",
+          "question": "Check special email provisions and enforcement of estimates. Verify special statutes and subsequent amendments."
         },
         "fees_waivers": {
           "status": "partial_primary_verified",
@@ -1060,12 +1062,12 @@
         },
         "filing_limits": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-04",
+          "checked": "2026-12-26",
           "sources": [
             "https://delcode.delaware.gov/title29/c100/"
           ],
-          "question": "Verify tolling and applicability to optional petitions.",
-          "finding": "§10005(b): suit within 60 days of denial; for specified state bodies petition Chief Deputy within 60 days, then appeal adverse decision to Superior Court within 60 days."
+          "question": "Verify tolling and applicability to optional petitions. Verify tolling, accrual and special statutory exceptions.",
+          "finding": "§10005(b): suit within 60 days of denial; for specified state bodies petition Chief Deputy within 60 days, then appeal adverse decision to Superior Court within 60 days.\n29 Del. C. 10005(b): records denial suit within 60 days; for state bodies represented by AG under 2504, petition Chief Deputy within 60 days of denial, then appeal adverse decision to Superior Court within 60 days of AG decision."
         },
         "amendments": {
           "status": "pending_reconciliation",
