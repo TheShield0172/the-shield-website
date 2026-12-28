@@ -3173,13 +3173,13 @@
           "question": "Check other confidentiality provisions and session-law changes."
         },
         "eligibility": {
-          "status": "partial_primary_checked",
-          "checked": "2026-11-27",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
           "sources": [
             "https://www.revisor.mn.gov/statutes/cite/13.03"
           ],
-          "question": "Reconcile special-record exceptions and 2026 session laws before final certification.",
-          "finding": "Any person may inspect public government data, subject to classifications."
+          "question": "Verify record-specific eligibility restrictions and session laws.",
+          "finding": "Any person may inspect public government data, subject to classifications.\n2026 consolidated §13.03 subd. 3(a) confirms access by a person through responsible authority or designee and free inspection."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -3325,13 +3325,14 @@
           "question": "Reconcile enacted amendments and record-specific restrictions."
         },
         "request": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-30",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
           "sources": [
-            "https://www.ethics.ms.gov/thepublicrecordact"
+            "https://www.ethics.ms.gov/thepublicrecordact",
+            "https://www.ethics.ms.gov/sites/ethics/files/Ethics-Documents/MECRules.pdf"
           ],
-          "finding": "Follow published reasonable agency procedures; absent adopted procedures, written request triggers one-working-day access rule.",
-          "question": "Check electronic submission and special procedures."
+          "finding": "Follow published reasonable agency procedures; absent adopted procedures, written request triggers one-working-day access rule.\nSection 25-61-10(2) requires copies in requested format if maintained in that format; Commission's own Rule 2.3 permits letter, fax or email and discretionary oral requests.",
+          "question": "Verify other agencies' electronic submission rules and current amendments."
         },
         "acknowledgment": {
           "status": "partial_primary_review",
@@ -3398,13 +3399,14 @@
           "question": "Check special denial provisions and amendments."
         },
         "appeals": {
-          "status": "partial_primary_review",
-          "checked": "2026-11-30",
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
           "sources": [
-            "https://www.ethics.ms.gov/thepublicrecordact"
+            "https://www.ethics.ms.gov/thepublicrecordact",
+            "https://www.ethics.ms.gov/publicrecords"
           ],
-          "finding": "Section 25-61-13 permits Ethics Commission complaint or chancery court action with notice to Commission.",
-          "question": "Verify filing limits, judicial review and remedies."
+          "finding": "Section 25-61-13 permits Ethics Commission complaint or chancery court action with notice to Commission.\nCommission complaint is optional before chancery suit; Commission orders may be appealed in chancery court with de novo review. Serve Commission written notice when filing direct suit. Official complaint form requires elapsed response period and correspondence.",
+          "question": "Verify limitations for direct suit and appeal of Commission order."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
