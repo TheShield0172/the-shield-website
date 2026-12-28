@@ -3460,10 +3460,14 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://revisor.mo.gov/main/OneSection.aspx?hlr=y&section=610.150",
+            "https://revisor.mo.gov/main/OneSection.aspx?section=610.200"
+          ],
+          "finding": "Section 610.150 restricts crime reports received via 911, but initial date, time, location and immediate circumstances are incident-report information subject to 610.100. Closed records may be obtained by specified agencies or court order for good cause. Section 610.200 requires disclosure of specified daily log information where maintained.",
+          "question": "Check noncrime medical/fire calls, standalone PSAP records, other confidentiality laws and subsequent amendments."
         },
         "eligibility": {
           "status": "partial_primary_review",
@@ -3662,10 +3666,14 @@
           "question": "Read controlling opinions in full; reconcile POST confidentiality statutes, employee access and subsequent decisions."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://mca.legmt.gov/bills/mca/title_0440/chapter_0050/part_0010/section_0030/0440-0050-0010-0030.html",
+            "https://mca.legmt.gov/bills/mca/title_0440/chapter_0050/part_0030/section_0030/0440-0050-0030-0030.html"
+          ],
+          "finding": "MCA 44-5-103 classifies investigative information as confidential. Section 44-5-303 restricts dissemination to authorized recipients, including district court authorization with written privacy/public-interest finding. Prosecutor may seek declaratory relief for terminated investigations, completed prosecutions or public-interest disclosure; this is not an exclusive remedy.",
+          "question": "Check public criminal justice information definitions, controlling constitutional decisions, recording-specific rules and subsequent amendments."
         },
         "body_camera": {
           "status": "pending_reconciliation",
