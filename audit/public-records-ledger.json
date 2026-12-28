@@ -2163,10 +2163,13 @@
           "question": "Check officer-specific disciplinary disclosure, other employee access statutes and any later amendments."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://www.kslegislature.gov/b2025_26/laws/045_000_0000_chapter/045_002_0000_article/045_002_0021_section/045_002_0021_k"
+          ],
+          "question": "Verify complete statutory criteria, mandatory incident-report fields, administrative investigations and later amendments.",
+          "finding": "KSA 45-221(a)(10) permits withholding criminal investigation records; district court may order disclosure subject to statutory public-interest and harm criteria."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -2186,10 +2189,13 @@
           "question": "Verify full current subsection text and judicial enforcement routes."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://kslegislature.gov/b2025_26/laws/////045_000_0000_chapter/045_002_0000_article/045_002_0022_section/045_002_0022_k/"
+          ],
+          "question": "Verify AG complaint procedure, filing limitations and fee award conditions.",
+          "finding": "KSA 45-222 authorizes district court enforcement in the county where records are located, including injunction, mandamus and declaratory relief; review is de novo and agency bears burden."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
@@ -2297,10 +2303,13 @@
           "question": "Check 2026 amendments, police wellness confidentiality interaction and controlling decisions."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://apps.legislature.ky.gov/record/25rs/hb520.html"
+          ],
+          "question": "Reconcile current consolidated text, closed investigations, segregability, administrative investigations and 2026 enactments.",
+          "finding": "2025 Acts chapter 97 (HB 520) amended KRS 61.878 to exempt investigative records where disclosure poses articulable risk of harm by revealing previously unknown informant or witness identities."
         },
         "body_camera": {
           "status": "pending_reconciliation",
