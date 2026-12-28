@@ -2407,10 +2407,14 @@
           "question": "Verify custodian-specific procedures and special record categories."
         },
         "acknowledgment": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current acknowledgment rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://legis.la.gov/Legis/Law.aspx?d=99703",
+            "https://www.legis.la.gov/legis/LawPrint.aspx?d=99691"
+          ],
+          "finding": "RS 44:35(A) permits judicial enforcement after five days excluding weekends and legal public holidays without a written determination or reasonable processing estimate; RS 44:32(D) requires a written determination with legal basis within five such days when public status is disputed on a written request. This is not a universal production deadline.",
+          "question": "Check special agency exceptions and subsequent 2026 session laws."
         },
         "production": {
           "status": "partial_primary_verified",
@@ -2586,10 +2590,15 @@
           "question": "Verify state employee §7070 and §7070-A, police-specific exceptions, arbitration redactions and subsequent 2026 enactments."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://web.legis.maine.gov/statutes/16/title16sec804.html",
+            "https://web.legis.maine.gov/statutes/16/title16sec803.html",
+            "https://www.legis.maine.gov/statutes/16/title16sec805-A.html"
+          ],
+          "finding": "16 MRSA 804 requires confidentiality when disclosure of covered investigative information presents a reasonable possibility of an enumerated harm, including interference with proceedings, unwarranted privacy invasion or danger to individuals. Section 803 excludes criminal history and juvenile justice information from this definition; separate rules apply. Section 805-A supplies limited disclosure exceptions.",
+          "question": "Reconcile closed-case application, complaint records after PL 2023 c.557, section 806 exceptions and 2026 enactments."
         },
         "body_camera": {
           "status": "pending_reconciliation",
