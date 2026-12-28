@@ -1853,16 +1853,25 @@
           "question": "Check current consolidated statute, WTHR-TV decision and police-specific exceptions."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://secure.in.gov/pac/files/advisory/26-FC-845-Macomber-AO.pdf",
+            "https://www.in.gov/pac/files/advisory/25-FC-439-Ross.pdf"
+          ],
+          "finding": "IC 5-14-3-4(b)(1) permits discretionary withholding of criminal investigative records even after closure; statutory law enforcement recordings are excluded from this general exemption.",
+          "question": "Check current consolidated statute, mandatory daily log disclosures and exceptions under IC 5-14-3-5."
         },
         "body_camera": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current body camera rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://www.in.gov/pac/files/advisory/25-FC-006-AO-Smith.pdf",
+            "https://www.in.gov/pac/files/advisory/25-FC-439-Ross.pdf",
+            "https://www.in.gov/pac/files/pac-handbook.pdf"
+          ],
+          "finding": "IC 5-14-3-5.2 requires case-specific consideration of harm, fair trial, ongoing investigation and public interest; redaction requirements apply. Written requests under section 3(i) require date/time, location and a directly involved non-officer name. Handbook directs recording-denial appeals to court.",
+          "question": "Verify current consolidated sections 3(i), 5.1–5.3, special requester rights, fees and court filing limits."
         },
         "denial": {
           "status": "partial_primary_verified",
@@ -1938,10 +1947,15 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://ipib.iowa.gov/26fc0195-white-v-iowa-city-police-department-investigative-report-and-probable-cause-order",
+            "https://ipib.iowa.gov/18fc0025-david-bollbuchanan-county-sheriff-revised-dismissal-order",
+            "https://www.legis.iowa.gov/docs/code/2026/22.html"
+          ],
+          "finding": "IPIB decisions recognize possible confidentiality under 22.7(5) for investigative material and 22.7(18) for qualifying voluntary communications. The latter includes exceptions for caller consent and information that can be disclosed without identifying the caller. Do not characterize all 911 records as categorically exempt.",
+          "question": "Reconcile current 22.7 text, dispatch logs, transcripts, immediate incident facts and subsequent amendments."
         },
         "eligibility": {
           "status": "partial_primary_verified",
