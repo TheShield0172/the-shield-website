@@ -2674,10 +2674,14 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://www.mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&enactments=false&section=4-201",
+            "https://oag.maryland.gov/resources-info/Pages/public-information-act-faq.aspx"
+          ],
+          "finding": "General access is available to persons and governmental units without a residency requirement, subject to statutory restrictions.",
+          "question": "Reconcile record-specific access restrictions and effective dates of amendments to §4-201."
         },
         "request": {
           "status": "partial_primary_checked",
@@ -2813,10 +2817,14 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://www.sec.state.ma.us/divisions/public-records/public-records-law/public-records-request.htm",
+            "https://www.sec.state.ma.us/divisions/public-records/public-records.htm"
+          ],
+          "finding": "Secretary guidance confirms anyone may request records from an agency or municipal records access officer; written request needed for administrative appeal.",
+          "question": "Reconcile statutory scope and record-specific eligibility exceptions."
         },
         "request": {
           "status": "partial_primary_checked",
@@ -2902,10 +2910,15 @@
           "question": "Verify regulatory petition deadline, certiorari filing limit and independent civil action limitation; reconcile 2026 amendments."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-28",
+          "sources": [
+            "https://www.sec.state.ma.us/divisions/public-records/public-records-law/appealing-a-denial.htm",
+            "https://www.sec.state.ma.us/divisions/public-records/download/guide.pdf",
+            "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIV/Chapter249/Section4"
+          ],
+          "finding": "Under 950 CMR 32.08, appeal to Supervisor within 90 calendar days of response or, for nonresponse, original request. Certiorari under c.249 §4 generally must commence within 60 days of challenged proceeding.",
+          "question": "Verify accrual for failure to determine, independent c.66 §10A(c) action limitation and subsequent amendments."
         },
         "amendments": {
           "status": "partial_primary_verified",
