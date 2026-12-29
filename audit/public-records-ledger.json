@@ -4712,16 +4712,23 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-29",
+          "sources": [
+            "https://ndlegis.gov/cencode/t57c40-6.pdf"
+          ],
+          "finding": "NDCC 57-40.6-07(3)-(4): caller identifying information may be redacted; emergency call audio is exempt but listening without copying or recording is allowed on request, and a transcript must be supplied within a reasonable time. Coordinator may refer to investigating agency possessing audio and must notify requester.",
+          "question": "Reconcile investigative confidentiality, medical information and subsequent amendments."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-29",
+          "sources": [
+            "https://attorneygeneral.nd.gov/open-records-meetings/requesting-public-records",
+            "https://attorneygeneral.nd.gov/wp-content/uploads/2026/08/Open-Records-Manual-2026-1.pdf"
+          ],
+          "finding": "Attorney General guidance confirms access regardless of residence; courts and certain legislative records are outside general coverage.",
+          "question": "Verify special requester restrictions and current statutory exceptions."
         },
         "request": {
           "status": "partial_primary_review",
@@ -4935,10 +4942,13 @@
           "question": "Reconcile §2743.75 procedure and filing limits."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-29",
+          "sources": [
+            "https://codes.ohio.gov/ohio-revised-code/section-2743.75"
+          ],
+          "finding": "R.C. 2743.75(F)(2) requires specific objections to special master recommendation within seven business days of receipt; (G)(1) generally bars appeal of an adopting order absent timely objection. Material modification permits limited appeal.",
+          "question": "Verify initial complaint limitation under other statutes and appellate notice deadline under court rules; do not confuse objection period with initial filing limit."
         },
         "amendments": {
           "status": "partial_primary_reviewed",
