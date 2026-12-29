@@ -4472,10 +4472,13 @@
           "finding": "If granted but disclosure cannot occur within twenty business days after acknowledgment, give written reason and reasonable definite date."
         },
         "fees_waivers": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current fees waivers rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-29",
+          "sources": [
+            "https://www.nysenate.gov/legislation/laws/PBO/87"
+          ],
+          "finding": "Section 87(1) caps ordinary photocopies up to 9 by 14 inches at 25 cents unless another statute sets fees. Identical electronically available records prepared within six months are exempt from reproduction fees except supplied storage media. Search and administrative time are excluded; employee preparation charges require at least two hours.",
+          "question": "Verify amendment effective date, waiver rules and special statutory fees."
         },
         "personnel": {
           "status": "partial_primary_verified",
@@ -4489,10 +4492,13 @@
           "finding": "Subsections 2-b and 2-c require specified personal redactions and permit technical-infraction redactions in law enforcement disciplinary records. §86(6)-(9) covers complaints through final dispositions, including corrections, probation and fire agencies; technical infractions must meet all three statutory conditions. §§87(4-a)-(4-b),89(2-b)-(2-c) distinguish mandatory personal redactions from discretionary technical-infraction redactions."
         },
         "investigations": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current investigations rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-29",
+          "sources": [
+            "https://www.nysenate.gov/legislation/laws/PBO/87"
+          ],
+          "finding": "Section 87(2)(e) limits withholding to specified harms; an agency not conducting the investigation must obtain confirmation of interference from the investigating agency when relying on (e)(i). Routine investigative techniques are excluded from (e)(iv).",
+          "question": "Check controlling case law on closed investigations and record-specific exemptions."
         },
         "body_camera": {
           "status": "pending_reconciliation",
@@ -4662,10 +4668,13 @@
           "finding": "Database denial requires explanation, reduced to writing on request; general section 132-6(c) prohibits denial solely because confidential and public material are mixed."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-29",
+          "sources": [
+            "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_132/GS_132-9.html"
+          ],
+          "finding": "Section 132-9 permits a denied requester to seek a disclosure order in the appropriate General Court of Justice division, subject to compliance with G.S. 7A-38.3E; proceedings receive priority. Substantially prevailing requesters generally recover reasonable attorney fees subject to statutory exceptions.",
+          "question": "Verify mediation prerequisites under 7A-38.3E and limitations/accrual separately."
         },
         "filing_limits": {
           "status": "pending_reconciliation",
