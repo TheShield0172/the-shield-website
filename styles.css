@@ -62,3 +62,8 @@ select{background-color:#0e2035;color:var(--ink);border-color:var(--line)}
 @media print{body:has(#nationwide-print-letter)>*:not(#nationwide-print-letter){display:none!important}body:has(#nationwide-print-letter){background:#fff!important;color:#000!important;margin:0;padding:0}#nationwide-print-letter{display:block!important;color:#000;background:#fff;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;font:11pt/1.45 Georgia,serif;margin:0;padding:0;max-width:100%}}
 
 #verified-state a{overflow-wrap:anywhere}
+/* Long statutory references and nested cards must not widen the state panel. */
+#state-resources,#state-resources .card,#state-resources .cta>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+#state-resources .grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:840px){#state-resources .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){#state-resources .grid3{grid-template-columns:minmax(0,1fr)}#state-resources,#verified-state{padding:16px}#state-resources .button{max-width:100%;text-align:center}}

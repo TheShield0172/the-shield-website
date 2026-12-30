@@ -30,7 +30,8 @@ test('free FOIA MVP: mobile and desktop selections, download, printable PDF, Mic
     await page.locator('#state').selectOption({label:name});
     assert.ok((await page.locator('#state-heading').innerText()).startsWith(name+' —'),name);
     assert.ok((await page.locator('#request-template').innerText()).includes(name.toUpperCase()),name);
-    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true,name+' overflow at '+width);
+    const overflow=await page.evaluate(()=>({actual:document.documentElement.scrollWidth,width:window.innerWidth,offenders:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>window.innerWidth+1).slice(0,8).map(e=>e.tagName+'#'+e.id+'.'+e.className)}));
+    assert.ok(overflow.actual<=overflow.width,name+' overflow at '+width+': '+JSON.stringify(overflow));
    }
   }
   await page.locator('#state').selectOption({label:'Georgia'});
