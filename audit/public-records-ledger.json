@@ -6111,10 +6111,14 @@
           "question": "Verify current 911 rules and exceptions against primary authority."
         },
         "eligibility": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current eligibility rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-30",
+          "sources": [
+            "https://le.utah.gov/xcode/Title63G/C63G_1800010118000101.pdf",
+            "https://wyoleg.gov/InterimCommittee/2026/07-202605213-01LSOFactSheet-PublicRecordsActMultistateComparison.pdf"
+          ],
+          "finding": "GRAMA §63G-2-201 provides a person a right to inspect public records without charge and copy during normal working hours, subject to §§203–204 and statutory exceptions; no general residency requirement identified.",
+          "question": "Reconcile July 1 2026 version and repeat-request, inseparable electronic file and special access exceptions."
         },
         "request": {
           "status": "partial_primary_verified",
@@ -6347,10 +6351,14 @@
           "question": "Verify applicable court rules, limitations and exhaustion."
         },
         "amendments": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current amendments rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-30",
+          "sources": [
+            "https://legislature.vermont.gov/statutes/fullchapter/01/005",
+            "https://legislature.vermont.gov/statutes/section/01/005/00316"
+          ],
+          "finding": "Legislative website now explicitly incorporates actions of the 2026 session; §316(a) continues to allow any person to inspect or copy public records. Compilation is labeled unofficial.",
+          "question": "Compare enacted 2026 session laws and effective dates for §§315–320 and special police/911 provisions; compilation notice alone does not establish absence of changes."
         }
       }
     },
