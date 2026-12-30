@@ -16,10 +16,13 @@ Focus: free nationwide public-records starting letters, Michigan FOIA Desk and g
 
 - [x] Execute both nationwide Node suites against the actual scripts (50 selections, 50 simulated download and print handlers, reset).
 - [x] Execute dependency-free non-browser regression suites, including Michigan guide, policies, feedback and fictional training previews.
-- [ ] Verify public browser at narrow and desktop viewports, selected-state downloads and standalone printing (real browser, not DOM stub).
-- [ ] Verify deployed Render commit, HTTP response and key pages.
-- [ ] Confirm Michigan Desk actual browser drafting, copy/download and printing with fictional inputs.
-- [ ] Keep payment and real sensitive evidence storage off; independent legal/security review remains a separate paid-product gate.
+- [x] Deployed Chrome: all 50 selected-state panels and letters match their state; matching print-letter DOM content; real Georgia download event received.
+- [ ] Verify a narrow mobile viewport and physical/PDF print output; browser print content was checked, not the final paginated result.
+- [x] Render reported commit `bee3f1f377851f2f8fddd2a9162e5da788e988db` live; actual nationwide, Desk and guide pages opened.
+- [x] GitHub Actions Nationwide audit regression, SHIELD PROMOTE preview checks and PROMOTE browser lifecycle completed successfully on that commit.
+- [x] Deployed Michigan Desk: fictional request, denial, fee clarification, statutory fee appeal and follow-up draft branches; request copy and download event verified. All five guide situations rendered.
+- [ ] Verify Michigan Desk physical/PDF print output.
+- [x] Payment and real sensitive-evidence storage remain unreleased; independent legal/security review is a separate paid-product gate.
 - [ ] Owner approves free public MVP before broader promotion.
 
 Commands from repository root: `node audit/test-nationwide.cjs`, `node --test tests/nationwide.test.cjs`, and `node --test $(find tests -name '*.test.cjs' ! -name 'promote-browser.test.cjs' | sort)`. Browser tests require an installed compatible Chromium binary; do not claim browser success from these Node tests. No new paid services or features.
