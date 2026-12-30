@@ -5620,16 +5620,22 @@
           "question": "Verify judicial remedies for deemed approval and special recording procedures."
         },
         "appeals": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current appeals rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-30",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "question": "Resolve nonresident standing and appellate procedure under current case law.",
+          "finding": "§30-4-100 authorizes a state citizen to seek declaratory or injunctive relief in circuit court; initial hearing scheduled within ten days of service on all parties; prevailing party may receive fees. §30-4-110 provides separate hearing procedures and possible $500 civil fine for arbitrary refusal or delay."
         },
         "filing_limits": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current filing limits rules and exceptions against primary authority."
+          "status": "partial_primary_verified",
+          "checked": "2026-12-30",
+          "sources": [
+            "https://www.scstatehouse.gov/code/t30c004"
+          ],
+          "question": "Check accrual in records-only disputes and appellate deadlines.",
+          "finding": "§30-4-100(A) requires filing within one year of alleged violation or public vote, whichever is later."
         },
         "amendments": {
           "status": "pending_reconciliation",
@@ -5779,12 +5785,13 @@
         },
         "filing_limits": {
           "status": "partial_primary_verified",
-          "checked": "2026-12-02",
+          "checked": "2026-12-30",
           "sources": [
-            "https://www.sdlegislature.gov/Statutes/1-27"
+            "https://www.sdlegislature.gov/Statutes/1-27",
+            "https://sdlegislature.gov/Statutes/1-27"
           ],
-          "finding": "§1-27-38 provides 90 days from denial for initial civil action or administrative review.",
-          "question": "Verify subsequent judicial deadline and estimate disputes."
+          "finding": "§1-27-38 permits civil action or administrative review within 90 days of denial, including disputes over fee or response-time estimates; administrative notice sent by registered or certified mail.",
+          "question": "Resolve trigger for estimate-only disputes and subsequent judicial review deadline under chapter 1-26."
         },
         "amendments": {
           "status": "partial_primary_verified",
