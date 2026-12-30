@@ -17,13 +17,15 @@ Focus: free nationwide public-records starting letters, Michigan FOIA Desk and g
 - [x] Execute both nationwide Node suites against the actual scripts (50 selections, 50 simulated download and print handlers, reset).
 - [x] Execute dependency-free non-browser regression suites, including Michigan guide, policies, feedback and fictional training previews.
 - [x] Deployed Chrome: all 50 selected-state panels and letters match their state; matching print-letter DOM content; real Georgia download event received.
-- [ ] Verify a narrow mobile viewport and physical/PDF print output; browser print content was checked, not the final paginated result.
+- [x] Chromium CI on commit `32f880ef31d07edaca62ee8ea4994038296c5f18`: all 50 selections at 390px and 1280px with no horizontal overflow; real Georgia download contents; print-only layout and generated PDF. Fixed Idaho mobile overflow found in first run. Physical printer/output on other devices is not tested.
 - [x] Render reported commit `bee3f1f377851f2f8fddd2a9162e5da788e988db` live; actual nationwide, Desk and guide pages opened.
 - [x] GitHub Actions Nationwide audit regression, SHIELD PROMOTE preview checks and PROMOTE browser lifecycle completed successfully on that commit.
 - [x] Deployed Michigan Desk: fictional request, denial, fee clarification, statutory fee appeal and follow-up draft branches; request copy and download event verified. All five guide situations rendered.
-- [ ] Verify Michigan Desk physical/PDF print output.
+- [x] Chromium CI generated Michigan Desk PDF and confirmed printed draft matches the fictional draft; physical printer not tested.
 - [x] Payment and real sensitive-evidence storage remain unreleased; independent legal/security review is a separate paid-product gate.
-- [ ] Owner approves free public MVP before broader promotion.
+- [ ] Owner approves free public MVP before broader promotion. Automated functional release gates have passed; independent legal/security certification and physical-device testing remain outside this claim.
+
+CI evidence: [Nationwide regression](https://github.com/TheShield0172/the-shield-website/actions/runs/52841020920) and [Public MVP browser lifecycle](https://github.com/TheShield0172/the-shield-website/actions/runs/52841020919) both passed on the mobile fix commit.
 
 Commands from repository root: `node audit/test-nationwide.cjs`, `node --test tests/nationwide.test.cjs`, and `node --test $(find tests -name '*.test.cjs' ! -name '*browser.test.cjs' | sort)`. Browser tests require an installed compatible Chromium binary; do not claim browser success from these Node tests. No new paid services or features.
 
