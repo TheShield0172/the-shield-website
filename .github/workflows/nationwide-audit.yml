@@ -4,6 +4,8 @@ on:
     paths:
       - 'nationwide.*'
       - 'audit/**'
+      - 'styles.css'
+      - 'tests/nationwide.test.cjs'
       - '.github/workflows/nationwide-audit.yml'
   workflow_dispatch:
 permissions:
@@ -19,3 +21,4 @@ jobs:
         run: |
           node --check nationwide.js
           node audit/test-nationwide.cjs
+          node --test tests/nationwide.test.cjs

@@ -10,6 +10,20 @@ This repository powers [THE SHIELD's public website](https://the-shield-public-p
 
 **Do not distribute `https://theshield0172.github.io/the-shield-website/` as a test link.** That GitHub Pages URL is not the documented deployment. Before inviting testers, open the live Render URLs in a private browser window and confirm they respond; a repository link or successful source commit alone does not establish deployment availability. The free Render host may need to wake from inactivity. Only fictional/nonconfidential test inputs are permitted.
 
+## Free MVP release gates (launch rescue — 2026-12-30)
+
+Focus: free nationwide public-records starting letters, Michigan FOIA Desk and guide, and existing worksheets. All 50 states are selectable; no state has a completed scope-wide legal audit. The existing ledger records partial checks of individual topics, not attorney approval. The blank letters are general drafting aids, not guaranteed statutory requests.
+
+- [x] Execute both nationwide Node suites against the actual scripts (50 selections, 50 simulated download and print handlers, reset).
+- [x] Execute dependency-free non-browser regression suites, including Michigan guide, policies, feedback and fictional training previews.
+- [ ] Verify public browser at narrow and desktop viewports, selected-state downloads and standalone printing (real browser, not DOM stub).
+- [ ] Verify deployed Render commit, HTTP response and key pages.
+- [ ] Confirm Michigan Desk actual browser drafting, copy/download and printing with fictional inputs.
+- [ ] Keep payment and real sensitive evidence storage off; independent legal/security review remains a separate paid-product gate.
+- [ ] Owner approves free public MVP before broader promotion.
+
+Commands from repository root: `node audit/test-nationwide.cjs`, `node --test tests/nationwide.test.cjs`, and `node --test $(find tests -name '*.test.cjs' ! -name 'promote-browser.test.cjs' | sort)`. Browser tests require an installed compatible Chromium binary; do not claim browser success from these Node tests. No new paid services or features.
+
 ## What is actually released
 - Free, browser-only Michigan FOIA request, disclosure-denial appeal, fee-dispute and follow-up drafting.
 - Copy, edit, print and download a letter. No automatic filing.

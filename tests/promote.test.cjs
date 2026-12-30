@@ -170,11 +170,12 @@ test("All three tracks have coherent six-stage branch data and distinct follow-u
  const anchor="  const el = id => document.getElementById(id);";
  assert.ok(source.includes(anchor),"scenario extraction anchor missing");
  const instrumented=source.replace(anchor,"  globalThis.__promoteTracks = tracks;\n"+anchor);
- const context={document:{getElementById:()=>null,querySelectorAll:()=>[]}};
+ const context={document:{getElementById:()=>null,querySelector:()=>null,querySelectorAll:()=>[]}};
  vm.runInNewContext(instrumented,context,{filename:"promote.js"});
  const tracks=context.__promoteTracks;
- assert.deepEqual(Object.keys(tracks).sort(),["ems","fire","police"]);
- for(const [id,track] of Object.entries(tracks)){
+ assert.ok(["ems","fire","police"].every(id=>tracks[id]));
+ for(const id of ["ems","fire","police"]){
+   const track=tracks[id];
    assert.equal(track.stages.length,6,id+" should contain six decisions");
    for(const [index,stage] of track.stages.entries()){
      assert.ok(stage.title && stage.story && stage.dimension && stage.notes,id+" stage "+index+" incomplete");

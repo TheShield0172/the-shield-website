@@ -30,3 +30,30 @@ test('syntax and all 50 real selection handlers',()=>{
  }
  ids.state.value='';ids.state.dispatch('change');assert.equal(panel.hidden,true);
 });
+
+test('all 50 blank letters download and print the selected draft, and reset blocks stale output',async()=>{
+ const ids=Object.fromEntries(['state','state-note','state-resources','state-heading','state-intro','request-template','download-template','print-template','guide-link','nationwide-print-letter'].map(k=>[k,element()]));
+ const body=element(), files=[], printed=[], revoked=[], blobs=[];
+ const doc={getElementById:k=>ids[k],body,createElement(tag){const n=element();if(tag==='a'){n.click=()=>files.push({filename:n.download,url:n.href});n.remove=()=>{};}return n;}};
+ const context={document:doc,Blob,URL:{createObjectURL(blob){blobs.push(blob);return 'blob:letter-'+blobs.length;},revokeObjectURL(url){revoked.push(url);}},setTimeout(fn){fn();},window:{print(){printed.push(ids['nationwide-print-letter'].textContent);}}};
+ new vm.Script(js).runInNewContext(context);
+ assert.match(html,/<pre id="nationwide-print-letter" aria-hidden="true"><\/pre>/);
+ assert.doesNotMatch(html,/\sstyle="/,'CSP blocks inline HTML styles');
+ const css=fs.readFileSync(path.join(root,'styles.css'),'utf8');
+ assert.match(css,/@media print\{body:has\(#nationwide-print-letter\)>\*:not\(#nationwide-print-letter\)\{display:none!important\}/);
+ for(const name of expected){
+  ids.state.value=name;ids.state.dispatch('change');
+  const letter=ids['request-template'].textContent;
+  assert.match(letter,/GENERAL STARTING DRAFT; NOT LEGALLY REVIEWED/);
+  assert.ok(ids['state-resources'].children[0].children.some(n=>n.textContent.includes('state as a whole has not passed the full audit')));
+  ids['download-template'].dispatch('click');ids['print-template'].dispatch('click');
+  assert.equal(files.at(-1).filename,'the-shield-'+name.toLowerCase().replace(/\s+/g,'-')+'-public-records-request.txt');
+  assert.equal(await blobs.at(-1).text(),letter);
+  assert.equal(printed.at(-1),letter);
+ }
+ assert.equal(files.length,50);assert.equal(printed.length,50);assert.equal(revoked.length,50);
+ ids.state.value='';ids.state.dispatch('change');
+ assert.equal(ids['nationwide-print-letter'].textContent,'');assert.equal(ids['request-template'].textContent,'');
+ ids['download-template'].dispatch('click');ids['print-template'].dispatch('click');
+ assert.equal(files.length,50);assert.equal(printed.length,50);
+});
