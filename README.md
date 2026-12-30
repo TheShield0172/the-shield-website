@@ -25,7 +25,7 @@ Focus: free nationwide public-records starting letters, Michigan FOIA Desk and g
 - [x] Payment and real sensitive-evidence storage remain unreleased; independent legal/security review is a separate paid-product gate.
 - [ ] Owner approves free public MVP before broader promotion.
 
-Commands from repository root: `node audit/test-nationwide.cjs`, `node --test tests/nationwide.test.cjs`, and `node --test $(find tests -name '*.test.cjs' ! -name 'promote-browser.test.cjs' | sort)`. Browser tests require an installed compatible Chromium binary; do not claim browser success from these Node tests. No new paid services or features.
+Commands from repository root: `node audit/test-nationwide.cjs`, `node --test tests/nationwide.test.cjs`, and `node --test $(find tests -name '*.test.cjs' ! -name '*browser.test.cjs' | sort)`. Browser tests require an installed compatible Chromium binary; do not claim browser success from these Node tests. No new paid services or features.
 
 ## What is actually released
 - Free, browser-only Michigan FOIA request, disclosure-denial appeal, fee-dispute and follow-up drafting.

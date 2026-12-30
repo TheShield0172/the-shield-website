@@ -1,4 +1,4 @@
-name: PROMOTE browser lifecycle
+name: Public MVP browser lifecycle
 on:
   workflow_dispatch:
   push:
@@ -6,16 +6,25 @@ on:
     paths:
       - 'promote*'
       - 'tests/promote*'
+      - 'tests/foia-browser.test.cjs'
+      - 'nationwide.*'
+      - 'desk.*'
+      - 'styles.css'
       - '.github/workflows/promote-browser.yml'
   pull_request:
     paths:
       - 'promote*'
       - 'tests/promote*'
+      - 'tests/foia-browser.test.cjs'
+      - 'nationwide.*'
+      - 'desk.*'
+      - 'styles.css'
       - '.github/workflows/promote-browser.yml'
 permissions:
   contents: read
 jobs:
   browser:
+    if: ${{ github.event.repository.private == false }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -25,4 +34,4 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
-      - run: node --test tests/promote-browser.test.cjs
+      - run: node --test tests/promote-browser.test.cjs tests/foia-browser.test.cjs
