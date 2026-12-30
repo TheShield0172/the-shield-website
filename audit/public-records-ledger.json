@@ -5827,10 +5827,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-30",
+          "sources": [
+            "https://www.tn.gov/content/dam/tn/attorneygeneral/opinions/documents/2005/op05-155.pdf"
+          ],
+          "finding": "AG opinion 05-155 (2005) treats 911 recordings as generally public, subject to case-specific exceptions including pending criminal cases under Rule 16. Historical authority, not confirmation of current statutory exceptions.",
+          "question": "Check current Rule 16, §10-7-504 and emergency communications statutes for later exceptions."
         },
         "eligibility": {
           "status": "partial_primary_review",
@@ -5965,10 +5968,13 @@
       ],
       "topics": {
         "911": {
-          "status": "pending_reconciliation",
-          "checked": null,
-          "sources": [],
-          "question": "Verify current 911 rules and exceptions against primary authority."
+          "status": "partial_primary_review",
+          "checked": "2026-12-30",
+          "sources": [
+            "https://www.texasattorneygeneral.gov/sites/default/files/files/divisions/open-government/PIA-Handbook-2026.pdf"
+          ],
+          "finding": "2026 AG PIA handbook identifies Health and Safety Code §§772.118, .218, .318 as protecting caller numbers and addresses supplied by telephone providers to covered districts; other CAD information is not categorically protected by chapter 772. Subchapter E lacks equivalent provision.",
+          "question": "Confirm current statutory text, audio-specific exceptions and district coverage."
         },
         "eligibility": {
           "status": "partial_primary_review",
